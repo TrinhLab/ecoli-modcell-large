@@ -1,0 +1,44 @@
+CC=mpicc
+GLPK_DIR ?= /nfs/home/gkhan2/ModCell/glpk-4.65
+GLPK_INC = $(GLPK_DIR)
+GLPK_LIB = $(GLPK_DIR)/src/.libs
+
+LIBS = $(GLPK_LIB)/libglpk.a -lm
+MODCELL_V_STRING := $(shell git rev-parse HEAD | sed 's:\(.*\):\x27"\1"\x27:')
+CFLAGS = -O3 -DMODCELL_V_STRING=$(MODCELL_V_STRING) -Wall -I$(GLPK_INC)
+
+ifeq ($(flags), develop)
+	CFLAGS = -Wall -Wpedantic -g -Wextra -Wno-sign-compare -DMODCELL_V_STRING=$(MODCELL_V_STRING) -I$(GLPK_INC)
+endif
+ifeq ($(flags), optimize)
+	CFLAGS = -O3 -march=native -Wall -DMODCELL_V_STRING=$(MODCELL_V_STRING) -I$(GLPK_INC)
+endif
+
+ifeq ($(flags), portable)
+	CFLAGS = -O3 -Wall -DMODCELL_V_STRING=$(MODCELL_V_STRING) -I$(GLPK_INC)
+	LIBS = $(GLPK_LIB)/libglpk.a -lm
+endif
+
+ifeq ($(link), static)
+	LIBS = $(GLPK_LIB)/libglpk.a -lm
+endif
+ifeq ($(link), dynamic)
+	LIBS = -L$(GLPK_LIB) -lglpk
+endif
+
+SRC = $(wildcard *.c)
+ODIR = obj
+
+_OBJ = $(SRC:.c=.o)
+OBJ = $(patsubst %,$(ODIR)/%,$(_OBJ))
+
+$(ODIR)/%.o: %.c
+	$(CC) -c -o $@ $< $(CFLAGS)
+
+modcell: $(OBJ)
+	$(CC) -o $@ $^ $(CFLAGS) $(LIBS)
+
+clean:
+	rm -f $(ODIR)/*.o modcell
+
+.PHONY : clean

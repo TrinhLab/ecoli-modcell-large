@@ -23,11 +23,11 @@ Márquez-Zavala, E., Di Bartolomeo, F., & Machado, D. (2026). A database of over
 }
 ```
 
-## File kept
+## Data file
 
 `ELISER-StrainDesignDB/src/03_Extract_information/04_Gene_Modification/gene_clasification_ec_number_title_grouped_v2.csv`
 
-- Copied from the GitHub repo above (rest of the repo moved to `.Archive/Lit_val/`).
+- Taken from the repository above; the other files of that repository are not included.
 - Columns used: `Reaction_Group` (BiGG reaction ID + `_n` suffix), `Paper_ID`, `Organism`, `Classification`.
-- Consumed by: `Codes/universal_designer.py` (cell "Literature hit counts (ELISER)"), which writes `Analysis/universal/metrics/lit_hit_counts_*.csv`.
-- Not independently verified or modified here. Check upstream repo for the license before redistributing.
+- Used by `Codes/universal_designer.py` (section "Literature hit counts (ELISER)"), which writes `Analysis/universal/metrics/lit_hit_counts_*.csv`.
+- See the upstream repository for license terms.

@@ -1,0 +1,10 @@
+# These are environment variables used by modcell-hpc scripts
+export MODCELLHPC_PATH="/nfs/home/gkhan2/ModCell/modcell-hpc"
+export MODCELL2_PATH="/nfs/home/gkhan2/ModCell/ModCell2"
+# export MATLAB_BIN="${HOME}/progs/matlab/bin/matlab" # Matlab binary
+export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/io"
+export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/tools"
+export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/io/libdom"
+export PYTHONPATH="/nfs/home/gkhan2/ModCell/modcell-hpc/io/libdom"
+export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/src" #new export to add src folder
+export MODCELLHPC_S_PATH="/nfs/home/gkhan2/ModCell/modcell-hpc-study" # This is for the modcell-hpc-study repository

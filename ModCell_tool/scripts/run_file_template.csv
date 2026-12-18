@@ -1,0 +1,2 @@
+product_id,problem_folder,output_folder,alpha,beta,population_size,n_generations,new_product_id
+modcell_148,@CASE_DIR@/Problems/micro-glc/,@CASE_DIR@/Results/micro-glc/,6,2,200,100000000,modcell_148

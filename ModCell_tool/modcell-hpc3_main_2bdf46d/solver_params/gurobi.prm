@@ -1,0 +1,15 @@
+# Modcell reoptimization profile (matches built-in defaults)
+# Dual simplex, single thread, presolve OFF (warm-start reoptimization), aggressive scaling
+
+Method 1
+Threads 1
+Presolve 0
+ScaleFlag 2
+DualReductions 0
+InfUnbdInfo 0
+Sifting 0
+FeasibilityTol 1e-6
+OptimalityTol 1e-6
+TimeLimit 1e20
+OutputFlag 0
+LogToConsole 0

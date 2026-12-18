@@ -1,0 +1,633 @@
+diff --git a/io/csv2pop.py b/io/csv2pop.py
+index b0e9c33..1a44090 100755
+--- a/io/csv2pop.py
++++ b/io/csv2pop.py
+@@ -17,6 +17,7 @@ def main():
+     parser.add_argument('pf_path', help='Path to the .csv file to be converted')
+     default_output = "<pf_path>_pf.pop"
+     parser.add_argument('-o','--output_path', help='output file name', default=default_output, type=str)
++    parser.add_argument('-c','--combine_objective', help='whether to add objective or not', default='NO', type=str)
+     args = parser.parse_args()
+ 
+     if args.output_path == default_output:
+@@ -24,6 +25,8 @@ def main():
+     else:
+         output_path = args.output_path
+ 
++    include_objective = args.combine_objective.upper()
++
+     # Mapping dictionaries for ids
+     mdf = pd.read_csv(os.path.join(args.problem_path, "modelidmap.csv"))
+     rdf = pd.read_csv(os.path.join(args.problem_path, "rxnidmap.csv"))
+@@ -49,8 +52,12 @@ def main():
+                 f.write('{},{}\n'.format(m_map[model_id], new_rxns))
+             else:
+                 f.write('{}\n'.format(m_map[model_id]))
+-
++        
+         f.write("#OBJECTIVES\n")
++        if include_objective == 'YES':
++            for model_id in m_map.keys():
++                item_obj = str(row['{}(objective)'.format(model_id)])
++                f.write('{},{}\n'.format(m_map[model_id], item_obj))
+ 
+     with open(output_path, 'w') as f:
+         f.write("#METADATA\n")
+@@ -60,6 +67,8 @@ def main():
+ 
+         for row in pf_df.iterrows():
+             write_design(row[1])
++        if include_objective=="YES":
++            f.write("#ENDFILE\n")
+ 
+     print("Output written to: ", output_path)
+ 
+diff --git a/io/pop2csv.py b/io/pop2csv.py
+index f0d28ac..1a77314 100755
+--- a/io/pop2csv.py
++++ b/io/pop2csv.py
+@@ -111,7 +111,7 @@ def main():
+     # Remove duplicated solutions
+     obj_idx = df.columns.str.contains(r'\(objective\)')
+     prior_size = df.shape[0]
+-    df = df.drop_duplicates(subset=df.columns[np.logical_not(obj_idx)])  # Do  not consider objectives in case of FP error
++    df = df.drop_duplicates(subset=df.columns[np.logical_not(obj_idx)], keep='last')  # Do  not consider objectives in case of FP error
+     print(f"Unique solutions:\t\t {df.shape[0]}/{prior_size}")
+ 
+     if not args.write_all:
+diff --git a/paths b/paths
+index 9a06ceb..21bbc9f 100644
+--- a/paths
++++ b/paths
+@@ -1,9 +1,10 @@
+ # These are environment variables used by modcell-hpc scripts
+-export MODCELLHPC_PATH="${HOME}/wrk/s/matlab/modcell-hpc"
+-export MODCELL2_PATH="${HOME}/wrk/s/matlab/modcell2/"
+-export MATLAB_BIN="${HOME}/progs/matlab/bin/matlab" # Matlab binary
+-export PATH="$PATH:${HOME}/wrk/s/matlab/modcell-hpc/io"
+-export PATH="$PATH:${MODCELLHPC_PATH}/tools"
+-export PATH="$PATH:${HOME}/wrk/s/matlab/modcell-hpc/io/libdom"
+-export PYTHONPATH="${MODCELLHPC_PATH}/io/libdom"
+-export MODCELLHPC_S_PATH="${HOME}/wrk/s/matlab/modcell-hpc-study" # This is for the modcell-hpc-study repository
++export MODCELLHPC_PATH="/nfs/home/gkhan2/ModCell/modcell-hpc"
++export MODCELL2_PATH="/nfs/home/gkhan2/ModCell/ModCell2"
++# export MATLAB_BIN="${HOME}/progs/matlab/bin/matlab" # Matlab binary
++export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/io"
++export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/tools"
++export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/io/libdom"
++export PYTHONPATH="/nfs/home/gkhan2/ModCell/modcell-hpc/io/libdom"
++export PATH="$PATH:/nfs/home/gkhan2/ModCell/modcell-hpc/src" #new export to add src folder
++export MODCELLHPC_S_PATH="/nfs/home/gkhan2/ModCell/modcell-hpc-study" # This is for the modcell-hpc-study repository
+diff --git a/src/Makefile b/src/Makefile
+index 34e6cce..6a94591 100644
+--- a/src/Makefile
++++ b/src/Makefile
+@@ -1,27 +1,29 @@
+ CC=mpicc
+-LIBS = ../bin/libglpk.a -lm
+-MODCELL_V_STRING := $(shell git rev-parse HEAD | sed 's:\(.*\):\x27"\1"\x27:')
+-CFLAGS = -O3 -DMODCELL_V_STRING=$(MODCELL_V_STRING) -Wall
++GLPK_DIR ?= /nfs/home/gkhan2/ModCell/glpk-4.65
++GLPK_INC = $(GLPK_DIR)
++GLPK_LIB = $(GLPK_DIR)/src/.libs
+ 
++LIBS = $(GLPK_LIB)/libglpk.a -lm
++MODCELL_V_STRING := $(shell git rev-parse HEAD | sed 's:\(.*\):\x27"\1"\x27:')
++CFLAGS = -O3 -DMODCELL_V_STRING=$(MODCELL_V_STRING) -Wall -I$(GLPK_INC)
+ 
+ ifeq ($(flags), develop)
+-	CFLAGS = -Wall -Wpedantic -g -Wextra -Wno-sign-compare -DMODCELL_V_STRING=$(MODCELL_V_STRING)
++	CFLAGS = -Wall -Wpedantic -g -Wextra -Wno-sign-compare -DMODCELL_V_STRING=$(MODCELL_V_STRING) -I$(GLPK_INC)
+ endif
+ ifeq ($(flags), optimize)
+-	CFLAGS = -O3 -march=native -Wall -DMODCELL_V_STRING=$(MODCELL_V_STRING)
++	CFLAGS = -O3 -march=native -Wall -DMODCELL_V_STRING=$(MODCELL_V_STRING) -I$(GLPK_INC)
+ endif
+ 
+-
+ ifeq ($(flags), portable)
+-	CFLAGS = -O3 -Wall -DMODCELL_V_STRING=$(MODCELL_V_STRING)
+-	LIBS = ../bin/libglpk.a -lm
++	CFLAGS = -O3 -Wall -DMODCELL_V_STRING=$(MODCELL_V_STRING) -I$(GLPK_INC)
++	LIBS = $(GLPK_LIB)/libglpk.a -lm
+ endif
+ 
+ ifeq ($(link), static)
+-	LIBS = ../bin/libglpk.a -lm
++	LIBS = $(GLPK_LIB)/libglpk.a -lm
+ endif
+ ifeq ($(link), dynamic)
+-	LIBS = -lglpk
++	LIBS = -L$(GLPK_LIB) -lglpk
+ endif
+ 
+ SRC = $(wildcard *.c)
+diff --git a/src/functions.c b/src/functions.c
+index 7a9ccfc..22ca16e 100644
+--- a/src/functions.c
++++ b/src/functions.c
+@@ -18,6 +18,18 @@ void calculate_objectives(MCproblem *mcp, Individual *indv);
+ void calculate_objective(MCproblem *mcp, Individual *indv, int k, int *change_bound);
+ 
+ 
++/**
++ * Copy genetic information from indv_source to indv_dest.
++ *
++ * Copies all relevant genetic information from indv_source to indv_dest.
++ * This includes the deletion status of each reaction, whether each reaction is
++ * used in each module, the objectives and penalty objectives of each model,
++ * and the rank and crowding distance of the individual.
++ *
++ * @param mcp The problem structure.
++ * @param indv_source The individual to copy from.
++ * @param indv_dest The individual to copy to.
++ */
+ void
+ copy_individual(MCproblem *mcp, Individual *indv_source, Individual *indv_dest)
+ {
+diff --git a/src/mcutils.h b/src/mcutils.h
+index d468ebd..b90fda3 100644
+--- a/src/mcutils.h
++++ b/src/mcutils.h
+@@ -7,6 +7,16 @@
+ 
+ #define LMAX 10000 /* memory block size for dynamica allocation, reallocation seems to have issues */
+ 
++/**
++ * Return the file extension of a file specification string.
++ *
++ * The returned string is a pointer to the last occurrence of '.'
++ * in the string, or an empty string if the '.' is not found.
++ *
++ * @param fspec The file specification string
++ *
++ * @return The file extension string, or an empty string.
++ */
+ const char *
+ get_file_extension(const char *fspec)
+ {
+@@ -16,6 +26,15 @@ get_file_extension(const char *fspec)
+     return ++e; /* pointer increased to avoid "." in extension */
+ }
+ 
++/**
++ * Return a copy of the string with the file extension removed.
++ *
++ * If the string does not have a file extension, the returned string is a copy of the original.
++ *
++ * @param mystr The string to remove the extension from.
++ *
++ * @return A dynamically allocated string with the extension removed.
++ */
+ char *
+ remove_file_extension(char* mystr)
+ {
+@@ -32,6 +51,14 @@ remove_file_extension(char* mystr)
+     return retstr;
+ }
+ 
++/**
++ * Check if the file_name has the given extension.
++ *
++ * @param file_name The file name to check
++ * @param extension The extension to check for
++ *
++ * @return 1 if the file has the given extension, 0 otherwise
++ */
+ int
+ is_extension(char *file_name, char *extension)
+ {
+diff --git a/src/modcell.h b/src/modcell.h
+index fd1fcd0..1c8830d 100644
+--- a/src/modcell.h
++++ b/src/modcell.h
+@@ -37,15 +37,15 @@
+ #define MIN_LOG 0 		/* Use it to work around GLPK un-silenceable output. However, turning this on messes up output buffering in MPI so only PE=0 prints in real time, while the rest print at the end */
+ 
+ /* Globals */
+-glp_smcp param;
+-int mpi_pe, mpi_comm_size;
++extern glp_smcp param;
++extern int mpi_pe, mpi_comm_size;
+ 
+ /* Structures */
+ 
+-typedef struct {
++typedef struct Individual{
+  	/* ModCell */
+  	bool *deletions; 		/* [n_variables]*/
+-     	bool *modules; 			/* [n_models*n_variables] */
++    bool *modules; 			/* [n_models*n_variables] */
+ 	/* MOEA */
+ 	double *objectives; 		/* [n_models] */
+ 	double *penalty_objectives; 	/* [n_models] */
+diff --git a/src/moea.c b/src/moea.c
+index cefeceb..1c7de8a 100644
+--- a/src/moea.c
++++ b/src/moea.c
+@@ -490,3 +490,7 @@ set_inf_crowding(MCproblem *mcp, Population *population)
+     }
+ }
+ 
++
++int mpi_comm_size;
++int mpi_pe;
++glp_smcp param;
+diff --git a/tools/mc_coalesce_modules.py b/tools/mc_coalesce_modules.py
+new file mode 100755
+index 0000000..87bb6ec
+--- /dev/null
++++ b/tools/mc_coalesce_modules.py
+@@ -0,0 +1,83 @@
++#!/usr/bin/env python3
++
++"""
++Combines several designs with the same reaction deletions but different module reactions into a better one.
++
++
++Notes:
++    - Alternative solutions are ignored.
++
++
++Explanation:
++
++Consider the following non-dominated designs:
++Deletions 	M1 	M2 	O1 	O2
++A,B,C		A		0.5	0
++A,B,C			B	0	0.5
++
++They both have the same deletions but independently found good module reactions, in such sceneraio the following design would dominate both them:
++Deletions 	M1 	M2 	O1 	O2
++A,B,C		A	B	0.5	0.5
++
++
++How to identify them?
++Given that the designs have the same reaction deletions, then for each objective they will have a superior module configuration (there might be alternatives where two different modules lead to the same objective, but this is very unlikely). So each cluster of designs with the same deletions, can be coalesced into one design.
++
++- Find a cluster with the same deletions
++- For each module, inspect module reactions and associated objective, select the best (unique) case.
++- Craft coalesced design by keeping reaction deletions and best modules.
++"""
++
++import argparse
++import pandas as pd
++
++def main():
++    # Parse arguments
++    parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
++    parser.add_argument('pf_path', help='Path to modcell output pareto front .csv file')
++    default_output = "<pf_path>_coal.csv"
++    parser.add_argument('-o','--output', help='output file name', default=default_output, type=str)
++    args = parser.parse_args()
++    if args.output == default_output:
++        args.output = f"{args.pf_path[:-4]}_coal.csv"
++
++    # Load data
++    df = pd.read_csv(args.pf_path, index_col="Solution index")
++    odf = pd.DataFrame(columns=df.columns)
++
++    module_ids = [i.replace('(objective)','') for i in df.columns[df.columns.str.contains("objective")]]
++
++    # Avoid issues with nan
++    for module in module_ids:
++        df[f"{module}(objective)"] = df[f"{module}(objective)"].fillna(0)
++
++    # Main loop
++    for idx, row in df.iterrows():
++        deletions = row['Deletion_id']
++        if not any(deletions == odf['Deletion_id']):
++            orow = row
++            l_group_members = deletions == df['Deletion_id']
++            if sum(l_group_members) > 1: # We have a reaction group
++                orow = row
++                for module in module_ids:
++                    objectives = df.loc[l_group_members, f"{module}(objective)" ]
++                    modules = df.loc[l_group_members, f"{module}(module)" ]
++
++                    max_idx = objectives.idxmax() # Returns just one, even if max is repeated.
++                    orow[f"{module}(objective)"] = objectives[max_idx]
++                    orow[f"{module}(module)"] = modules[max_idx]
++
++            odf = pd.concat([odf, orow.to_frame().T], ignore_index=True)
++
++    # Reset indices
++    odf = odf.reset_index(drop=True)
++    odf.index.name = "Solution index"
++
++    # Output
++    odf.to_csv(args.output)
++    print(f"Coalesced/original designs: {odf.shape[0]}/{df.shape[0]}")
++
++
++
++if __name__ == '__main__':
++   main()
+diff --git a/tools/mc_pltmoduleusage.py b/tools/mc_pltmoduleusage.py
+new file mode 100755
+index 0000000..111a0ad
+--- /dev/null
++++ b/tools/mc_pltmoduleusage.py
+@@ -0,0 +1,114 @@
++#!/usr/bin/env python3
++
++# Plots most used module reactions by product. Only considers compatible designs.
++# Prints to stdout the list of reactions that appear in the resulting figure
++# todo: Test module occurrence when beta > 1 (expect that reacions will be grouped)
++
++import argparse
++import pandas as pd
++import seaborn as sns
++import matplotlib.pyplot as plt
++#import matplotlib as rc
++import numpy as np
++#import squarify # This is my fork that allows padding
++from general import setup_plot_look, get_prod_id2name
++
++
++def main():
++    parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
++    parser.add_argument('pf_path', help='Path to modcell output pareto front .csv input file')
++    parser.add_argument('-t','--threshold', help='Compatibility threshold', default=0.6, type=float)
++    parser.add_argument('-i2n','--id2name_path', help='Path to modcell output pareto front .csv input file', default=None)
++    parser.add_argument('-sid','--solution_id', help='suffix for output file name', default='pf', type=str)
++    #  Defaults
++    default_output = "module_<pf>_comp_<threshold>.svg"
++    parser.add_argument('-o','--output', help='output file name', default=default_output, type=str)
++    parser.add_argument('-f','--font', help='Font name', default='Arial', type=str)
++    parser.add_argument('-fs','--font_size', help='Font size', default=12, type=int)
++    parser.add_argument('-w','--width', help='Figure dimensions (inches)', default=5, type=float)
++    parser.add_argument('-x','--height', help='Figure dimensions (inches)', default=6, type=float)
++
++    args = parser.parse_args()
++
++    #if args.pf_path[-5] != "1":
++        #raise ValueError('Behaviour with beta >1 untested')
++
++    if args.output == default_output:
++        args.output = "{}_comp_{}_module_usage.svg".format(args.pf_path[:-4], str(args.threshold).replace('.', 'p'))
++
++    # Determine module usage
++    df = pd.read_csv(args.pf_path)
++    # print(df)
++    rxns = []
++    usage = {}
++    for colname in df.columns[df.columns.str.contains("module")]:
++        comp_idx = df[colname.replace('module', 'objective')] >= args.threshold
++        tdf = df.loc[comp_idx, colname]
++        # print(tdf)
++        ocs = tdf.value_counts()/comp_idx.sum() # Warning this will need to be adjusted for lists.
++        if not ocs.empty:
++            sizes = ocs.values.tolist()
++            sizes.append(1-sum(ocs.values))
++            sizes = [100*s for s in sizes]
++            names = ocs.index.tolist()
++            rxns.extend(names)
++            names.append('None')
++            usage[colname] = dict(zip(names, sizes))
++    
++    udf = pd.DataFrame(usage)
++    udf.fillna(value=0, inplace=True)
++    # print(udf)
++    colors = assign_colors(udf)
++
++    # Plot time
++    setup_plot_look(args)
++
++    barWidth = 0.7
++
++    names = [colid.replace('(module)', '') for colid in udf.columns]
++    prod_id2name = get_prod_id2name(args)
++    if prod_id2name:
++        names = [prod_id2name[n] for n in names]
++
++    r = [_ for _ in range(0,len(names))] #[0,1,2,3,4]
++
++    color_idx = 0
++    bottom = [0 for _ in range(0,len(names))]
++    for index, row in udf.iterrows():
++        plt.bar(r, row.tolist(), bottom=bottom, color=colors[color_idx], edgecolor='white', width=barWidth, label=index)
++        bottom = [b + r for b,r in zip(bottom, row.tolist())]
++        color_idx += 1
++
++    plt.xticks(r, names)
++    plt.xlabel("Module reaction")
++    plt.xticks(rotation=90)
++
++    plt.ylabel("Module usage in compatible designs (%)")
++    plt.legend(loc='upper left', bbox_to_anchor=(1,1), ncol=1)
++    plt.yticks(rotation=90)
++
++    plt.tight_layout()
++    plt.savefig(args.output)
++
++    [print(rxn) for rxn in list(set(rxns))]
++
++
++def assign_colors(udf):
++    # TODO:Assign colors based on usage frequency: udf.sum(1)
++    # Base colors
++    colors = sns.color_palette('pastel')
++    colors.extend(sns.color_palette('muted'))
++
++    # Assign gray to None and swap
++    # print(udf)
++    none_idx = udf.index.get_loc('None')
++    rep_color = colors[none_idx]
++    colors[none_idx] = colors[7] # gray
++    colors[7] = rep_color
++    return colors
++
++
++if __name__ == '__main__':
++   main()
++
++
+diff --git a/tools/mc_setcover.py b/tools/mc_setcover.py
+new file mode 100755
+index 0000000..eac58a8
+--- /dev/null
++++ b/tools/mc_setcover.py
+@@ -0,0 +1,151 @@
++#!/usr/bin/env python3
++
++"""
++# Problem description
++Find the smallest number of designs, such that all products are compatible in at least one them.
++This is essentially a set covering problem, where:
++    min sum_i (x_i) s.t.:
++        sum_i d_ij x_i >= 1 for all j in J
++given
++    x_i = 1 if design i is chosen and 0 otherwise
++    d_ij = 1 if design i is compatible with product j and 0 otherwise
++- Note that there must exist at least one i in I for which d_ij = 1. Thus if a product is not compatible at all under the speciefied parameters it must be discarded or the problem would become infeasible.
++- To reduce alternative solutions it is possible to add weights (e.g. w_i = 1/sum_j g_ij where g_ij is the design objective value (e.g., wGCP, etc.))
++
++# Analysis notes
++- The cardinality of this set (together with maximum compatibility) can help gain a sense of the overall compatibility of the choosen design parameters. Note that different design parameters are comparable only if the same subset of products is ignored (due to only non-compatible designs)
++- This designs can reveal underlying metabolic clusters.
++- How to choose from the many resulting covers? Maybe sort by average compatibility (sum of each design?)
++- The frequency by which a design appears in a cover can also highlight some interesting feature.
++
++# TODO:
++    - Use solution index and objective name to formulate the optimization instead of dataframe indices
++    - The wc, compat_weigth option fails in some cases. This seems to be due to numerical issues.
++    - Deal nicely with inputs where indices begin at 0 or 1 (beginning at 0 should be the default)
++"""
++
++
++import argparse
++import pandas as pd
++import pyomo.environ as pyo
++from pyomo.opt import SolverFactory
++
++def main():
++    parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
++    parser.add_argument('pf_path', help='Path to modcell output pareto front .csv input file')
++    parser.add_argument('-t','--threshold', help='Compatibility threshold', default=0.5, type=float)
++    parser.add_argument('-s','--solver', help='Optimization solver', default='glpk', type=str)
++    parser.add_argument('-m','--max_sol', help='Maximum number of solutions to seek', default=1000, type=int)
++    parser.add_argument('-wc','--compat_weight', help='Include a compatibility weight in the set cover objective function', default=False, type=lambda x: (str(x).lower() == 'true'))
++    parser.add_argument('-wo','--objective_weight', help='Include an design objective value weight in the set cover objective function', default=False, type=lambda x: (str(x).lower() == 'true'))
++    parser.add_argument('-wt','--tol', help='Tolerance in objective value difference when enumerating alternative solutions', default=1e-6, type=float)
++    args = parser.parse_args()
++
++
++    # Compatibility dataframe and  discard non-compatible products
++    df = pd.read_csv(args.pf_path)
++    df = df.sort_values('Solution index') # Needed since indices are used in optimization problem formulation
++    check_input(df)
++
++    cdf = df.loc[:,df.columns.str.contains("objective")] >= args.threshold
++    ignored_products = cdf.sum(0) == 0
++    ignored_products_n = [x.replace('(objective)','') for x in ignored_products.index[ignored_products].tolist()]
++    print("Products below compatibility in all designs ({}/{}):".format(len(ignored_products_n), ignored_products.size),ignored_products_n)
++    ncdf = cdf.loc[:, ~ignored_products.values]
++
++    odf = df.loc[:,df.columns.str.contains("objective")]
++    nodf = odf.loc[:, ~ignored_products.values]
++
++   # Solve optimization problem
++    model = pyo.ConcreteModel()
++    model.nVars = pyo.Param(initialize=ncdf.shape[0])
++    model.nObj = pyo.Param(initialize=ncdf.shape[1])
++
++    model.I = pyo.RangeSet(model.nVars)
++    model.J = pyo.RangeSet(model.nObj)
++
++    # This assumes that indices do not get shuffled
++    def d_init(model, i, j):
++        if ncdf.iloc[i-1,j-1]:
++            return 1
++        return 0
++    model.d = pyo.Param(model.I, model.J, initialize=d_init)
++
++    def weight_init(model, i):
++        if args.compat_weight:
++            return 1/ncdf.iloc[i-1,:].sum()
++        elif args.objective_weight:
++            return 1/nodf.iloc[i-1,:].sum()
++        return 1
++
++    model.w = pyo.Param(model.I, initialize=weight_init)
++
++    model.x = pyo.Var(model.I, within=pyo.Binary)
++
++    def get_obj():
++        return sum(model.x[i] * model.w[i] for i in model.I)
++
++    model.obj = pyo.Objective(expr=get_obj())
++
++    def cover_rule(model, j):
++        return sum(model.d[i, j] * model.x[i] for i in model.I) >= 1
++
++    model.coverCon = pyo.Constraint(model.J, rule=cover_rule)
++    model.cuts = pyo.ConstraintList()
++
++    # Solve model
++    covers = []
++    opt = SolverFactory(args.solver)
++    opt.solve(model)
++
++    # Determine cover and add it as a cut
++    def add_cover():
++        cover = []
++        expr = 0
++        for i in model.x:
++            if pyo.value(model.x[i]) > 0.5:
++                cover.append(i) # Pyomo indices start from 0, while "Solution index" starts from 1.
++                expr += model.x[i]
++        model.cuts.add( expr <= (len(cover)-1) )
++
++        return cover
++
++    nsol = 1;
++    cover = add_cover()
++    covers.append(cover)
++    min_size = len(cover)
++
++    print('Minimal cover size:',len(cover))
++    print('Covers (Solution index) \t Objective value:')
++    print(cover, "\t", model.obj.expr())
++
++    # Contraint objective to computed value and continue to find alternative solutions meeting tolerance
++    model.cuts.add( get_obj() - model.obj.expr()  <= args.tol)
++
++    while nsol < args.max_sol:
++
++        results = opt.solve(model)
++        if (results.solver.status == pyo.SolverStatus.ok) and (results.solver.termination_condition == pyo.TerminationCondition.optimal):
++            cover = add_cover()
++            if len(cover) > min_size: # The maximum objective value constraint will take precendence over this, but it is left here in case one wants to modify it to allow enumeration beyond the minimum
++                break
++            covers.append(cover)
++            nsol += 1;
++            print(cover, "\t", model.obj.expr())
++        elif (results.solver.termination_condition == pyo.TerminationCondition.infeasible):
++            break
++        else:
++            raise("Something went wrong with the solver: ", results.solver.status)
++
++def check_input(df):
++    if df.loc[0,'Solution index'] == 0:
++        ValueError("Error, solution indices must begin at 1. Run mc_shiftindex: ")
++    # The current model formulation relays on all solutions being present in the input
++    for i in range(df.shape[0]):
++        if df.loc[i,'Solution index'] != i+1:
++            raise ValueError("Error, solution index missing: ", i)
++
++
++if __name__ == '__main__':
++   main()
++
+diff --git a/tools/mc_shiftindex.py b/tools/mc_shiftindex.py
+new file mode 100755
+index 0000000..17e0608
+--- /dev/null
++++ b/tools/mc_shiftindex.py
+@@ -0,0 +1,26 @@
++#!/usr/bin/env python3
++
++# Shift design indices
++
++import argparse
++import pandas as pd
++
++def main():
++    parser = argparse.ArgumentParser(formatter_class=argparse.ArgumentDefaultsHelpFormatter)
++    parser.add_argument('pf_path', help='Path to modcell output pareto front .csv file')
++    parser.add_argument('-s','--shift_value', help='Shift value', default=1, type=int)
++    default_output = "<input>_shift<shift_value>.csv"
++    parser.add_argument('-o','--output', help='output file name', default=default_output, type=str)
++    args = parser.parse_args()
++    if args.output == default_output:
++        args.output = "{}_shift{}.csv".format(args.pf_path[:-4], args.shift_value)
++
++    df = pd.read_csv(args.pf_path)
++    df['Solution index'] =  df['Solution index'].map(lambda x: x+ args.shift_value)
++    df.to_csv(args.output, index=False)
++    print("Output written to:", args.output)
++
++
++if __name__ == '__main__':
++   main()
++
