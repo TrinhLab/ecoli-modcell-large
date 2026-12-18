@@ -1,0 +1,149 @@
+id,name
+ibt,isobutyrate
+met_MP2TN,2-methylpentanoate
+met_88764,ethyl butyrate
+limnen,(4S)-limonene
+met_87755,pentan-3-one
+mev__R,(R)-mevalonate
+met_15687,(S)-acetoin
+met_M2P2TEN,(E)-2-methyl-2-pentenoate
+ibutoh,isobutanol
+met_63910,4-methylpentan-1-ol
+met_10418,trans-beta-farnesene
+met_5M2OPT,5-methyl-2-oxopentanoate
+met_18351,4-hydroxyhexan-3-one
+met_17447,geraniol
+met_17128_path_1,adipate(2-)_path_1
+subeac,suberate(2-)
+2ppoh,propan-2-ol
+3mb,isovalerate
+met_76283,sebacate(2-)
+met_48946,2-methylbutyrate
+met_89209,Ethyl isobutyl ketone
+met_16997,"propane-1,2-diol"
+met_62898,isopentenyl alcohol
+btoh,butan-1-ol
+met_75460_path_1,"meso-butane-2,3-diol_path_1"
+met_28660,(-)-alpha-pinene
+met_35194,isoprene
+met_DHBA,"2,4-dihydroxybutyraldehyde"
+met_19641,2-hydroxyisobutyrate
+met_10280,"(E,E)-alpha-farnesene"
+actn__R,(R)-acetoin
+pta,valerate
+btd_RR,"(R,R)-butane-2,3-diol"
+met_74904,isocaproate
+hpta,heptanoate
+ibutac,isobutyl acetate
+met_88063,"1,2,4-Butanetriol"
+met_75460,"meso-butane-2,3-diol"
+met_35687,butan-2-ol
+ggdp,"geranylgeranyl diphosphate(3-)"
+met_16812,"(S,S)-butane-2,3-diol"
+met_16619,"(2-trans,6-trans)-farnesol"
+met_R13BDO,"butane-1,3-diol"
+iamoh,isoamylol
+ppoh_path_1,propan-1-ol_path_1
+met_61677,(+)-alpha-santalene
+met_28398_path_1,butan-2-one_path_1
+met_DHB,"2,4-dihydroxybutyrate"
+ppoh_path_3,propan-1-ol_path_3
+ppoh_path_2,propan-1-ol_path_2
+acryl,acrylate
+met_50029,(+)-sabinene
+iamac,isoamyl acetate
+met_17221,beta-myrcene
+for,formate
+octa,octanoate
+glyc_path_2,glycerol_path_2
+ipdp,isopentenyl diphosphate(3-)
+13ppd,"propane-1,3-diol"
+frdp,"2-trans,6-trans-farnesyl diphosphate(3-)"
+leu__L,L-leucine zwitterion
+val__L,L-valine zwitterion
+12ppd__R,"(R)-propane-1,2-diol"
+succ,succinate(2-)
+hxa,hexanoate
+ppa_path_2,propionate_path_2
+ac,acetate
+ppa_path_1,propionate_path_1
+13ppd_path_1,"propane-1,3-diol_path_1"
+13ppd_path_2,"propane-1,3-diol_path_2"
+lac__L,(S)-lactate
+acald,acetaldehyde
+12ppd__S,"(S)-propane-1,2-diol"
+alac__S,(2S)-2-hydroxy-2-methyl-3-oxobutanoate
+3mob,3-methyl-2-oxobutanoate
+etoh,ethanol
+ppa,propionate
+4mop,4-methyl-2-oxopentanoate
+glyc_path_3,glycerol_path_3
+ppal,propanal
+sucsal,4-oxobutanoate
+dha,dihydroxyacetone
+grdp,geranyl diphosphate(3-)
+23ddhb,"2,3-Dihydro-2,3-dihydroxybenzoate"
+23dhmb,"(R)-2,3-Dihydroxy-3-methylbutanoate"
+2amsa,2-Aminomalonate semialdehyde
+2aobut,L-2-Amino-3-oxobutanoate
+2ippm,2-Isopropylmaleate
+2mcacn,Cis-2-Methylaconitate
+3c2hmp,3-Carboxy-2-hydroxy-4-methylpentanoate
+3c3hmp,3-Carboxy-3-hydroxy-4-methylpentanoate
+3c4mop,3-Carboxy-4-methyl-2-oxopentanoate
+4abut,4-Aminobutanoate
+4abutn,4-Aminobutanal
+4hbz,4-Hydroxybenzoate
+aact,Aminoacetone
+acald_endo,Acetaldehyde_endo
+acg5sa,N-Acetyl-L-glutamate 5-semialdehyde
+acglu,N-Acetyl-L-glutamate
+acser,O-Acetyl-L-serine
+actp,Acetyl phosphate
+akg,2-Oxoglutarate
+ala__D,D-Alanine
+ala__L,L-Alanine
+alaala,D-Alanyl-D-alanine
+appl,1-Aminopropan-2-ol
+athr__L,L-Allo-threonine
+bglycogen,Branching glycogen
+dca,Decanoate (n-C10:0)
+ddca,Dodecanoate (n-C12:0)
+ddcap,Dodecanoly-phosphate (n-C12:0)
+etoh_endo,Ethanol_endo
+fum,Fumarate
+gal,D-Galactose
+ggptrc,Gamma-glutamyl-putrescine
+ghb_endo,Gamma-hydroxybutyrate_endo
+glu__D,D-Glutamate
+glu__L,L-Glutamate
+gly,Glycine
+glyc__R,(R)-Glycerate
+glycogen,Glycogen C6H10O5
+hdca,Hexadecanoate (n-C16:0)
+hdcap,Hexadecanoyl-phosphate (n-C16:0)
+hdcea,Hexadecenoate (n-C16:1)
+hdceap,Hexadecanoyl-phosphate (n-C16:1)
+hxa_endo,Hexanoate (n-C6:0)_endo
+lac__D,D-Lactate
+lipidX,"LipidX"
+mal__L,L-Malate
+micit,Methylisocitrate
+ocdca,Octadecanoate (n-C18:0)
+ocdcap,Octadecanoyl-phosphate (n-C18:0)
+ocdcea,Octadecenoate (n-C18:1)
+ocdceap,Octadecanoyl-phosphate (n-C18:1)
+octa_endo,Octanoate (n-C8:0)_endo
+octapb,Octanoate (protein bound)
+ppa_endo,Propionate (n-C3:0)_endo
+pyr,Pyruvate
+s7p,Sedoheptulose 7-phosphate
+sbt6p,D-Sorbitol 6-phosphate
+ser__L,L-Serine
+sucsal_endo,Succinic semialdehyde_endo
+tre,Trehalose
+ttdca,Tetradecanoate (n-C14:0)
+ttdcap,Tetradecanoyl-phosphate (n-C14:0)
+ttdcea,Tetradecenoate (n-C14:1)
+ttdceap,Tetradecanoyl-phosphate (n-C14:1)
+adpac,Adipic acid

@@ -1,0 +1,38 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# OS generated files (macOS / Windows)
+.DS_Store
+Thumbs.db
+
+# log files
+.log
+.tmp
+
+# coding agent files
+.agent/
+.github/
+.agents/
+.cursor/
+
+# Archive files
+.Archive/
+ester_modules/
+sgcp_runs/
+universal_extra/
+separate_incompatible/
+.tmp/
+kcat_prediction/
+protein_and_kcat/output/ncbi_taxdump/

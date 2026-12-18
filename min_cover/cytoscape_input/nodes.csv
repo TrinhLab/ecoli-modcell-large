@@ -1,0 +1,27 @@
+id,node_type,group,group_label,frequency,frequency_count,compatibility,n_products,n_products_total,deletions_list
+D18,design,Group_C,PPC/ATPS4rpp/POR5 (n=6),0.3333333333333333,8,50,,,ALCD2x;PPC;ATPS4rpp;GLUDy;LDH_D;POR5
+D44,design,Group_C,PPC/ATPS4rpp/POR5 (n=6),0.08333333333333333,2,50,,,ALCD2x;PPC;ATPS4rpp;LDH_D;POR5
+D54,design,Group_C,PPC/ATPS4rpp/POR5 (n=6),0.08333333333333333,2,48,,,ALCD2x;PPC;ATPS4rpp;ADNK1;LDH_D;POR5
+D66,design,Group_B,FUM/THD2pp (n=4),0.16666666666666666,4,9,,,ALCD2x;FUM;THD2pp;GLUDy;LDH_D
+D75,design,Essential,Essential,1.0,24,53,,,ALCD2x;PFL;FUM;THD2pp;GLUDy;LDH_D
+D103,design,Essential,Essential,1.0,24,65,,,ALCD2x;PFL;ACKr;ATPS4rpp;TPI;LDH_D
+D227,design,Group_C,PPC/ATPS4rpp/POR5 (n=6),0.08333333333333333,2,48,,,ALCD2x;PPC;ATPS4rpp;OBTFL;LDH_D;POR5
+D422,design,Group_A,Acetate/MDH (n=2),0.5,12,59,,,ACALD;ALCD2x;PTAr;MDH;GLUDy;LDH_D
+D472,design,Group_B,FUM/THD2pp (n=4),0.5,12,10,,,ALCD2x;FUM;OHPBAT;THD2pp;GLUDy;LDH_D
+D605,design,Group_C,PPC/ATPS4rpp/POR5 (n=6),0.08333333333333333,2,47,,,IMPD;ALCD2x;PPC;ATPS4rpp;LDH_D;POR5
+D625,design,Group_B,FUM/THD2pp (n=4),0.16666666666666666,4,9,,,ALCD2x;FUM;ARGDC;THD2pp;GLUDy;LDH_D
+D737,design,Essential,Essential,1.0,24,24,,,ALCD2x;PFL;TKT2;TPI;OBTFL;LDH_D
+D809,design,Group_A,Acetate/MDH (n=2),0.5,12,59,,,ACALD;ALCD2x;ACKr;MDH;GLUDy;LDH_D
+D1048,design,Group_B,FUM/THD2pp (n=4),0.16666666666666666,4,16,,,ALCD2x;FUM;THD2pp;GLUDy;LDH_D;FLDR2
+D1116,design,Essential,Essential,1.0,24,28,,,ACALD;PFL;PTAr;PDH;LDH_D;CYTBO3_4pp
+D1460,design,Group_C,PPC/ATPS4rpp/POR5 (n=6),0.3333333333333333,8,44,,,ALCD2x;PPC;ATPS4rpp;PDH;LDH_D;POR5
+3pg,precursor,,,,,,0,8,
+accoa,precursor,,,,,,62,63,
+akg,precursor,,,,,,1,11,
+e4p,precursor,,,,,,0,2,
+g3p,precursor,,,,,,23,23,
+g6p,precursor,,,,,,1,5,
+oaa,precursor,,,,,,12,15,
+pyr,precursor,,,,,,52,53,
+r5p,precursor,,,,,,0,1,
+succoa,precursor,,,,,,11,13,

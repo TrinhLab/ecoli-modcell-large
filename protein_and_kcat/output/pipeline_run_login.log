@@ -1,0 +1,301 @@
+========================================================================
+Protein retrieval pipeline
+UTC: 2026-11-02T08:12:15.417859+00:00
+pandas: 2.3.2
+input: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/input/reaction_table_combined.csv
+max_workers: 2
+organism_filter: None
+kcat target: reactions NOT in iML1515
+manual_curation: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/manual_curation
+BioCyc: skipped
+========================================================================
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+self-test OK
+Loaded 246 reactions; dropped 82 EX_/EXT_; keep 164
+Loaded 2712 iML1515 IDs from /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/parent-model-generation/reaction_list_iML1515.csv
+iML1515 reactions: 2712
+in iML1515: 37; need kcat (not in model): 127
+BKMS rows: 42539
+manual_curation Excel files: 19
+[1/164] IBTCOAT -> 12 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:13998) AND reviewed:false
+    UniProt reviewed empty; trying unreviewed: (ec:1.2.1.25) AND reviewed:false
+[2/164] OIVD2 -> 11 row(s)
+[3/164] ACLS -> 70 row(s)
+[4/164] KARA1 -> 7 row(s)
+    UniProt paginated ((rhea:24810) AND reviewed:true): 584 proteins in 2 pages
+[5/164] MMM -> 18 row(s)
+    UniProt paginated ((ec:4.2.1.9) AND reviewed:true): 584 proteins in 2 pages
+[6/164] DHAD1 -> 503 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:4.1.1.41) AND reviewed:false
+[7/164] T2ECRD -> 13 row(s)
+[8/164] MMCD -> 84 row(s)
+[9/164] BAAT -> 29 row(s)
+[10/164] ACACT1r -> 73 row(s)
+[11/164] HACD1 -> 194 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:26561) AND reviewed:false
+[12/164] ECOAH1 -> 216 row(s)
+[13/164] HMGCOAS -> 71 row(s)
+[14/164] HMGCOAR -> 68 row(s)
+[15/164] MEVK1 -> 24 row(s)
+[16/164] PMEVK -> 14 row(s)
+[17/164] DPMVD -> 20 row(s)
+[18/164] DXPS -> 1 row(s)
+[19/164] DXPRIi -> 1 row(s)
+[20/164] LMNST -> 16 row(s)
+[21/164] MEPCT -> 1 row(s)
+[22/164] CDPMEK -> 1 row(s)
+[23/164] MECDPS -> 1 row(s)
+[24/164] DMPPS -> 1 row(s)
+[25/164] MECDPDH5 -> 3 row(s)
+[26/164] DMATT -> 104 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[27/164] PKS3MOPN -> 188 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:21581) AND reviewed:false
+[28/164] PPCOAC -> 23 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:12092) AND reviewed:false
+[29/164] ACLDC -> 13 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:54357) AND reviewed:false
+    UniProt reviewed empty; trying unreviewed: (ec:5.1.2.4) AND reviewed:false
+[30/164] ARSR -> 1 row(s)
+[31/164] KIVDIBA -> 5 row(s)
+[32/164] ADHIBO -> 225 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:58438) AND reviewed:false
+[33/164] ADH64M1PTO -> 225 row(s)
+[34/164] IPPS -> 354 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:16293) AND reviewed:false
+[35/164] IPPMIb -> 2 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:10676) AND reviewed:false
+    UniProt reviewed empty; trying unreviewed: (rhea:10893) AND reviewed:false
+[36/164] IPPMIa -> 2 row(s)
+[37/164] IPMD -> 2 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:25079) AND reviewed:false
+[38/164] BFSST -> 31 row(s)
+[39/164] OMCDC -> 1 row(s)
+[40/164] ALR2x -> 1 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[41/164] PPDAC -> 3 row(s)
+[42/164] GRTT -> 113 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:14572) AND reviewed:false
+    UniProt reviewed empty; trying unreviewed: (rhea:11103) AND reviewed:false
+[43/164] PPDD -> 8 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:4.1.2.35) AND reviewed:false
+[44/164] HHO34 -> 1 row(s)
+    UniProt paginated ((rhea:18585) AND reviewed:true): 654 proteins in 2 pages
+[45/164] MGSA -> 145 row(s)
+    UniProt paginated ((ec:5.3.1.1) AND reviewed:true): 654 proteins in 2 pages
+[46/164] TPI -> 524 row(s)
+[47/164] GROS -> 14 row(s)
+[48/164] ACACCT -> 8 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:19730) AND reviewed:false
+[49/164] ALCD20y -> 7 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:54361) AND reviewed:false
+[50/164] 4MOPDC -> 5 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[51/164] ADHIVL -> 36 row(s)
+[52/164] ACACDC -> 26 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:3.1.2.18) AND reviewed:false
+[53/164] ACT2MB -> 8 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[54/164] PKS5M3HN -> 188 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:25178) AND reviewed:false
+[55/164] ALR2 -> 4 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[56/164] NUDF1 -> 92 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[57/164] NUDF2 -> 92 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:1.2.1.25) AND reviewed:false
+[58/164] OIVD1r -> 11 row(s)
+[59/164] BUTAD -> 370 row(s)
+[60/164] SACRD -> 2 row(s)
+[61/164] APINS -> 15 row(s)
+[62/164] ISPS -> 4 row(s)
+[63/164] MalCoA -> 17 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[64/164] MalSAR -> 22 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[65/164] DHBR -> 3 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[66/164] DHBCoR -> 191 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[67/164] DHBAR -> 50 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:10512) AND reviewed:false
+    UniProt paginated ((ec:1.1.1.37) AND reviewed:true): 592 proteins in 2 pages
+[68/164] MDH -> 492 row(s)
+[69/164] HIBTCM -> 2 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[70/164] HIBACL -> 15 row(s)
+[71/164] AFSST -> 13 row(s)
+    UniProt paginated ((ec:1.1.1.-) AND reviewed:true): 7811 proteins in 16 pages
+[72/164] MSBDDH2 -> 6735 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:3.1.2.18) AND reviewed:false
+[73/164] FACOAE50 -> 9 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:3.1.2.18) AND reviewed:false
+[74/164] FACOAE70 -> 9 row(s)
+    UniProt transient 500; retry 1/20
+[75/164] BTDD_RR -> 7 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[76/164] BTER -> 1 row(s)
+[77/164] MSBDDH1 -> 6735 row(s)
+[78/164] OHACT4 -> 4 row(s)
+[79/164] ADH2BO -> 225 row(s)
+[80/164] FRTT -> 107 row(s)
+[81/164] FNDPP -> 3 row(s)
+    UniProt paginated ((ec:4.2.3.-) AND reviewed:true): 2341 proteins in 5 pages
+[82/164] BGDH -> 2034 row(s)
+[83/164] ADHBC -> 147 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:1.2.1.57) AND reviewed:false
+[84/164] AACOAR_syn -> 11 row(s)
+[85/164] ADHBDO -> 232 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:18531) AND reviewed:false
+    UniProt transient 500; retry 1/20
+[86/164] ALCD24xi -> 225 row(s)
+[87/164] PROCOAS -> 2 row(s)
+[88/164] SPT2OBRD -> 41 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:36029) AND reviewed:false
+    UniProt reviewed empty; trying unreviewed: (rhea:50707) AND reviewed:false
+[89/164] ALCD3ir -> 226 row(s)
+[90/164] MMSAD2 -> 5 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:31436) AND reviewed:false
+    UniProt reviewed empty; trying unreviewed: (ec:4.2.1.16) AND reviewed:false
+[91/164] THRD_L -> 3 row(s)
+[92/164] ASTST -> 3 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:2.8.3.1) AND reviewed:false
+[93/164] PPCOATF -> 95 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:21057) AND reviewed:false
+[94/164] LCCOADH -> 2 row(s)
+    UniProt reviewed empty; trying unreviewed: (ec:2.8.3.1) AND reviewed:false
+[95/164] PPCOATF2 -> 97 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:26456) AND reviewed:false
+[96/164] LDH_L -> 241 row(s)
+[97/164] PPCSCT -> 1 row(s)
+[98/164] PCNO -> 5 row(s)
+[99/164] SABST -> 5 row(s)
+[100/164] OHACT2 -> 4 row(s)
+[101/164] MYRCST -> 44 row(s)
+[102/164] ACACT2r -> 2 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:30786) AND reviewed:false
+[103/164] r0393 -> 237 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:23595) AND reviewed:false
+[104/164] ALCD19y -> 3 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:19768) AND reviewed:false
+    UniProt transient 500; retry 1/20
+    UniProt transient 500; retry 2/20
+[105/164] GLYCDH -> 4 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:24531) AND reviewed:false
+[106/164] MTGRR -> 1 row(s)
+    UniProt paginated ((ec:2.3.1.-) AND reviewed:true): 9990 proteins in 20 pages
+[107/164] ACYDG -> 8591 row(s)
+[108/164] LCARR -> 2 row(s)
+    UniProt transient 500; retry 1/20
+    UniProt reviewed empty; trying unreviewed: (rhea:23191) AND reviewed:false
+[109/164] PPCOL -> 21 row(s)
+    UniProt reviewed empty; trying unreviewed: (rhea:45485) AND reviewed:false
+[110/164] 13PPDH -> 4 row(s)
+[111/164] PYRDC -> 34 row(s)
+[112/164] ALCD2x -> 2 row(s)
+    UniProt transient 500; retry 1/20
+    UniProt transient 500; retry 1/20
+[113/164] MTGRS -> 3 row(s)
+[114/164] DHAPT -> 5 row(s)
+[115/164] 3OXCOAT -> 1 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[116/164] TER -> 4 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[117/164] PTB -> 3 row(s)
+[118/164] SSCOARy -> 3 row(s)
+/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/lib/python3.12/site-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+[119/164] BUK1 -> 7 row(s)
+[120/164] DHACOAH -> 216 row(s)
+[121/164] HADPCOADH3 -> 203 row(s)
+[122/164] HACD_MP -> 194 row(s)
+[123/164] ECOAH_MP -> 216 row(s)
+[124/164] ACOAD_MP -> 13 row(s)
+[125/164] TES_MP -> 7 row(s)
+[126/164] TES_MP2 -> 7 row(s)
+[127/164] LEUA_ct -> 354 row(s)
+[128/164] THL_MP -> 193 row(s)
+[129/164] LEUB_ct -> 283 row(s)
+[130/164] KIVD_custom -> 5 row(s)
+[131/164] THL_sub1 -> 7 row(s)
+[132/164] HACD_sub1 -> 194 row(s)
+[133/164] ECOAH_sub1 -> 216 row(s)
+[134/164] ACOAD_sub1 -> 13 row(s)
+[135/164] THL_sub2 -> 8591 row(s)
+[136/164] HACD_sub2 -> 194 row(s)
+[137/164] ECOAH_sub2 -> 216 row(s)
+[138/164] ACOAD_sub2 -> 13 row(s)
+    UniProt paginated ((ec:4.2.1.33) AND reviewed:true): 1077 proteins in 3 pages
+[139/164] LEUCD_ct -> 895 row(s)
+[140/164] THL_sub3 -> 8591 row(s)
+[141/164] HACD_sub3 -> 194 row(s)
+[142/164] ECOAH_sub3 -> 216 row(s)
+[143/164] ACOAD_sub3 -> 13 row(s)
+[144/164] TES_sub -> 65 row(s)
+[145/164] THL_iso -> 193 row(s)
+[146/164] HACD_iso -> 194 row(s)
+[147/164] ECOAH_iso -> 216 row(s)
+[148/164] ACOAD_iso -> 13 row(s)
+[149/164] TES_iso -> 7 row(s)
+[150/164] THL_p2 -> 193 row(s)
+[151/164] HACD_p2 -> 194 row(s)
+[152/164] ECOAH_p2 -> 216 row(s)
+[153/164] TES_seb -> 65 row(s)
+[154/164] ACOAD_p2 -> 13 row(s)
+[155/164] THL_pt -> 193 row(s)
+[156/164] HACD_pt -> 194 row(s)
+[157/164] ECOAH_pt -> 216 row(s)
+[158/164] ACOAD_pt -> 13 row(s)
+[159/164] ACOAD_adp -> 13 row(s)
+[160/164] THL_2mb -> 193 row(s)
+[161/164] TES_adp -> 65 row(s)
+[162/164] HACD_2mb -> 194 row(s)
+[163/164] ECOAH_2mb -> 216 row(s)
+[164/164] ACOAD_2mb -> 126 row(s)
+
+Saved 55131 rows -> /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/retrieval_raw.csv
+source
+EC                 52228
+Rhea                1881
+manual_curation      898
+BiGG                 122
+BiGG_no_GPR            1
+Not found              1
+Name: count, dtype: int64
+retrieval_missing_protein: 2 reactions -> /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/retrieval_missing_protein.csv
+SMILES map size: 254
+reaction_gpr_table: 164 rows
+protein_table: 5679 rows
+protein_reaction: 55129 rows
+catpred_input_combined_reactants: 51765 rows
+heterologous_missing_protein: 2 rows -> /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/heterologous_missing_protein.csv
+protein_reaction rows with full RDKit-valid substrate SMILES: 55129/55129
+========================================================================
+SMILES audit (non-cofactor mets in protein_reaction)
+OK: every substrate/product has an RDKit-valid SMILES.
+========================================================================
+Wrote SMILES audit log: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/smiles_validation_log.csv
+CatPred rows (non-iML1515 only): 51765
+Done.

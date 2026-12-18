@@ -1,0 +1,33 @@
+======================================================================
+MINIMUM COVER CALCULATION LOG
+======================================================================
+
+File: a50_b6.csv
+Alpha: 50, Beta: 6
+Threshold: 0.5
+Solver: gurobi
+Max Solutions: 1
+Tolerance: 1e-08
+
+======================================================================
+RESULTS
+======================================================================
+Success: True
+Min Cover: 7
+Solution Indices: [70, 485, 892, 971, 2371, 3800, 4023]
+Objective Value: 7.0
+
+======================================================================
+FULL GUROBI OUTPUT (STDOUT)
+======================================================================
+Products below compatibility in all designs (29/148): ['23ddhb', '2amsa', '2aobut', '4abut', '4abutn', '4hbz', 'aact', 'acg5sa', 'acglu', 'acser', 'actp', 'akg', 'appl', 'athr__L', 'bglycogen', 'fum', 'gal', 'ggptrc', 'ghb_endo', 'glu__D', 'glu__L', 'gly', 'glyc__R', 'glycogen', 'mal__L', 's7p', 'ser__L', 'sucsal_endo', 'tre']
+Minimal cover size: 7
+Covers (Solution index) 	 Objective value:
+[70, 485, 892, 971, 2371, 3800, 4023] 	 7.0
+
+
+======================================================================
+STDERR (if any)
+======================================================================
+/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py:46: DtypeWarning: Columns (2,5,10,13,14,15,19,27,29,31,41,44,46,47,49,53,54,59,61,73,74,76,79,82,84,85,90,96,105,120,128,129,132,137,139,140,145) have mixed types. Specify dtype option on import or set low_memory=False.
+  df = pd.read_csv(args.pf_path)

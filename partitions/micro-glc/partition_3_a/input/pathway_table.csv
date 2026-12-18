@@ -1,0 +1,75 @@
+id,name,rxns,product_id,product_tags,precursor_ids,litref,notes,secretion_id,formula,C
+met_MP2TN,2-methylpentanoate,"['MMM', 'MMCD', 'MP2TNP']",met_MP2TN,ester,succoa,,,EX_met_MP2TN_c,C6H11O2,6.0
+met_88764,ethyl butyrate,"['ACACT1r', 'HACD1', 'ECOAH1', 'T2ECRD', 'BAAT']",met_88764,ester,accoa,,,EX_met_88764_c,C6H12O2,6.0
+limnen,(4S)-limonene,"['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'LMNST']",limnen,terpene,"pyr, g3p, accoa",,,EX_limnen_c,C10H16,10.0
+met_15687,(S)-acetoin,"['ACLS', 'ACLDC', 'ARSR']",met_15687,ketone,pyr,,,EX_met_15687_c,C4H8O2,4.0
+met_M2P2TEN,(E)-2-methyl-2-pentenoate,"['MMM', 'MMCD', 'M2P2TENP']",met_M2P2TEN,ester,succoa,,,EX_met_M2P2TEN_c,C6H9O2,6.0
+met_10418,trans-beta-farnesene,"['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'BFSST']",met_10418,terpene,"pyr, g3p, accoa",,,EX_met_10418_c,C15H24,15.0
+met_17128_path_1,adipate(2-),['ADPR'],met_17128,organic acid,"accoa, succoa",,,EX_met_17128_c,C6H8O4,6.0
+subeac,suberate(2-),['SUBSP'],subeac,organic acid,"accoa, succoa",,,EX_subeac_c,C8H12O4,8.0
+3mb,isovalerate,"['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', '4MOPDC', 'ADHIVL']",3mb,ester,"pyr, accoa",,,EX_3mb_c,C5H9O2,5.0
+met_76283,sebacate(2-),['SEBSP'],met_76283,organic acid,"accoa, succoa",,,EX_met_76283_c,C10H16O4,10.0
+met_62898,isopentenyl alcohol,"['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2']",met_62898,alcohol,"pyr, g3p, accoa",,,EX_met_62898_c,C5H10O,5.0
+met_28660,(-)-alpha-pinene,"['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'APINS']",met_28660,terpene,"pyr, g3p, accoa",,,EX_met_28660_c,C10H16,10.0
+met_35194,isoprene,"['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ISPS']",met_35194,terpene,"pyr, g3p, accoa",,,EX_met_35194_c,C5H8,5.0
+met_DHBA,"2,4-dihydroxybutyraldehyde","['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR']",met_DHBA,aldehyde,oaa,,,EX_met_DHBA_c,C4H8O3,4.0
+actn__R,(R)-acetoin,"['ACLS', 'ACLDC']",actn__R,ketone,pyr,,,EX_actn__R_c,C4H8O2,4.0
+btd_RR,"(R,R)-butane-2,3-diol","['ACLS', 'ACLDC', 'BTDD_RR']",btd_RR,alcohol,pyr,,,EX_btd_RR_c,C4H10O2,4.0
+hpta,heptanoate,"['MMM', 'MMCD', 'CCE1', 'CCE2', 'FACOAE70']",hpta,organic acid,"accoa, succoa",,,EX_hpta_c,C7H13O2,7.0
+ggdp,"2-trans,6-trans,10-trans-geranylgeranyl diphosphate(3-)","['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FRTT']",ggdp,terpene,"pyr, g3p, accoa",,,EX_ggdp_c,C20H33O7P2,20.0
+met_16812,"(S,S)-butane-2,3-diol","['ACLS', 'ACLDC', 'ARSR', 'SACRD']",met_16812,alcohol,pyr,,,EX_met_16812_c,C4H10O2,4.0
+iamoh,isoamylol,"['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', '4MOPDC', 'ALCD24xi']",iamoh,alcohol,"pyr, accoa",,,EX_iamoh_c,C5H12O,5.0
+met_DHB,"2,4-dihydroxybutyrate","['MDH', 'MalCoA', 'MalSAR', 'DHBR']",met_DHB,organic acid,oaa,,,EX_met_DHB_c,C4H7O4,4.0
+ppoh_path_3,propan-1-ol,"['TPI', 'MGSA', 'ALR2x', 'PPDAC', 'PPDD', 'ALCD3ir']",ppoh,alcohol,"accoa, succoa, oaa",,,EX_ppoh_c,C3H8O,3.0
+ppoh_path_2,propan-1-ol,"['PCNO', 'PPCSCT', 'LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'MMSAD2', 'ALCD3ir']",ppoh,alcohol,"accoa, succoa, oaa",,,EX_ppoh_c,C3H8O,3.0
+acryl,acrylate,"['LDH_L', 'PPCOATF', 'LCCOADH', 'ACYDG']",acryl,organic acid,"pyr, accoa",,,EX_acryl_c,C3H3O2,3.0
+iamac,isoamyl acetate,"['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'OHACT2', '4MOPDC', 'ALCD24xi']",iamac,ester,"pyr, accoa",,,EX_iamac_c,C7H14O2,7.0
+for,formate,['EX_for_e'],for,organic acid,pyr,,,EX_for_e,CHO2,1.0
+octa,octanoate,"['T2ECRD', 'ACACT2r', 'EX_octa_c']",octa,fatty acid,accoa,,,EX_octa_c,C8H15O2,8.0
+glyc_path_2,glycerol,"['r0393', 'ALCD19y', 'EX_glyc_c']",glyc,alcohol,g3p,,,EX_glyc_c,C3H8O3,3.0
+ipdp,isopentenyl diphosphate(3-),"['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_ipdp_c']",ipdp,isoprenoid,accoa,,,EX_ipdp_c,C5H9O7P2,5.0
+13ppd,"propane-1,3-diol","['GLYCDH', 'EX_13ppd_c']",13ppd,alcohol,g3p,,,EX_13ppd_c,C3H8O2,3.0
+val__L,L-valine zwitterion,['EX_val__L_c'],val__L,amino acid,pyr,,,EX_val__L_c,C5H11NO2,5.0
+hxa,hexanoate,"['T2ECRD', 'ACACT2r', 'EX_hxa_c']",hxa,fatty acid,accoa,,,EX_hxa_c,C6H11O2,6.0
+ac,acetate,['EX_ac_e'],ac,organic acid,accoa,,,EX_ac_e,C2H3O2,2.0
+ppa_path_1,propionate,"['PPCOL', 'EX_ppa_c']",ppa,organic acid,oaa,,,EX_ppa_c,C3H5O2,3.0
+13ppd_path_1,"propane-1,3-diol","['GLYCDH', '13PPDH', 'EX_13ppd_c']",13ppd,alcohol,g3p,,,EX_13ppd_c,C3H8O2,3.0
+13ppd_path_2,"propane-1,3-diol","['GLYCDH', 'EX_13ppd_c']",13ppd,alcohol,g3p,,,EX_13ppd_c,C3H8O2,3.0
+lac__L,(S)-lactate,"['LDH_L', 'EX_lac__L_c']",lac__L,organic acid,pyr,,,EX_lac__L_c,C3H5O3,3.0
+acald,acetaldehyde,"['PYRDC', 'EX_acald_c']",acald,aldehyde,pyr,,,EX_acald_c,C2H4O,2.0
+alac__S,(2S)-2-hydroxy-2-methyl-3-oxobutanoate,['EX_alac__S_c'],alac__S,organic acid,pyr,,,EX_alac__S_c,C5H7O4,5.0
+etoh,ethanol,"['PYRDC', 'ALCD2x', 'EX_etoh_e']",etoh,alcohol,pyr,,,EX_etoh_e,C2H6O,2.0
+ppa,propionate,"['SPT2OBRD', 'EX_ppa_c']",ppa,organic acid,oaa,,,EX_ppa_c,C3H5O2,3.0
+4mop,4-methyl-2-oxopentanoate,['EX_4mop_c'],4mop,organic acid,pyr,,,EX_4mop_c,C6H9O3,6.0
+glyc_path_3,glycerol,"['r0393', 'EX_glyc_c']",glyc,alcohol,g3p,,,EX_glyc_c,C3H8O3,3.0
+sucsal,4-oxobutanoate,"['SSCOARy', 'EX_sucsal_c']",sucsal,organic acid,akg,,,EX_sucsal_c,C4H5O3,4.0
+23ddhb,"2,3-Dihydro-2,3-dihydroxybenzoate",['EX_23ddhb_c'],23ddhb,aromatic acid,e4p,,,EX_23ddhb_c,C7H7O4,7.0
+23dhmb,"(R)-2,3-Dihydroxy-3-methylbutanoate",['EX_23dhmb_c'],23dhmb,organic acid,pyr,,,EX_23dhmb_c,C5H9O4,5.0
+2amsa,2-Aminomalonate semialdehyde,['EX_2amsa_c'],2amsa,aldehyde,3pg,,,EX_2amsa_c,C3H5NO3,3.0
+4abut,4-Aminobutanoate,['EX_4abut_c'],4abut,amino acid derivative,akg,,,EX_4abut_c,C4H9NO2,4.0
+4hbz,4-Hydroxybenzoate,['EX_4hbz_c'],4hbz,aromatic acid,e4p,,,EX_4hbz_c,C7H5O3,7.0
+acald_endo,Acetaldehyde,['EX_acald_c'],acald,aldehyde,pyr,,,EX_acald_c,C2H4O,2.0
+acg5sa,N-Acetyl-L-glutamate 5-semialdehyde,['EX_acg5sa_c'],acg5sa,aldehyde,akg,,,EX_acg5sa_c,C7H10NO4,7.0
+acglu,N-Acetyl-L-glutamate,['EX_acglu_c'],acglu,amino acid derivative,akg,,,EX_acglu_c,C7H9NO5,7.0
+acser,O-Acetyl-L-serine,['EX_acser_c'],acser,amino acid derivative,3pg,,,EX_acser_c,C5H9NO4,5.0
+ala__D,D-Alanine,['EX_ala__D_c'],ala__D,amino acid,pyr,,,EX_ala__D_c,C3H7NO2,3.0
+appl,1-Aminopropan-2-ol,['EX_appl_c'],appl,alcohol,3pg,,,EX_appl_c,C3H10NO,3.0
+athr__L,L-Allo-threonine,['EX_athr__L_c'],athr__L,amino acid,3pg,,,EX_athr__L_c,C4H9NO3,4.0
+bglycogen,Branching glycogen,['EX_bglycogen_c'],bglycogen,carbohydrate,g6p,,,EX_bglycogen_c,C6H10O5,6.0
+ddca,Dodecanoate (n-C12:0),['EX_ddca_c'],ddca,fatty acid,accoa,,,EX_ddca_c,C12H23O2,12.0
+ddcap,Dodecanoly-phosphate (n-C12:0),['EX_ddcap_c'],ddcap,fatty acid derivative,accoa,,,EX_ddcap_c,C12H24O5P1,12.0
+etoh_endo,Ethanol,['EX_etoh_e'],etoh,alcohol,pyr,,,EX_etoh_e,C2H6O,2.0
+fum,Fumarate,['EX_fum_c'],fum,organic acid,oaa,,,EX_fum_c,C4H2O4,4.0
+gal,D-Galactose,['EX_gal_c'],gal,carbohydrate,g6p,,,EX_gal_c,C6H12O6,6.0
+ggptrc,Gamma-glutamyl-putrescine,['EX_ggptrc_c'],ggptrc,amine,akg,,,EX_ggptrc_c,C9H20O3N3,9.0
+ghb_endo,Gamma-hydroxybutyrate,['EX_ghb_c'],ghb,organic acid,akg,,,EX_ghb_c,C4H7O3,4.0
+hdcea,Hexadecenoate (n-C16:1),['EX_hdcea_c'],hdcea,fatty acid,accoa,,,EX_hdcea_c,C16H29O2,16.0
+lac__D,D-Lactate,['EX_lac__D_e'],lac__D,organic acid,pyr,,,EX_lac__D_e,C3H5O3,3.0
+octapb,Octanoate (protein bound),['EX_octapb_c'],octapb,fatty acid derivative,accoa,,,EX_octapb_c,C8H15O,8.0
+ppa_endo,Propionate (n-C3:0),['EX_ppa_c'],ppa,organic acid,oaa,,,EX_ppa_c,C3H5O2,3.0
+s7p,Sedoheptulose 7-phosphate,['EX_s7p_c'],s7p,carbohydrate,r5p,,,EX_s7p_c,C7H13O10P,7.0
+ser__L,L-Serine,['EX_ser__L_e'],ser__L,amino acid,3pg,,,EX_ser__L_e,C3H7NO3,3.0
+sucsal_endo,Succinic semialdehyde,['EX_sucsal_c'],sucsal,organic acid,akg,,,EX_sucsal_c,C4H5O3,4.0
+tre,Trehalose,['EX_tre_c'],tre,carbohydrate,g6p,,,EX_tre_c,C12H22O11,12.0
+ttdcea,Tetradecenoate (n-C14:1),['EX_ttdcea_c'],ttdcea,fatty acid,accoa,,,EX_ttdcea_c,C14H25O2,14.0
+ttdceap,Tetradecanoyl-phosphate (n-C14:1),['EX_ttdceap_c'],ttdceap,fatty acid derivative,accoa,,,EX_ttdceap_c,C14H26O5P,14.0

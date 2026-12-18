@@ -1,0 +1,119 @@
+#!/bin/bash
+
+# Notes:
+# 	- Since module minimization is relatively slow, the population is processed first to drop duplicates and non-pareto optimal solutions and then module minimization is done. Then duplicates are dropped again (Module minimzation also has looser objective value tolerance so more new unique solutions might also become dominated)
+
+set -e
+
+if [ "$#" != "1" ]; then
+	echo "error. usage: $0 case_path" && exit
+else
+	case_path=$1
+fi
+
+
+# Consolidate pops
+# eval "${MODCELLHPC_S_PATH}/benchmark/consolidate_pops $case_path"
+
+# problem_path=$(cut -f1 "$case_path/case_info.tsv")
+base_output_path="${case_path}/Analysis/partitions"
+mkdir -p "$base_output_path"
+
+interm_pop="t_interm.pop"
+minimized_pop="t_min.pop"
+partitions_base="$case_path/Results/partitions"
+
+# Create single log file for all processing
+log_file="${base_output_path}/process.log"
+echo "=== Starting processing - $(date) ===" | tee "$log_file"
+echo "" | tee -a "$log_file"
+
+# Loop through all subdirectories in partitions folder
+for partition_folder in "$partitions_base"/*/ ; do
+	
+	if [ ! -d "$partition_folder" ]; then
+		continue
+	fi
+	
+	partition_name=$(basename "$partition_folder")
+	echo "=== Processing partition folder: $partition_name ===" | tee -a "$log_file"
+	
+	# Set problem_path for this partition
+	problem_path="${case_path}/partition_problems/${partition_name}/"
+	
+	# Create corresponding output folder
+	output_path="${base_output_path}/${partition_name}/results"
+	mkdir -p "$output_path"
+	
+	# Process all .pop files in this partition folder
+	for fullfile in "$partition_folder"/*.pop ; do
+		
+		if [ ! -f "$fullfile" ]; then
+			continue
+		fi
+
+		# Obtain info
+		echo "$fullfile"
+		echo "$partition_folder"
+		# Extract alpha and beta from filename (format: *-alpha-beta_*.pop)
+		filename=$(basename "$fullfile" .pop)
+		alpha=$(echo "$filename" | sed -nE 's/.*-([0-9]+)-[0-9]+_.*/\1/p')
+		beta=$(echo "$filename" | sed -nE 's/.*-[0-9]+-([0-9]+)_.*/\1/p')
+		case_n="$filename"
+		echo $alpha, $beta, $case_n
+
+		echo "" | tee -a "$log_file"
+		echo "=== Processing $partition_name/$case_n - $(date) ===" | tee -a "$log_file"
+
+		# # # Convert to csv (drop duplicates and non-pareto optimal)
+		output_file="${output_path}/${case_n}_not_minimized.csv"
+		eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $fullfile --alpha=$alpha --output_path=$output_file " 2>&1 | tee -a "$log_file"
+
+
+		# # Minimize module reactions
+		# ## Convert csv back to pop
+		eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/csv2pop.py $problem_path $output_file -o $interm_pop" 2>&1 | tee -a "$log_file"
+
+
+		if [ "$beta" -ge 1 ]; then # minimizer does not make sense otherwise
+			## Run minimizer
+			objective_type="wgcp"
+			population_size=$(grep -c "#INDIVIDUAL" < "$interm_pop")
+			echo $population_size | tee -a "$log_file"
+			eval "${MODCELLHPC_PATH}/src/modcell $problem_path $minimized_pop --initial_population=$interm_pop --objective_type=$objective_type --alpha=$alpha --beta=$beta --population_size=$population_size --minimize_modules" 2>&1 | tee -a "$log_file"
+			## Convert pop to csv
+			output_file2="${output_path}/${case_n}.csv"
+			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $minimized_pop -a $alpha -o $output_file2 " 2>&1 | tee -a "$log_file"
+
+		else
+			echo "No module minimzation performed due to beta=0"
+			# Rename csv without module minimzation
+			output_file2="${output_path}/${case_n}.csv"
+			cp "$output_file" "$output_file2"
+		fi
+
+		## Coalesce modules
+		output_file3="${output_path}/${case_n}_coal.csv"
+		eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_coalesce_modules.py $output_file2 -o $output_file3 " 2>&1 | tee -a "$log_file"
+
+		##  Shift index
+		output_file4="${output_path}/${case_n}_shift.csv"
+		eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_shiftindex.py $output_file3 -o $output_file4 " 2>&1 | tee -a "$log_file"
+
+		## Rename final file and remove intermediates
+		mv "$output_file4" "${output_path}/a${alpha}_b${beta}.csv"
+		rm "$output_file" "$output_file2" "$output_file3"
+
+		echo "Completed processing $partition_name/$case_n - $(date)" | tee -a "$log_file"
+
+	done
+	
+	echo "=== Completed partition folder: $partition_name ===" | tee -a "$log_file"
+	echo "" | tee -a "$log_file"
+
+done
+
+echo "" | tee -a "$log_file"
+echo "=== All processing completed - $(date) ===" | tee -a "$log_file"
+
+rm "$interm_pop"

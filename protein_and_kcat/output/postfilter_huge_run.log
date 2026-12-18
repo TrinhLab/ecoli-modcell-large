@@ -1,0 +1,35 @@
+========================================================================
+Post-filter huge reaction proteins (Bacteria+Fungi, cap 500+500)
+UTC: 2026-11-02T09:02:08.892842+00:00
+threshold=1000 max_per_kingdom=500
+========================================================================
+Huge reactions (>1000): 6
+  ACYDG: 8591
+  BGDH: 2034
+  MSBDDH1: 6735
+  MSBDDH2: 6735
+  THL_sub2: 8591
+  THL_sub3: 8591
+Backup: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/pre_euk_filter/protein_reaction_20261102T090209Z.csv
+Backup: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/pre_euk_filter/protein_table_20261102T090209Z.csv
+Backup: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/pre_euk_filter/catpred_input_combined_reactants_20261102T090209Z.csv
+Loaded organism cache entries: 505
+Loading NCBI names from /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/ncbi_taxdump/names.dmp ...
+  name keys: 3,501,490
+Loading NCBI nodes from /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/ncbi_taxdump/nodes.dmp ...
+  nodes: 3,024,931
+Organism classification (local NCBI): 2309 unique -> bacteria=1226, fungi=419, drop=664 (unresolved/non-target=469)
+ACYDG: 8591 -> drop_euk 6279 (bact 5249, fungi 1030) -> final 1000 (capped=1)
+BGDH: 2034 -> drop_euk 1319 (bact 1065, fungi 254) -> final 754 (capped=1)
+MSBDDH1: 6735 -> drop_euk 4823 (bact 4075, fungi 748) -> final 1000 (capped=1)
+MSBDDH2: 6735 -> drop_euk 4823 (bact 4075, fungi 748) -> final 1000 (capped=1)
+THL_sub2: 8591 -> drop_euk 6279 (bact 5249, fungi 1030) -> final 1000 (capped=1)
+THL_sub3: 8591 -> drop_euk 6279 (bact 5249, fungi 1030) -> final 1000 (capped=1)
+heterologous_missing_protein: 2 rows -> /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/heterologous_missing_protein.csv
+------------------------------------------------------------------------
+protein_reaction: 55129 -> 19606
+protein_table: 2612
+catpred_input_combined_reactants: 16242
+filter log: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat/output/huge_reaction_euk_filter_log.csv
+Done. retrieval_raw.csv left unchanged.
+Re-run CatPred on the new catpred_input_combined_reactants.csv.

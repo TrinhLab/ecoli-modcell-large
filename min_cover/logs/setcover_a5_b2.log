@@ -1,0 +1,31 @@
+======================================================================
+MINIMUM COVER CALCULATION LOG
+======================================================================
+
+File: a5_b2.csv
+Alpha: 5, Beta: 2
+Threshold: 0.5
+Solver: gurobi
+Max Solutions: 1
+Tolerance: 1e-08
+
+======================================================================
+RESULTS
+======================================================================
+Success: True
+Min Cover: 10
+Solution Indices: [2, 69, 204, 225, 422, 525, 604, 783, 791, 940]
+Objective Value: 10.0
+
+======================================================================
+FULL GUROBI OUTPUT (STDOUT)
+======================================================================
+Products below compatibility in all designs (32/148): ['met_87755', 'met_M2P2TEN', 'met_17128_path_1', '23ddhb', '2amsa', '2aobut', '4abut', '4abutn', '4hbz', 'aact', 'acg5sa', 'acglu', 'acser', 'actp', 'akg', 'appl', 'athr__L', 'bglycogen', 'fum', 'gal', 'ggptrc', 'ghb_endo', 'glu__D', 'glu__L', 'gly', 'glyc__R', 'glycogen', 'mal__L', 's7p', 'ser__L', 'sucsal_endo', 'tre']
+Minimal cover size: 10
+Covers (Solution index) 	 Objective value:
+[2, 69, 204, 225, 422, 525, 604, 783, 791, 940] 	 10.0
+
+
+======================================================================
+STDERR (if any)
+======================================================================

@@ -1,0 +1,166 @@
+#!/bin/bash
+
+# Notes:
+# 	- Since module minimization is relatively slow, the population is processed first to drop duplicates and non-pareto optimal solutions and then module minimization is done. Then duplicates are dropped again (Module minimzation also has looser objective value tolerance so more new unique solutions might also become dominated)
+#	- This parallel version runs multiple files concurrently across all partitions and skips files that have already been processed
+
+set -e
+
+if [ "$#" != "1" ]; then
+	echo "error. usage: $0 case_path" && exit
+else
+	case_path=$1
+fi
+
+# Use SLURM allocated CPUs if available, otherwise use specified value
+if [ -n "$SLURM_CPUS_ON_NODE" ]; then
+    MAX_PARALLEL_JOBS=$SLURM_CPUS_ON_NODE
+    echo "Using $MAX_PARALLEL_JOBS parallel jobs (from SLURM allocation)"
+else
+    MAX_PARALLEL_JOBS=8
+    echo "Using $MAX_PARALLEL_JOBS parallel jobs (default)"
+fi
+
+# Consolidate pops
+# eval "${MODCELLHPC_S_PATH}/benchmark/consolidate_pops $case_path"
+
+# problem_path=$(cut -f1 "$case_path/case_info.tsv")
+base_output_path="${case_path}/Analysis/partitions/micro-glc"
+mkdir -p "$base_output_path"
+
+partitions_base="$case_path/Results/partitions/micro-glc"
+
+# Create single log file for all processing
+log_file="${base_output_path}/process_parallel.log"
+echo "=== Starting parallel processing - $(date) ===" | tee "$log_file"
+echo "=== Using $MAX_PARALLEL_JOBS parallel jobs ===" | tee -a "$log_file"
+echo "" | tee -a "$log_file"
+
+# Counter for total files and skipped files
+total_files=0
+skipped_files=0
+processed_files=0
+
+# Loop through all subdirectories in partitions folder
+for partition_folder in "$partitions_base"/*/ ; do
+	
+	if [ ! -d "$partition_folder" ]; then
+		continue
+	fi
+	
+	partition_name=$(basename "$partition_folder")
+	echo "=== Found partition folder: $partition_name ===" | tee -a "$log_file"
+	
+	# Set problem_path for this partition
+	problem_path="${case_path}/partition_problems/micro-glc/${partition_name}/"
+	
+	# Create corresponding output folder
+	output_path="${base_output_path}/${partition_name}/results"
+	mkdir -p "$output_path"
+	mkdir -p "${output_path}/backup"
+	
+	# Process all .pop files in this partition folder
+	for fullfile in "$partition_folder"/*.pop ; do
+		
+		if [ ! -f "$fullfile" ]; then
+			continue
+		fi
+
+		total_files=$((total_files + 1))
+
+		# Extract alpha and beta from filename (format: *-alpha-beta_*.pop)
+		filename=$(basename "$fullfile" .pop)
+		alpha=$(echo "$filename" | sed -nE 's/.*-([0-9]+)-[0-9]+_.*/\1/p')
+		beta=$(echo "$filename" | sed -nE 's/.*-[0-9]+-([0-9]+)_.*/\1/p')
+		case_n="$filename"
+		
+		# Skip if output file already exists
+		if [ -f "${output_path}/a${alpha}_b${beta}.csv" ]; then
+			echo "Skipping $partition_name/$case_n - output file a${alpha}_b${beta}.csv already exists" | tee -a "$log_file"
+			skipped_files=$((skipped_files + 1))
+			continue
+		fi
+
+		# Wait if we've reached the max number of background jobs
+		while [ $(jobs -r | wc -l) -ge $MAX_PARALLEL_JOBS ]; do
+			sleep 1
+		done
+
+		processed_files=$((processed_files + 1))
+
+		(
+			# Obtain info
+			echo "$fullfile"
+			echo "$partition_folder"
+			echo $alpha, $beta, $case_n
+
+			# Use unique temp files per job to avoid conflicts
+			interm_pop="t_interm_${partition_name}_${case_n}.pop"
+			minimized_pop="t_min_${partition_name}_${case_n}.pop"
+
+			echo "" | tee -a "$log_file"
+			echo "=== Processing $partition_name/$case_n - $(date) ===" | tee -a "$log_file"
+
+			# # # Convert to csv (drop duplicates and non-pareto optimal)
+			output_file="${output_path}/${case_n}_not_minimized.csv"
+			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $fullfile --alpha=$alpha --output_path=$output_file " 2>&1 | tee -a "$log_file"
+
+
+			# # Minimize module reactions
+			# ## Convert csv back to pop
+			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/csv2pop.py $problem_path $output_file -o $interm_pop" 2>&1 | tee -a "$log_file"
+
+
+			if [ "$beta" -ge 1 ]; then # minimizer does not make sense otherwise
+				## Run minimizer
+				objective_type="wgcp"
+				population_size=$(grep -c "#INDIVIDUAL" < "$interm_pop")
+				echo $population_size | tee -a "$log_file"
+				eval "${MODCELLHPC_PATH}/src/modcell $problem_path $minimized_pop --initial_population=$interm_pop --objective_type=$objective_type --alpha=$alpha --beta=$beta --population_size=$population_size --minimize_modules" 2>&1 | tee -a "$log_file"
+				## Convert pop to csv
+				output_file2="${output_path}/${case_n}.csv"
+				eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $minimized_pop -a $alpha -o $output_file2 " 2>&1 | tee -a "$log_file"
+
+			else
+				echo "No module minimzation performed due to beta=0"
+				# Rename csv without module minimzation
+				output_file2="${output_path}/${case_n}.csv"
+				cp "$output_file" "$output_file2"
+			fi
+
+			## Coalesce modules
+			output_file3="${output_path}/${case_n}_coal.csv"
+			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_coalesce_modules.py $output_file2 -o $output_file3 " 2>&1 | tee -a "$log_file"
+
+			##  Shift index
+			output_file4="${output_path}/${case_n}_shift.csv"
+			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_shiftindex.py $output_file3 -o $output_file4 " 2>&1 | tee -a "$log_file"
+
+			## Rename final file and remove intermediates
+			mv "$output_file4" "${output_path}/a${alpha}_b${beta}.csv"
+			# Move intermediates to backup folder for tracking
+			mv "$output_file" "$output_file2" "$output_file3" "${output_path}/backup/" 2>/dev/null || true
+
+			# Clean up job-specific temp files
+			rm -f "$interm_pop" "$minimized_pop"
+
+			echo "Completed processing $partition_name/$case_n - $(date)" | tee -a "$log_file"
+
+		) &  # Run in background
+
+	done
+
+done
+
+# Wait for all background jobs to complete
+echo "" | tee -a "$log_file"
+echo "=== Waiting for all background jobs to complete... ===" | tee -a "$log_file"
+wait
+
+echo "" | tee -a "$log_file"
+echo "=== Processing Summary ===" | tee -a "$log_file"
+echo "Total files found: $total_files" | tee -a "$log_file"
+echo "Files skipped (already processed): $skipped_files" | tee -a "$log_file"
+echo "Files processed in this run: $processed_files" | tee -a "$log_file"
+echo "" | tee -a "$log_file"
+echo "=== All processing completed - $(date) ===" | tee -a "$log_file"

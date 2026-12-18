@@ -1,0 +1,31 @@
+======================================================================
+MINIMUM COVER CALCULATION LOG
+======================================================================
+
+File: a4_b1.csv
+Alpha: 4, Beta: 1
+Threshold: 0.5
+Solver: gurobi
+Max Solutions: 1
+Tolerance: 1e-08
+
+======================================================================
+RESULTS
+======================================================================
+Success: True
+Min Cover: 11
+Solution Indices: [20, 21, 25, 39, 53, 173, 201, 267, 320, 361, 391]
+Objective Value: 11.0
+
+======================================================================
+FULL GUROBI OUTPUT (STDOUT)
+======================================================================
+Products below compatibility in all designs (55/148): ['limnen', 'met_87755', 'mev__R', 'met_M2P2TEN', 'met_10418', 'met_17447', 'met_17128_path_1', '3mb', 'met_48946', 'met_62898', 'met_28660', 'met_35194', 'met_10280', 'pta', 'met_88063', 'ggdp', 'met_16619', 'met_61677', 'met_DHB', 'met_50029', 'met_17221', 'ipdp', 'frdp', '4mop', 'sucsal', 'grdp', '23ddhb', '2amsa', '2aobut', '4abut', '4abutn', '4hbz', 'aact', 'acg5sa', 'acglu', 'acser', 'actp', 'akg', 'appl', 'athr__L', 'bglycogen', 'fum', 'gal', 'ggptrc', 'ghb_endo', 'glu__D', 'glu__L', 'gly', 'glyc__R', 'glycogen', 'mal__L', 's7p', 'ser__L', 'sucsal_endo', 'tre']
+Minimal cover size: 11
+Covers (Solution index) 	 Objective value:
+[20, 21, 25, 39, 53, 173, 201, 267, 320, 361, 391] 	 11.0
+
+
+======================================================================
+STDERR (if any)
+======================================================================

@@ -1,0 +1,473 @@
+pFBA run started : 2026-04-22 02:45:15
+design rows : 1  |  pathways : all  |  CPUs : 1
+--------------------------------------------------------------------------------
+[02:45:15] design=5 | started | 5 deletions | 148 pathways
+[02:45:15] design=5 | WT biomass = 0.354546
+[02:45:15] design=5 | IBTCOAT in ['ACLS', 'KARA1', 'DHAD1', 'OIVD2', 'IBTCOAT'], (0, 1000)
+[02:45:15] design=5 | OIVD2 in ['ACLS', 'KARA1', 'DHAD1', 'OIVD2', 'IBTCOAT'], (0, 1000)
+[02:45:15] design=5 | pathway 1/148 (ibt) growth=0.1593  prod=0.0000  t=0.4s
+[02:45:15] design=5 | MP2TNP in ['MMM', 'MMCD', 'MP2TNP'], (0, 1000)
+[02:45:15] design=5 | MMM, succoa_c --> mmcoa__S_c, (0, 1000.0)
+[02:45:15] design=5 | MMCD, h_c + mmcoa__S_c --> co2_c + ppcoa_c, (0, 1000.0)
+[02:45:15] design=5 | MP2TNP, h_c + 2.0 nadh_c + 2.0 ppcoa_c --> 2.0 coa_c + met_MP2TN_c + 2.0 nad_c, (0, 1000)
+[02:45:15] design=5 | ALCD2x, etoh_c + nad_c --> acald_c + h_c + nadh_c, (0, 0)
+[02:45:15] design=5 | PFL, coa_c + pyr_c --> accoa_c + for_c, (0, 0)
+[02:45:15] design=5 | ATPS4rpp, adp_c + 4.0 h_p + pi_c <=> atp_c + h2o_c + 3.0 h_c, (-1000.0, 1000.0)
+[02:45:15] design=5 | PGCD, 3pg_c + nad_c --> 3php_c + h_c + nadh_c, (0, 0)
+[02:45:15] design=5 | LDH_D, lac__D_c + nad_c --> h_c + nadh_c + pyr_c, (0, 0)
+[02:45:15] design=5 | EX_met_MP2TN_c, met_MP2TN_c --> , (0, 1000)
+[02:45:15] design=5 | pathway 2/148 (met_MP2TN) growth=0.2441  prod=0.0000  t=0.4s
+[02:45:15] design=5 | T2ECRD in ['ACACT1r', 'HACD1', 'ECOAH1', 'T2ECRD', 'BAAT'], (0, 1000)
+[02:45:15] design=5 | BAAT in ['ACACT1r', 'HACD1', 'ECOAH1', 'T2ECRD', 'BAAT'], (-1000, 1000)
+[02:45:15] design=5 | pathway 3/148 (met_88764) growth=0.1593  prod=0.0000  t=0.5s
+[02:45:15] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'LMNST'], (0, 1000)
+[02:45:15] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'LMNST'], (0, 1000)
+[02:45:15] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'LMNST'], (0, 1000)
+[02:45:15] design=5 | LMNST in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'LMNST'], (0, 1000)
+[02:45:15] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'LMNST'], (0, 1000)
+[02:45:15] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'LMNST'], (0, 1000)
+[02:45:15] design=5 | pathway 4/148 (limnen) growth=0.1593  prod=0.0000  t=0.6s
+[02:45:15] design=5 | PKS3MOPN in ['MMM', 'MMCD', 'PPCOAC', 'PKS3MOPN'], (0, 1000)
+[02:45:15] design=5 | PPCOAC in ['MMM', 'MMCD', 'PPCOAC', 'PKS3MOPN'], (-1000, 1000)
+[02:45:15] design=5 | pathway 5/148 (met_87755) growth=0.1593  prod=0.0000  t=0.6s
+[02:45:15] design=5 | HMGCOAR in ['HMGCOAS', 'HMGCOAR'], (0, 1000)
+[02:45:15] design=5 | HMGCOAS in ['HMGCOAS', 'HMGCOAR'], (0, 1000)
+[02:45:15] design=5 | pathway 6/148 (mev__R) growth=0.1593  prod=0.0000  t=0.7s
+[02:45:15] design=5 | ARSR in ['ACLS', 'ACLDC', 'ARSR'], (-1000, 1000)
+[02:45:15] design=5 | ACLDC in ['ACLS', 'ACLDC', 'ARSR'], (0, 1000)
+[02:45:15] design=5 | pathway 7/148 (met_15687) growth=0.1593  prod=0.0000  t=0.8s
+[02:45:15] design=5 | M2P2TENP in ['MMM', 'MMCD', 'M2P2TENP'], (0, 1000)
+[02:45:15] design=5 | pathway 8/148 (met_M2P2TEN) growth=0.1603  prod=0.1420  t=0.8s
+[02:45:15] design=5 | KIVDIBA in ['ACLS', 'KARA1', 'DHAD1', 'KIVDIBA', 'ADHIBO'], (0, 1000)
+[02:45:15] design=5 | ADHIBO in ['ACLS', 'KARA1', 'DHAD1', 'KIVDIBA', 'ADHIBO'], (-1000, 1000)
+[02:45:15] design=5 | pathway 9/148 (ibutoh) growth=0.2291  prod=10.5968  t=0.9s
+[02:45:15] design=5 | ADH64M1PTO in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'LEUKIVD3', 'ADH64M1PTO'], (0, 1000)
+[02:45:15] design=5 | LEUKIVD3 in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'LEUKIVD3', 'ADH64M1PTO'], (0, 1000)
+[02:45:16] design=5 | pathway 10/148 (met_63910) growth=0.1593  prod=0.0000  t=1.0s
+[02:45:16] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'BFSST'], (0, 1000)
+[02:45:16] design=5 | BFSST in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'BFSST'], (0, 1000)
+[02:45:16] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'BFSST'], (0, 1000)
+[02:45:16] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'BFSST'], (0, 1000)
+[02:45:16] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'BFSST'], (0, 1000)
+[02:45:16] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'BFSST'], (0, 1000)
+[02:45:16] design=5 | pathway 11/148 (met_10418) growth=0.1593  prod=0.0000  t=1.0s
+[02:45:16] design=5 | LEU2KIHPT in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'LEU2KIHPT'], (0, 1000)
+[02:45:16] design=5 | pathway 12/148 (met_5M2OPT) growth=0.1593  prod=0.0000  t=1.1s
+[02:45:16] design=5 | PPDAC in ['TPI', 'MGSA', 'ALR2x', 'PPDAC', 'PPDD', 'HHO34'], (-1000, 1000)
+[02:45:16] design=5 | HHO34 in ['TPI', 'MGSA', 'ALR2x', 'PPDAC', 'PPDD', 'HHO34'], (-1000, 1000)
+[02:45:16] design=5 | PPDD in ['TPI', 'MGSA', 'ALR2x', 'PPDAC', 'PPDD', 'HHO34'], (0, 1000)
+[02:45:16] design=5 | pathway 13/148 (met_18351) growth=0.1593  prod=0.0000  t=1.1s
+[02:45:16] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'GROS'], (0, 1000)
+[02:45:16] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'GROS'], (0, 1000)
+[02:45:16] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'GROS'], (0, 1000)
+[02:45:16] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'GROS'], (0, 1000)
+[02:45:16] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'GROS'], (0, 1000)
+[02:45:16] design=5 | GROS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'GROS'], (0, 1000)
+[02:45:16] design=5 | pathway 14/148 (met_17447) growth=0.1593  prod=0.0000  t=1.2s
+[02:45:16] design=5 | ADPR in ['ADPR'], (0, 1000)
+[02:45:16] design=5 | pathway 15/148 (met_17128_path_1) growth=0.1593  prod=0.0000  t=1.2s
+[02:45:16] design=5 | SUBSP in ['SUBSP'], (0, 1000)
+[02:45:16] design=5 | pathway 16/148 (subeac) growth=0.1593  prod=0.0000  t=1.3s
+[02:45:16] design=5 | ACACDC in ['ACACCT', 'ACACDC', 'ALCD20y'], (0, 1000)
+[02:45:16] design=5 | ALCD20y in ['ACACCT', 'ACACDC', 'ALCD20y'], (-1000, 1000)
+[02:45:16] design=5 | pathway 17/148 (2ppoh) growth=0.1593  prod=0.0000  t=1.4s
+[02:45:16] design=5 | ADHIVL in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', '4MOPDC', 'ADHIVL'], (0, 1000)
+[02:45:16] design=5 | 4MOPDC in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', '4MOPDC', 'ADHIVL'], (0, 1000)
+[02:45:16] design=5 | pathway 18/148 (3mb) growth=0.1593  prod=0.0000  t=1.4s
+[02:45:16] design=5 | SEBSP in ['SEBSP'], (0, 1000)
+[02:45:16] design=5 | pathway 19/148 (met_76283) growth=0.1593  prod=0.0000  t=1.5s
+[02:45:16] design=5 | ACT2MB in ['MMM', 'MMCD', 'PCTFADBI1', 'ACT2MB'], (0, 1000)
+[02:45:16] design=5 | PCTFADBI1 in ['MMM', 'MMCD', 'PCTFADBI1', 'ACT2MB'], (0, 1000)
+[02:45:16] design=5 | pathway 20/148 (met_48946) growth=0.1603  prod=0.2840  t=1.5s
+[02:45:16] design=5 | OIVD1r in ['MMM', 'MMCD', 'ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'PPCOAC', 'OIVD1r', 'PKS5M3HN'], (0, 1000)
+[02:45:16] design=5 | PPCOAC in ['MMM', 'MMCD', 'ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'PPCOAC', 'OIVD1r', 'PKS5M3HN'], (-1000, 1000)
+[02:45:16] design=5 | PKS5M3HN in ['MMM', 'MMCD', 'ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'PPCOAC', 'OIVD1r', 'PKS5M3HN'], (0, 1000)
+[02:45:16] design=5 | pathway 21/148 (met_89209) growth=0.1593  prod=0.0000  t=1.6s
+[02:45:16] design=5 | PPDAC in ['TPI', 'MGSA', 'ALR2', 'PPDAC'], (-1000, 1000)
+[02:45:16] design=5 | pathway 22/148 (met_16997) growth=0.1593  prod=0.0000  t=1.6s
+[02:45:16] design=5 | NUDF2 in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2'], (0, 1000)
+[02:45:16] design=5 | HMGCOAR in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2'], (0, 1000)
+[02:45:16] design=5 | DPMVD in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2'], (0, 1000)
+[02:45:16] design=5 | MEVK1 in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2'], (0, 1000)
+[02:45:16] design=5 | HMGCOAS in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2'], (0, 1000)
+[02:45:16] design=5 | NUDF1 in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2'], (0, 1000)
+[02:45:16] design=5 | PMEVK in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'NUDF1', 'NUDF2'], (0, 1000)
+[02:45:16] design=5 | pathway 23/148 (met_62898) growth=0.1593  prod=0.0000  t=1.7s
+[02:45:16] design=5 | BUTAD in ['ACACT1r', 'HACD1', 'ECOAH1', 'T2ECRD', 'BUTAD'], (-1000, 1000)
+[02:45:16] design=5 | T2ECRD in ['ACACT1r', 'HACD1', 'ECOAH1', 'T2ECRD', 'BUTAD'], (0, 1000)
+[02:45:16] design=5 | pathway 24/148 (btoh) growth=0.1593  prod=0.0000  t=1.8s
+[02:45:16] design=5 | ARSR in ['ACLS', 'ACLDC', 'ARSR', 'SACRD', 'MSBDDH2'], (-1000, 1000)
+[02:45:16] design=5 | MSBDDH2 in ['ACLS', 'ACLDC', 'ARSR', 'SACRD', 'MSBDDH2'], (-1000, 1000)
+[02:45:16] design=5 | SACRD in ['ACLS', 'ACLDC', 'ARSR', 'SACRD', 'MSBDDH2'], (-1000, 1000)
+[02:45:16] design=5 | ACLDC in ['ACLS', 'ACLDC', 'ARSR', 'SACRD', 'MSBDDH2'], (0, 1000)
+[02:45:16] design=5 | pathway 25/148 (met_75460_path_1) growth=0.1593  prod=0.0000  t=1.8s
+[02:45:16] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'APINS'], (0, 1000)
+[02:45:16] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'APINS'], (0, 1000)
+[02:45:16] design=5 | APINS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'APINS'], (0, 1000)
+[02:45:16] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'APINS'], (0, 1000)
+[02:45:16] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'APINS'], (0, 1000)
+[02:45:16] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'APINS'], (0, 1000)
+[02:45:16] design=5 | pathway 26/148 (met_28660) growth=0.1593  prod=0.0000  t=1.9s
+[02:45:16] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ISPS'], (0, 1000)
+[02:45:16] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ISPS'], (0, 1000)
+[02:45:16] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ISPS'], (0, 1000)
+[02:45:16] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ISPS'], (0, 1000)
+[02:45:16] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ISPS'], (0, 1000)
+[02:45:16] design=5 | ISPS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ISPS'], (0, 1000)
+[02:45:16] design=5 | pathway 27/148 (met_35194) growth=0.1593  prod=0.0000  t=1.9s
+[02:45:16] design=5 | DHBR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR'], (-1000, 1000)
+[02:45:16] design=5 | MalCoA in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR'], (-1000, 1000)
+[02:45:16] design=5 | DHBCoR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR'], (-1000, 1000)
+[02:45:16] design=5 | DHBAR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR'], (-1000, 1000)
+[02:45:16] design=5 | MalSAR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR'], (-1000, 1000)
+[02:45:17] design=5 | pathway 28/148 (met_DHBA) growth=0.1593  prod=0.0000  t=2.0s
+[02:45:17] design=5 | HIBTCM in ['ACACT1r', 'HACD1', 'HIBTCM', 'HIBACL'], (-1000, 1000)
+[02:45:17] design=5 | HIBACL in ['ACACT1r', 'HACD1', 'HIBTCM', 'HIBACL'], (0, 1000)
+[02:45:17] design=5 | pathway 29/148 (met_19641) growth=0.1593  prod=0.0000  t=2.0s
+[02:45:17] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'AFSST'], (0, 1000)
+[02:45:17] design=5 | AFSST in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'AFSST'], (0, 1000)
+[02:45:17] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'AFSST'], (0, 1000)
+[02:45:17] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'AFSST'], (0, 1000)
+[02:45:17] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'AFSST'], (0, 1000)
+[02:45:17] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'AFSST'], (0, 1000)
+[02:45:17] design=5 | pathway 30/148 (met_10280) growth=0.1593  prod=0.0000  t=2.1s
+[02:45:17] design=5 | ACLDC in ['ACLS', 'ACLDC'], (0, 1000)
+[02:45:17] design=5 | pathway 31/148 (actn__R) growth=0.1593  prod=0.0000  t=2.2s
+[02:45:17] design=5 | CCE1 in ['MMM', 'MMCD', 'CCE1', 'FACOAE50'], (0, 1000)
+[02:45:17] design=5 | FACOAE50 in ['MMM', 'MMCD', 'CCE1', 'FACOAE50'], (0, 1000)
+[02:45:17] design=5 | pathway 32/148 (pta) growth=0.1603  prod=0.2840  t=2.2s
+[02:45:17] design=5 | BTDD_RR in ['ACLS', 'ACLDC', 'BTDD_RR'], (-1000, 1000)
+[02:45:17] design=5 | ACLDC in ['ACLS', 'ACLDC', 'BTDD_RR'], (0, 1000)
+[02:45:17] design=5 | pathway 33/148 (btd_RR) growth=0.1593  prod=0.0000  t=2.3s
+[02:45:17] design=5 | OIVD2 in ['ACLS', 'KARA1', 'DHAD1', 'OIVD2', 'ICSP'], (0, 1000)
+[02:45:17] design=5 | ICSP in ['ACLS', 'KARA1', 'DHAD1', 'OIVD2', 'ICSP'], (0, 1000)
+[02:45:17] design=5 | pathway 34/148 (met_74904) growth=0.1593  prod=0.0000  t=2.3s
+[02:45:17] design=5 | CCE1 in ['MMM', 'MMCD', 'CCE1', 'CCE2', 'FACOAE70'], (0, 1000)
+[02:45:17] design=5 | FACOAE70 in ['MMM', 'MMCD', 'CCE1', 'CCE2', 'FACOAE70'], (0, 1000)
+[02:45:17] design=5 | CCE2 in ['MMM', 'MMCD', 'CCE1', 'CCE2', 'FACOAE70'], (0, 1000)
+[02:45:17] design=5 | pathway 35/148 (hpta) growth=0.3118  prod=3.1666  t=2.4s
+[02:45:17] design=5 | KIVDIBA in ['ACLS', 'KARA1', 'DHAD1', 'OHACT4', 'KIVDIBA', 'ADHIBO'], (0, 1000)
+[02:45:17] design=5 | ADHIBO in ['ACLS', 'KARA1', 'DHAD1', 'OHACT4', 'KIVDIBA', 'ADHIBO'], (-1000, 1000)
+[02:45:17] design=5 | OHACT4 in ['ACLS', 'KARA1', 'DHAD1', 'OHACT4', 'KIVDIBA', 'ADHIBO'], (0, 1000)
+[02:45:17] design=5 | pathway 36/148 (ibutac) growth=0.1593  prod=0.0000  t=2.5s
+[02:45:17] design=5 | DHBR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR', 'BTER'], (-1000, 1000)
+[02:45:17] design=5 | MalCoA in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR', 'BTER'], (-1000, 1000)
+[02:45:17] design=5 | DHBCoR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR', 'BTER'], (-1000, 1000)
+[02:45:17] design=5 | DHBAR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR', 'BTER'], (-1000, 1000)
+[02:45:17] design=5 | MalSAR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR', 'BTER'], (-1000, 1000)
+[02:45:17] design=5 | BTER in ['MDH', 'MalCoA', 'MalSAR', 'DHBR', 'DHBCoR', 'DHBAR', 'BTER'], (-1000, 1000)
+[02:45:17] design=5 | pathway 37/148 (met_88063) growth=0.1593  prod=0.0000  t=2.6s
+[02:45:17] design=5 | MSBDDH1 in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1'], (-1000, 1000)
+[02:45:17] design=5 | BTDD_RR in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1'], (-1000, 1000)
+[02:45:17] design=5 | ACLDC in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1'], (0, 1000)
+[02:45:17] design=5 | pathway 38/148 (met_75460) growth=0.1593  prod=0.0000  t=2.6s
+[02:45:17] design=5 | MSBDDH1 in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH', 'ADH2BO'], (-1000, 1000)
+[02:45:17] design=5 | BTDD_RR in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH', 'ADH2BO'], (-1000, 1000)
+[02:45:17] design=5 | ACLDC in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH', 'ADH2BO'], (0, 1000)
+[02:45:17] design=5 | BGDH in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH', 'ADH2BO'], (0, 1000)
+[02:45:17] design=5 | ADH2BO in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH', 'ADH2BO'], (0, 1000)
+[02:45:17] design=5 | pathway 39/148 (met_35687) growth=0.2457  prod=12.2810  t=2.7s
+[02:45:17] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FRTT'], (0, 1000)
+[02:45:17] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FRTT'], (0, 1000)
+[02:45:17] design=5 | FRTT in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FRTT'], (0, 1000)
+[02:45:17] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FRTT'], (0, 1000)
+[02:45:17] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FRTT'], (0, 1000)
+[02:45:17] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FRTT'], (0, 1000)
+[02:45:17] design=5 | pathway 40/148 (ggdp) growth=0.1593  prod=0.0000  t=2.7s
+[02:45:17] design=5 | ARSR in ['ACLS', 'ACLDC', 'ARSR', 'SACRD'], (-1000, 1000)
+[02:45:17] design=5 | SACRD in ['ACLS', 'ACLDC', 'ARSR', 'SACRD'], (-1000, 1000)
+[02:45:17] design=5 | ACLDC in ['ACLS', 'ACLDC', 'ARSR', 'SACRD'], (0, 1000)
+[02:45:17] design=5 | pathway 41/148 (met_16812) growth=0.1593  prod=0.0000  t=2.8s
+[02:45:17] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FNDPP'], (0, 1000)
+[02:45:17] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FNDPP'], (0, 1000)
+[02:45:17] design=5 | FNDPP in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FNDPP'], (0, 1000)
+[02:45:17] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FNDPP'], (0, 1000)
+[02:45:17] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FNDPP'], (0, 1000)
+[02:45:17] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'FNDPP'], (0, 1000)
+[02:45:17] design=5 | pathway 42/148 (met_16619) growth=0.1593  prod=0.0000  t=2.9s
+[02:45:17] design=5 | ADHBDO in ['ACACT1r', 'AACOAR_syn', 'ADHBC', 'ADHBDO'], (-1000, 1000)
+[02:45:17] design=5 | AACOAR_syn in ['ACACT1r', 'AACOAR_syn', 'ADHBC', 'ADHBDO'], (0, 1000)
+[02:45:17] design=5 | ADHBC in ['ACACT1r', 'AACOAR_syn', 'ADHBC', 'ADHBDO'], (-1000, 1000)
+[02:45:17] design=5 | pathway 43/148 (met_R13BDO) growth=0.1593  prod=0.0000  t=2.9s
+[02:45:17] design=5 | ALCD24xi in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', '4MOPDC', 'ALCD24xi'], (0, 1000)
+[02:45:17] design=5 | 4MOPDC in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', '4MOPDC', 'ALCD24xi'], (0, 1000)
+[02:45:18] design=5 | pathway 44/148 (iamoh) growth=0.1593  prod=0.0000  t=3.0s
+[02:45:18] design=5 | SPT2OBRD in ['THRD_L', 'SPT2OBRD', 'PROCOAS', 'MMSAD2', 'ALCD3ir'], (-1000, 1000)
+[02:45:18] design=5 | ALCD3ir in ['THRD_L', 'SPT2OBRD', 'PROCOAS', 'MMSAD2', 'ALCD3ir'], (0, 1000)
+[02:45:18] design=5 | PROCOAS in ['THRD_L', 'SPT2OBRD', 'PROCOAS', 'MMSAD2', 'ALCD3ir'], (0, 1000)
+[02:45:18] design=5 | MMSAD2 in ['THRD_L', 'SPT2OBRD', 'PROCOAS', 'MMSAD2', 'ALCD3ir'], (-1000, 1000)
+[02:45:18] design=5 | pathway 45/148 (ppoh_path_1) growth=0.4453  prod=0.0000  t=3.1s
+[02:45:18] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ASTST'], (0, 1000)
+[02:45:18] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ASTST'], (0, 1000)
+[02:45:18] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ASTST'], (0, 1000)
+[02:45:18] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ASTST'], (0, 1000)
+[02:45:18] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ASTST'], (0, 1000)
+[02:45:18] design=5 | ASTST in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'GRTT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'ASTST'], (0, 1000)
+[02:45:18] design=5 | pathway 46/148 (met_61677) growth=0.1593  prod=0.0000  t=3.1s
+[02:45:18] design=5 | MSBDDH1 in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH'], (-1000, 1000)
+[02:45:18] design=5 | BTDD_RR in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH'], (-1000, 1000)
+[02:45:18] design=5 | ACLDC in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH'], (0, 1000)
+[02:45:18] design=5 | BGDH in ['ACLS', 'ACLDC', 'BTDD_RR', 'MSBDDH1', 'BGDH'], (0, 1000)
+[02:45:18] design=5 | pathway 47/148 (met_28398_path_1) growth=0.1593  prod=0.0000  t=3.2s
+[02:45:18] design=5 | DHBR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR'], (-1000, 1000)
+[02:45:18] design=5 | MalCoA in ['MDH', 'MalCoA', 'MalSAR', 'DHBR'], (-1000, 1000)
+[02:45:18] design=5 | MalSAR in ['MDH', 'MalCoA', 'MalSAR', 'DHBR'], (-1000, 1000)
+[02:45:18] design=5 | pathway 48/148 (met_DHB) growth=0.1593  prod=0.0000  t=3.3s
+[02:45:18] design=5 | ALCD3ir in ['TPI', 'MGSA', 'ALR2x', 'PPDAC', 'PPDD', 'ALCD3ir'], (0, 1000)
+[02:45:18] design=5 | PPDAC in ['TPI', 'MGSA', 'ALR2x', 'PPDAC', 'PPDD', 'ALCD3ir'], (-1000, 1000)
+[02:45:18] design=5 | PPDD in ['TPI', 'MGSA', 'ALR2x', 'PPDAC', 'PPDD', 'ALCD3ir'], (0, 1000)
+[02:45:18] design=5 | pathway 49/148 (ppoh_path_3) growth=0.1917  prod=9.8416  t=3.3s
+[02:45:18] design=5 | PPCOATF2 in ['PCNO', 'PPCSCT', 'LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'MMSAD2', 'ALCD3ir'], (-1000, 1000)
+[02:45:18] design=5 | ALCD3ir in ['PCNO', 'PPCSCT', 'LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'MMSAD2', 'ALCD3ir'], (0, 1000)
+[02:45:18] design=5 | MMSAD2 in ['PCNO', 'PPCSCT', 'LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'MMSAD2', 'ALCD3ir'], (-1000, 1000)
+[02:45:18] design=5 | LDH_L in ['PCNO', 'PPCSCT', 'LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'MMSAD2', 'ALCD3ir'], (-1000, 1000)
+[02:45:18] design=5 | LCCOADH in ['PCNO', 'PPCSCT', 'LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'MMSAD2', 'ALCD3ir'], (0, 1000)
+[02:45:18] design=5 | PPCOATF in ['PCNO', 'PPCSCT', 'LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'MMSAD2', 'ALCD3ir'], (-1000, 1000)
+[02:45:18] design=5 | pathway 50/148 (ppoh_path_2) growth=0.2778  prod=9.2761  t=3.4s
+[02:45:18] design=5 | ACYDG in ['LDH_L', 'PPCOATF', 'LCCOADH', 'ACYDG'], (-1000, 1000)
+[02:45:18] design=5 | LDH_L in ['LDH_L', 'PPCOATF', 'LCCOADH', 'ACYDG'], (-1000, 1000)
+[02:45:18] design=5 | LCCOADH in ['LDH_L', 'PPCOATF', 'LCCOADH', 'ACYDG'], (0, 1000)
+[02:45:18] design=5 | PPCOATF in ['LDH_L', 'PPCOATF', 'LCCOADH', 'ACYDG'], (-1000, 1000)
+[02:45:18] design=5 | pathway 51/148 (acryl) growth=0.1593  prod=0.0000  t=3.5s
+[02:45:18] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'SABST'], (0, 1000)
+[02:45:18] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'SABST'], (0, 1000)
+[02:45:18] design=5 | SABST in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'SABST'], (0, 1000)
+[02:45:18] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'SABST'], (0, 1000)
+[02:45:18] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'SABST'], (0, 1000)
+[02:45:18] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'SABST'], (0, 1000)
+[02:45:18] design=5 | pathway 52/148 (met_50029) growth=0.1593  prod=0.0000  t=3.5s
+[02:45:18] design=5 | ALCD24xi in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'OHACT2', '4MOPDC', 'ALCD24xi'], (0, 1000)
+[02:45:18] design=5 | OHACT2 in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'OHACT2', '4MOPDC', 'ALCD24xi'], (0, 1000)
+[02:45:18] design=5 | 4MOPDC in ['ACLS', 'KARA1', 'DHAD1', 'IPPS', 'IPPMIb', 'IPPMIa', 'IPMD', 'OMCDC', 'OHACT2', '4MOPDC', 'ALCD24xi'], (0, 1000)
+[02:45:18] design=5 | pathway 53/148 (iamac) growth=0.1593  prod=0.0000  t=3.6s
+[02:45:18] design=5 | HMGCOAR in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'MYRCST'], (0, 1000)
+[02:45:18] design=5 | DPMVD in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'MYRCST'], (0, 1000)
+[02:45:18] design=5 | MEVK1 in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'MYRCST'], (0, 1000)
+[02:45:18] design=5 | MYRCST in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'MYRCST'], (0, 1000)
+[02:45:18] design=5 | HMGCOAS in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'MYRCST'], (0, 1000)
+[02:45:18] design=5 | PMEVK in ['DXPS', 'DXPRIi', 'MEPCT', 'CDPMEK', 'MECDPS', 'MECDPDH5', 'DMPPS', 'DMATT', 'HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'MYRCST'], (0, 1000)
+[02:45:18] design=5 | pathway 54/148 (met_17221) growth=0.1593  prod=0.0000  t=3.6s
+[02:45:18] design=5 | pathway 55/148 (for) growth=0.1593  prod=0.0000  t=3.7s
+[02:45:18] design=5 | T2ECRD in ['T2ECRD', 'ACACT2r', 'EX_octa_c'], (0, 1000)
+[02:45:18] design=5 | EX_octa_c in ['T2ECRD', 'ACACT2r', 'EX_octa_c'], (0, 0)
+[02:45:18] design=5 | pathway 56/148 (octa) growth=0.3140  prod=2.0449  t=3.8s
+[02:45:18] design=5 | EX_glyc_c in ['r0393', 'ALCD19y', 'EX_glyc_c'], (0, 0)
+[02:45:18] design=5 | ALCD19y in ['r0393', 'ALCD19y', 'EX_glyc_c'], (-1000, 1000)
+[02:45:18] design=5 | r0393 in ['r0393', 'ALCD19y', 'EX_glyc_c'], (-1000, 1000)
+[02:45:18] design=5 | pathway 57/148 (glyc_path_2) growth=0.1593  prod=0.0000  t=3.8s
+[02:45:18] design=5 | HMGCOAR in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_ipdp_c'], (0, 1000)
+[02:45:18] design=5 | DPMVD in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_ipdp_c'], (0, 1000)
+[02:45:18] design=5 | EX_ipdp_c in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_ipdp_c'], (0, 0)
+[02:45:18] design=5 | MEVK1 in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_ipdp_c'], (0, 1000)
+[02:45:18] design=5 | HMGCOAS in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_ipdp_c'], (0, 1000)
+[02:45:18] design=5 | PMEVK in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_ipdp_c'], (0, 1000)
+[02:45:18] design=5 | pathway 58/148 (ipdp) growth=0.1593  prod=0.0000  t=3.9s
+[02:45:18] design=5 | EX_13ppd_c in ['GLYCDH', 'EX_13ppd_c'], (0, 0)
+[02:45:18] design=5 | GLYCDH in ['GLYCDH', 'EX_13ppd_c'], (-1000, 1000)
+[02:45:18] design=5 | pathway 59/148 (13ppd) growth=0.1593  prod=0.0000  t=4.0s
+[02:45:19] design=5 | HMGCOAR in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_frdp_c'], (0, 1000)
+[02:45:19] design=5 | EX_frdp_c in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_frdp_c'], (0, 0)
+[02:45:19] design=5 | DPMVD in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_frdp_c'], (0, 1000)
+[02:45:19] design=5 | MEVK1 in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_frdp_c'], (0, 1000)
+[02:45:19] design=5 | HMGCOAS in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_frdp_c'], (0, 1000)
+[02:45:19] design=5 | PMEVK in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_frdp_c'], (0, 1000)
+[02:45:19] design=5 | pathway 60/148 (frdp) growth=0.1593  prod=0.0000  t=4.0s
+[02:45:19] design=5 | EX_leu__L_c in ['EX_leu__L_c'], (0, 0)
+[02:45:19] design=5 | pathway 61/148 (leu__L) growth=0.1593  prod=0.0000  t=4.1s
+[02:45:19] design=5 | EX_val__L_c in ['EX_val__L_c'], (0, 0)
+[02:45:19] design=5 | pathway 62/148 (val__L) growth=0.1981  prod=5.8894  t=4.1s
+[02:45:19] design=5 | MTGRR in ['MTGRR', 'LCARR', 'EX_12ppd__R_c'], (-1000, 1000)
+[02:45:19] design=5 | EX_12ppd__R_c in ['MTGRR', 'LCARR', 'EX_12ppd__R_c'], (0, 0)
+[02:45:19] design=5 | LCARR in ['MTGRR', 'LCARR', 'EX_12ppd__R_c'], (0, 1000)
+[02:45:19] design=5 | pathway 63/148 (12ppd__R) growth=0.1593  prod=0.0000  t=4.2s
+[02:45:19] design=5 | pathway 64/148 (succ) growth=0.1593  prod=16.7569  t=4.2s
+[02:45:19] design=5 | T2ECRD in ['T2ECRD', 'ACACT2r', 'EX_hxa_c'], (0, 1000)
+[02:45:19] design=5 | EX_hxa_c in ['T2ECRD', 'ACACT2r', 'EX_hxa_c'], (0, 0)
+[02:45:19] design=5 | pathway 65/148 (hxa) growth=0.1593  prod=0.0000  t=4.3s
+[02:45:19] design=5 | PPCOATF2 in ['LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'EX_ppa_c'], (-1000, 1000)
+[02:45:19] design=5 | EX_ppa_c in ['LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'EX_ppa_c'], (0, 0)
+[02:45:19] design=5 | LDH_L in ['LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'EX_ppa_c'], (-1000, 1000)
+[02:45:19] design=5 | LCCOADH in ['LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'EX_ppa_c'], (0, 1000)
+[02:45:19] design=5 | PPCOATF in ['LDH_L', 'PPCOATF', 'LCCOADH', 'PPCOATF2', 'EX_ppa_c'], (-1000, 1000)
+[02:45:19] design=5 | pathway 66/148 (ppa_path_2) growth=0.2566  prod=15.6929  t=4.3s
+[02:45:19] design=5 | pathway 67/148 (ac) growth=0.3048  prod=17.5842  t=4.4s
+[02:45:19] design=5 | PPCOL in ['PPCOL', 'EX_ppa_c'], (-1000, 1000)
+[02:45:19] design=5 | EX_ppa_c in ['PPCOL', 'EX_ppa_c'], (0, 0)
+[02:45:19] design=5 | pathway 68/148 (ppa_path_1) growth=0.2854  prod=15.3774  t=4.5s
+[02:45:19] design=5 | EX_13ppd_c in ['GLYCDH', '13PPDH', 'EX_13ppd_c'], (0, 0)
+[02:45:19] design=5 | 13PPDH in ['GLYCDH', '13PPDH', 'EX_13ppd_c'], (-1000, 1000)
+[02:45:19] design=5 | GLYCDH in ['GLYCDH', '13PPDH', 'EX_13ppd_c'], (-1000, 1000)
+[02:45:19] design=5 | pathway 69/148 (13ppd_path_1) growth=0.1593  prod=0.0000  t=4.6s
+[02:45:19] design=5 | EX_13ppd_c in ['GLYCDH', 'EX_13ppd_c'], (0, 0)
+[02:45:19] design=5 | GLYCDH in ['GLYCDH', 'EX_13ppd_c'], (-1000, 1000)
+[02:45:19] design=5 | pathway 70/148 (13ppd_path_2) growth=0.1593  prod=0.0000  t=4.6s
+[02:45:19] design=5 | LDH_L in ['LDH_L', 'EX_lac__L_c'], (-1000, 1000)
+[02:45:19] design=5 | EX_lac__L_c in ['LDH_L', 'EX_lac__L_c'], (0, 0)
+[02:45:19] design=5 | pathway 71/148 (lac__L) growth=0.2291  prod=21.1935  t=4.7s
+[02:45:19] design=5 | PYRDC in ['PYRDC', 'EX_acald_c'], (0, 1000)
+[02:45:19] design=5 | EX_acald_c in ['PYRDC', 'EX_acald_c'], (0, 0)
+[02:45:19] design=5 | pathway 72/148 (acald) growth=0.1593  prod=0.0000  t=4.8s
+[02:45:19] design=5 | MTGRS in ['MTGRS', 'EX_12ppd__S_c'], (-1000, 1000)
+[02:45:19] design=5 | EX_12ppd__S_c in ['MTGRS', 'EX_12ppd__S_c'], (0, 0)
+[02:45:19] design=5 | pathway 73/148 (12ppd__S) growth=0.1593  prod=0.0000  t=4.8s
+[02:45:19] design=5 | EX_alac__S_c in ['EX_alac__S_c'], (0, 0)
+[02:45:19] design=5 | pathway 74/148 (alac__S) growth=0.1593  prod=0.0000  t=4.9s
+[02:45:19] design=5 | EX_3mob_c in ['EX_3mob_c'], (0, 0)
+[02:45:19] design=5 | pathway 75/148 (3mob) growth=0.1593  prod=0.0000  t=4.9s
+[02:45:19] design=5 | PYRDC in ['PYRDC', 'ALCD2x', 'EX_etoh_e'], (0, 1000)
+[02:45:20] design=5 | pathway 76/148 (etoh) growth=0.2378  prod=23.8476  t=5.0s
+[02:45:20] design=5 | SPT2OBRD in ['SPT2OBRD', 'EX_ppa_c'], (-1000, 1000)
+[02:45:20] design=5 | EX_ppa_c in ['SPT2OBRD', 'EX_ppa_c'], (0, 0)
+[02:45:20] design=5 | pathway 77/148 (ppa) growth=0.4453  prod=0.0000  t=5.0s
+[02:45:20] design=5 | EX_4mop_c in ['EX_4mop_c'], (0, 0)
+[02:45:20] design=5 | pathway 78/148 (4mop) growth=0.1593  prod=0.0000  t=5.1s
+[02:45:20] design=5 | EX_glyc_c in ['r0393', 'EX_glyc_c'], (0, 0)
+[02:45:20] design=5 | r0393 in ['r0393', 'EX_glyc_c'], (-1000, 1000)
+[02:45:20] design=5 | pathway 79/148 (glyc_path_3) growth=0.1593  prod=0.0000  t=5.2s
+[02:45:20] design=5 | PPDAC in ['ALR2x', 'PPDAC', 'PPDD', 'EX_ppal_c'], (-1000, 1000)
+[02:45:20] design=5 | EX_ppal_c in ['ALR2x', 'PPDAC', 'PPDD', 'EX_ppal_c'], (0, 0)
+[02:45:20] design=5 | PPDD in ['ALR2x', 'PPDAC', 'PPDD', 'EX_ppal_c'], (0, 1000)
+[02:45:20] design=5 | pathway 80/148 (ppal) growth=0.1593  prod=0.0000  t=5.2s
+[02:45:20] design=5 | SSCOARy in ['SSCOARy', 'EX_sucsal_c'], (-1000, 1000)
+[02:45:20] design=5 | EX_sucsal_c in ['SSCOARy', 'EX_sucsal_c'], (0, 0)
+[02:45:20] design=5 | pathway 81/148 (sucsal) growth=0.1593  prod=0.0000  t=5.3s
+[02:45:20] design=5 | EX_dha_c in ['DHAPT', 'EX_dha_c'], (0, 0)
+[02:45:20] design=5 | pathway 82/148 (dha) growth=0.1593  prod=0.0000  t=5.4s
+[02:45:20] design=5 | HMGCOAR in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_grdp_c'], (0, 1000)
+[02:45:20] design=5 | DPMVD in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_grdp_c'], (0, 1000)
+[02:45:20] design=5 | EX_grdp_c in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_grdp_c'], (0, 0)
+[02:45:20] design=5 | MEVK1 in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_grdp_c'], (0, 1000)
+[02:45:20] design=5 | HMGCOAS in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_grdp_c'], (0, 1000)
+[02:45:20] design=5 | PMEVK in ['HMGCOAS', 'HMGCOAR', 'MEVK1', 'PMEVK', 'DPMVD', 'EX_grdp_c'], (0, 1000)
+[02:45:20] design=5 | pathway 83/148 (grdp) growth=0.1593  prod=0.0000  t=5.4s
+[02:45:20] design=5 | EX_23ddhb_c in ['EX_23ddhb_c'], (0, 0)
+[02:45:20] design=5 | pathway 84/148 (23ddhb) growth=0.1593  prod=0.0000  t=5.5s
+[02:45:20] design=5 | EX_23dhmb_c in ['EX_23dhmb_c'], (0, 0)
+[02:45:20] design=5 | pathway 85/148 (23dhmb) growth=0.1593  prod=0.0000  t=5.6s
+[02:45:20] design=5 | EX_2amsa_c in ['EX_2amsa_c'], (0, 0)
+[02:45:20] design=5 | pathway 86/148 (2amsa) growth=0.1593  prod=0.0000  t=5.6s
+[02:45:20] design=5 | EX_2aobut_c in ['EX_2aobut_c'], (0, 0)
+[02:45:20] design=5 | pathway 87/148 (2aobut) growth=0.1593  prod=0.0000  t=5.7s
+[02:45:20] design=5 | EX_2ippm_c in ['EX_2ippm_c'], (0, 0)
+[02:45:20] design=5 | pathway 88/148 (2ippm) growth=0.1593  prod=0.0000  t=5.7s
+[02:45:20] design=5 | EX_2mcacn_c in ['EX_2mcacn_c'], (0, 0)
+[02:45:20] design=5 | pathway 89/148 (2mcacn) growth=0.1593  prod=0.0000  t=5.8s
+[02:45:20] design=5 | EX_3c2hmp_c in ['EX_3c2hmp_c'], (0, 0)
+[02:45:20] design=5 | pathway 90/148 (3c2hmp) growth=0.1593  prod=0.0000  t=5.8s
+[02:45:20] design=5 | EX_3c3hmp_c in ['EX_3c3hmp_c'], (0, 0)
+[02:45:20] design=5 | pathway 91/148 (3c3hmp) growth=0.1593  prod=0.0000  t=5.9s
+[02:45:20] design=5 | EX_3c4mop_c in ['EX_3c4mop_c'], (0, 0)
+[02:45:21] design=5 | pathway 92/148 (3c4mop) growth=0.1593  prod=0.0000  t=6.0s
+[02:45:21] design=5 | EX_4abut_c in ['EX_4abut_c'], (0, 0)
+[02:45:21] design=5 | pathway 93/148 (4abut) growth=0.1593  prod=0.0000  t=6.0s
+[02:45:21] design=5 | EX_4abutn_c in ['EX_4abutn_c'], (0, 0)
+[02:45:21] design=5 | pathway 94/148 (4abutn) growth=0.1593  prod=0.0000  t=6.1s
+[02:45:21] design=5 | EX_4hbz_c in ['EX_4hbz_c'], (0, 0)
+[02:45:21] design=5 | pathway 95/148 (4hbz) growth=0.1593  prod=0.0000  t=6.2s
+[02:45:21] design=5 | EX_aact_c in ['EX_aact_c'], (0, 0)
+[02:45:21] design=5 | pathway 96/148 (aact) growth=0.1593  prod=0.0000  t=6.2s
+[02:45:21] design=5 | EX_acald_c in ['EX_acald_c'], (0, 0)
+[02:45:21] design=5 | pathway 97/148 (acald_endo) growth=0.1593  prod=0.0000  t=6.3s
+[02:45:21] design=5 | EX_acg5sa_c in ['EX_acg5sa_c'], (0, 0)
+[02:45:21] design=5 | pathway 98/148 (acg5sa) growth=0.1593  prod=0.0000  t=6.3s
+[02:45:21] design=5 | EX_acglu_c in ['EX_acglu_c'], (0, 0)
+[02:45:21] design=5 | pathway 99/148 (acglu) growth=0.1593  prod=0.0000  t=6.4s
+[02:45:21] design=5 | EX_acser_c in ['EX_acser_c'], (0, 0)
+[02:45:21] design=5 | pathway 100/148 (acser) growth=0.1593  prod=0.0000  t=6.5s
+[02:45:21] design=5 | EX_actp_c in ['EX_actp_c'], (0, 0)
+[02:45:21] design=5 | pathway 101/148 (actp) growth=0.1593  prod=0.0000  t=6.5s
+[02:45:21] design=5 | EX_akg_c in ['EX_akg_c'], (0, 0)
+[02:45:21] design=5 | pathway 102/148 (akg) growth=0.1593  prod=0.0000  t=6.6s
+[02:45:21] design=5 | EX_ala__D_c in ['EX_ala__D_c'], (0, 0)
+[02:45:21] design=5 | pathway 103/148 (ala__D) growth=0.1931  prod=10.2600  t=6.6s
+[02:45:21] design=5 | EX_ala__L_c in ['EX_ala__L_c'], (0, 0)
+[02:45:21] design=5 | pathway 104/148 (ala__L) growth=0.1931  prod=10.2600  t=6.7s
+[02:45:21] design=5 | EX_alaala_c in ['EX_alaala_c'], (0, 0)
+[02:45:21] design=5 | pathway 105/148 (alaala) growth=0.1593  prod=0.0000  t=6.8s
+[02:45:21] design=5 | EX_appl_c in ['EX_appl_c'], (0, 0)
+[02:45:21] design=5 | pathway 106/148 (appl) growth=0.1593  prod=0.0000  t=6.8s
+[02:45:21] design=5 | EX_athr__L_c in ['EX_athr__L_c'], (0, 0)
+[02:45:21] design=5 | pathway 107/148 (athr__L) growth=0.1593  prod=0.0000  t=6.9s
+[02:45:21] design=5 | EX_bglycogen_c in ['EX_bglycogen_c'], (0, 0)
+[02:45:21] design=5 | pathway 108/148 (bglycogen) growth=0.1593  prod=0.0000  t=6.9s
+[02:45:21] design=5 | EX_dca_c in ['EX_dca_c'], (0, 0)
+[02:45:22] design=5 | pathway 109/148 (dca) growth=0.1749  prod=4.7453  t=7.0s
+[02:45:22] design=5 | EX_ddca_c in ['EX_ddca_c'], (0, 0)
+[02:45:22] design=5 | pathway 110/148 (ddca) growth=0.1866  prod=4.1415  t=7.1s
+[02:45:22] design=5 | EX_ddcap_c in ['EX_ddcap_c'], (0, 0)
+[02:45:22] design=5 | pathway 111/148 (ddcap) growth=0.1593  prod=0.0000  t=7.1s
+[02:45:22] design=5 | pathway 112/148 (etoh_endo) growth=0.1593  prod=0.0000  t=7.2s
+[02:45:22] design=5 | EX_fum_c in ['EX_fum_c'], (0, 0)
+[02:45:22] design=5 | pathway 113/148 (fum) growth=0.1593  prod=0.0000  t=7.3s
+[02:45:22] design=5 | EX_gal_c in ['EX_gal_c'], (0, 0)
+[02:45:22] design=5 | pathway 114/148 (gal) growth=0.1593  prod=0.0000  t=7.3s
+[02:45:22] design=5 | EX_ggptrc_c in ['EX_ggptrc_c'], (0, 0)
+[02:45:22] design=5 | pathway 115/148 (ggptrc) growth=0.1593  prod=0.0000  t=7.4s
+[02:45:22] design=5 | EX_ghb_c in ['EX_ghb_c'], (0, 0)
+[02:45:22] design=5 | pathway 116/148 (ghb_endo) growth=0.1593  prod=0.0000  t=7.4s
+[02:45:22] design=5 | EX_glu__D_c in ['EX_glu__D_c'], (0, 0)
+[02:45:22] design=5 | pathway 117/148 (glu__D) growth=0.1593  prod=0.0000  t=7.5s
+[02:45:22] design=5 | EX_glu__L_c in ['EX_glu__L_c'], (0, 0)
+[02:45:22] design=5 | pathway 118/148 (glu__L) growth=0.1593  prod=0.0000  t=7.5s
+[02:45:22] design=5 | pathway 119/148 (gly) growth=0.1593  prod=0.0000  t=7.6s
+[02:45:22] design=5 | pathway 120/148 (glyc__R) growth=0.1593  prod=0.0000  t=7.6s
+[02:45:22] design=5 | EX_glycogen_c in ['EX_glycogen_c'], (0, 0)
+[02:45:22] design=5 | pathway 121/148 (glycogen) growth=0.1593  prod=0.0000  t=7.7s
+[02:45:22] design=5 | EX_hdca_c in ['EX_hdca_c'], (0, 0)
+[02:45:22] design=5 | pathway 122/148 (hdca) growth=0.2028  prod=3.3013  t=7.8s
+[02:45:22] design=5 | EX_hdcap_c in ['EX_hdcap_c'], (0, 0)
+[02:45:22] design=5 | pathway 123/148 (hdcap) growth=0.1593  prod=0.0000  t=7.8s
+[02:45:22] design=5 | EX_hdcea_c in ['EX_hdcea_c'], (0, 0)
+[02:45:22] design=5 | pathway 124/148 (hdcea) growth=0.1792  prod=3.0169  t=7.9s
+[02:45:22] design=5 | EX_hdceap_c in ['EX_hdceap_c'], (0, 0)
+[02:45:22] design=5 | pathway 125/148 (hdceap) growth=0.1593  prod=0.0000  t=7.9s
+[02:45:22] design=5 | EX_hxa_c in ['EX_hxa_c'], (0, 0)
+[02:45:23] design=5 | pathway 126/148 (hxa_endo) growth=0.1593  prod=0.0000  t=8.0s
+[02:45:23] design=5 | pathway 127/148 (lac__D) growth=0.1593  prod=0.0000  t=8.1s
+[02:45:23] design=5 | EX_lipidX_c in ['EX_lipidX_c'], (0, 0)
+[02:45:23] design=5 | pathway 128/148 (lipidX) growth=0.1593  prod=0.0000  t=8.1s
+[02:45:23] design=5 | EX_mal__L_c in ['EX_mal__L_c'], (0, 0)
+[02:45:23] design=5 | pathway 129/148 (mal__L) growth=0.1593  prod=0.0000  t=8.2s
+[02:45:23] design=5 | EX_micit_c in ['EX_micit_c'], (0, 0)
+[02:45:23] design=5 | pathway 130/148 (micit) growth=0.1593  prod=0.0000  t=8.2s
+[02:45:23] design=5 | EX_ocdca_c in ['EX_ocdca_c'], (0, 0)
+[02:45:23] design=5 | pathway 131/148 (ocdca) growth=0.2086  prod=2.9973  t=8.3s
+[02:45:23] design=5 | EX_ocdcap_c in ['EX_ocdcap_c'], (0, 0)
+[02:45:23] design=5 | pathway 132/148 (ocdcap) growth=0.3173  prod=0.8861  t=8.4s
+[02:45:23] design=5 | EX_ocdcea_c in ['EX_ocdcea_c'], (0, 0)
+[02:45:23] design=5 | pathway 133/148 (ocdcea) growth=0.1866  prod=2.7610  t=8.4s
+[02:45:23] design=5 | EX_ocdceap_c in ['EX_ocdceap_c'], (0, 0)
+[02:45:23] design=5 | pathway 134/148 (ocdceap) growth=0.1593  prod=0.0000  t=8.5s
+[02:45:23] design=5 | EX_octa_c in ['EX_octa_c'], (0, 0)
+[02:45:23] design=5 | pathway 135/148 (octa_endo) growth=0.1593  prod=0.0000  t=8.6s
+[02:45:23] design=5 | EX_octapb_c in ['EX_octapb_c'], (0, 0)
+[02:45:23] design=5 | pathway 136/148 (octapb) growth=0.1593  prod=0.0000  t=8.6s
+[02:45:23] design=5 | EX_ppa_c in ['EX_ppa_c'], (0, 0)
+[02:45:23] design=5 | pathway 137/148 (ppa_endo) growth=0.2771  prod=15.4685  t=8.7s
+[02:45:23] design=5 | EX_pyr_c in ['EX_pyr_c'], (0, 0)
+[02:45:23] design=5 | pathway 138/148 (pyr) growth=0.1593  prod=0.0000  t=8.8s
+[02:45:23] design=5 | EX_s7p_c in ['EX_s7p_c'], (0, 0)
+[02:45:23] design=5 | pathway 139/148 (s7p) growth=0.1593  prod=0.0000  t=8.8s
+[02:45:23] design=5 | EX_sbt6p_c in ['EX_sbt6p_c'], (0, 0)
+[02:45:23] design=5 | pathway 140/148 (sbt6p) growth=0.1593  prod=0.0000  t=8.9s
+[02:45:23] design=5 | pathway 141/148 (ser__L) growth=0.1593  prod=0.0000  t=8.9s
+[02:45:23] design=5 | EX_sucsal_c in ['EX_sucsal_c'], (0, 0)
+[02:45:24] design=5 | pathway 142/148 (sucsal_endo) growth=0.1593  prod=0.0000  t=9.0s
+[02:45:24] design=5 | EX_tre_c in ['EX_tre_c'], (0, 0)
+[02:45:24] design=5 | pathway 143/148 (tre) growth=0.1593  prod=0.0000  t=9.0s
+[02:45:24] design=5 | EX_ttdca_c in ['EX_ttdca_c'], (0, 0)
+[02:45:24] design=5 | pathway 144/148 (ttdca) growth=0.1956  prod=3.6740  t=9.1s
+[02:45:24] design=5 | EX_ttdcap_c in ['EX_ttdcap_c'], (0, 0)
+[02:45:24] design=5 | pathway 145/148 (ttdcap) growth=0.1593  prod=0.0000  t=9.2s
+[02:45:24] design=5 | EX_ttdcea_c in ['EX_ttdcea_c'], (0, 0)
+[02:45:24] design=5 | pathway 146/148 (ttdcea) growth=0.1703  prod=3.3251  t=9.2s
+[02:45:24] design=5 | EX_ttdceap_c in ['EX_ttdceap_c'], (0, 0)
+[02:45:24] design=5 | pathway 147/148 (ttdceap) growth=0.1593  prod=0.0000  t=9.3s
+[02:45:24] design=5 | TER in ['3OXCOAT', 'HADPCOADH3', 'DHACOAH', 'TER', 'PTB', 'BUK1'], (0, 1000)
+[02:45:24] design=5 | BUK1 in ['3OXCOAT', 'HADPCOADH3', 'DHACOAH', 'TER', 'PTB', 'BUK1'], (0, 1000)
+[02:45:24] design=5 | PTB in ['3OXCOAT', 'HADPCOADH3', 'DHACOAH', 'TER', 'PTB', 'BUK1'], (0, 1000)
+[02:45:24] design=5 | pathway 148/148 (adpac) growth=0.1917  prod=9.8416  t=9.3s
+[02:45:24] design=5 | DONE | total = 9.4s
+--------------------------------------------------------------------------------
+pFBA run finished: 2026-04-22 02:45:24
+Succeeded: 1  |  Failed: 0

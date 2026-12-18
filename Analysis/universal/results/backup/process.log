@@ -1,0 +1,1209 @@
+=== Starting processing (input_mode=csv) - Thu Apr  2 18:52:32 EDT 2026 ===
+
+
+=== Processing a6_b2 - Thu Apr  2 18:52:32 EDT 2026 ===
+Output written to:  t_interm_universal.pop
+6
+Modcell version: b0b7ef6f51035be18c84ca89115cc8c0d3beed51
+Comm size: 1.
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/appl25.mps'...
+Problem: appl25
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/2amsa95.mps'...
+Problem: 2amsa95
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ddcap30.mps'...
+Problem: ddcap30
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ocdce52.mps'...
+Problem: ocdce52
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/3c4mo11.mps'...
+Problem: 3c4mo11
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/for64.mps'...
+Problem: for64
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppoh_54.mps'...
+Problem: ppoh_54
+Objective: COST
+1879 rows, 2717 columns, 10600 non-zeros
+11210 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ibuta45.mps'...
+Problem: ibuta45
+Objective: COST
+1881 rows, 2716 columns, 10591 non-zeros
+11205 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/2aobu96.mps'...
+Problem: 2aobu96
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/glyc_88.mps'...
+Problem: glyc_88
+Objective: COST
+1878 rows, 2714 columns, 10584 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/alac_83.mps'...
+Problem: alac_83
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/gal33.mps'...
+Problem: gal33
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_429.mps'...
+Problem: met_429
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11202 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_521.mps'...
+Problem: met_521
+Objective: COST
+1879 rows, 2714 columns, 10587 non-zeros
+11198 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/3mb27.mps'...
+Problem: 3mb27
+Objective: COST
+1880 rows, 2715 columns, 10588 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/2ippm97.mps'...
+Problem: 2ippm97
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ipdp67.mps'...
+Problem: ipdp67
+Objective: COST
+1882 rows, 2718 columns, 10605 non-zeros
+11214 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/actn_40.mps'...
+Problem: actn_40
+Objective: COST
+1879 rows, 2714 columns, 10582 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_830.mps'...
+Problem: met_830
+Objective: COST
+1880 rows, 2716 columns, 10598 non-zeros
+11208 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ser__60.mps'...
+Problem: ser__60
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ac76.mps'...
+Problem: ac76
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/lac__80.mps'...
+Problem: lac__80
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/glu__37.mps'...
+Problem: glu__37
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/btoh33.mps'...
+Problem: btoh33
+Objective: COST
+1879 rows, 2715 columns, 10589 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/pta41.mps'...
+Problem: pta41
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11202 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppoh_58.mps'...
+Problem: ppoh_58
+Objective: COST
+1880 rows, 2716 columns, 10591 non-zeros
+11205 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_138.mps'...
+Problem: met_138
+Objective: COST
+1880 rows, 2715 columns, 10584 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/iamac62.mps'...
+Problem: iamac62
+Objective: COST
+1881 rows, 2716 columns, 10591 non-zeros
+11204 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_123.mps'...
+Problem: met_123
+Objective: COST
+1883 rows, 2719 columns, 10609 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/limne13.mps'...
+Problem: limne13
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/alaal24.mps'...
+Problem: alaal24
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_846.mps'...
+Problem: met_846
+Objective: COST
+1884 rows, 2719 columns, 10612 non-zeros
+11227 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1705
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppa86.mps'...
+Problem: ppa86
+Objective: COST
+1878 rows, 2714 columns, 10585 non-zeros
+11197 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppoh_59.mps'...
+Problem: ppoh_59
+Objective: COST
+1880 rows, 2719 columns, 10605 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/2mcac98.mps'...
+Problem: 2mcac98
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_728.mps'...
+Problem: met_728
+Objective: COST
+1879 rows, 2714 columns, 10586 non-zeros
+11197 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_163.mps'...
+Problem: met_163
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_116.mps'...
+Problem: met_116
+Objective: COST
+1880 rows, 2715 columns, 10584 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ghb_e35.mps'...
+Problem: ghb_e35
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/hdcap42.mps'...
+Problem: hdcap42
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/hpta44.mps'...
+Problem: hpta44
+Objective: COST
+1881 rows, 2716 columns, 10599 non-zeros
+11208 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/iamoh53.mps'...
+Problem: iamoh53
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/23ddh93.mps'...
+Problem: 23ddh93
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/lac__46.mps'...
+Problem: lac__46
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppa_e56.mps'...
+Problem: ppa_e56
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_235.mps'...
+Problem: met_235
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_747.mps'...
+Problem: met_747
+Objective: COST
+1881 rows, 2716 columns, 10592 non-zeros
+11207 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ddca29.mps'...
+Problem: ddca29
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/etoh_31.mps'...
+Problem: etoh_31
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/3c3hm10.mps'...
+Problem: 3c3hm10
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ala__22.mps'...
+Problem: ala__22
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/s7p58.mps'...
+Problem: s7p58
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/gly38.mps'...
+Problem: gly38
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/adpac67.mps'...
+Problem: adpac67
+Objective: COST
+1881 rows, 2716 columns, 10591 non-zeros
+11205 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/glyc_39.mps'...
+Problem: glyc_39
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/leu__70.mps'...
+Problem: leu__70
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ocdce53.mps'...
+Problem: ocdce53
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/3c2hm99.mps'...
+Problem: 3c2hm99
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/val__71.mps'...
+Problem: val__71
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/octa_54.mps'...
+Problem: octa_54
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_R52.mps'...
+Problem: met_R52
+Objective: COST
+1881 rows, 2716 columns, 10594 non-zeros
+11208 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ttdce65.mps'...
+Problem: ttdce65
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/pyr57.mps'...
+Problem: pyr57
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/acald16.mps'...
+Problem: acald16
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/12ppd82.mps'...
+Problem: 12ppd82
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/hdcea44.mps'...
+Problem: hdcea44
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ttdce66.mps'...
+Problem: ttdce66
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/lipid47.mps'...
+Problem: lipid47
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/subea25.mps'...
+Problem: subea25
+Objective: COST
+1879 rows, 2714 columns, 10586 non-zeros
+11197 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/actp20.mps'...
+Problem: actp20
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/succ73.mps'...
+Problem: succ73
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11189 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/13ppd79.mps'...
+Problem: 13ppd79
+Objective: COST
+1878 rows, 2714 columns, 10581 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_561.mps'...
+Problem: met_561
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppa_p77.mps'...
+Problem: ppa_p77
+Objective: COST
+1878 rows, 2714 columns, 10584 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_619.mps'...
+Problem: met_619
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11202 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/4abut13.mps'...
+Problem: 4abut13
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_743.mps'...
+Problem: met_743
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11202 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_814.mps'...
+Problem: met_814
+Objective: COST
+1879 rows, 2715 columns, 10592 non-zeros
+11203 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_336.mps'...
+Problem: met_336
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1705
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/frdp69.mps'...
+Problem: frdp69
+Objective: COST
+1882 rows, 2718 columns, 10605 non-zeros
+11214 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/hxa74.mps'...
+Problem: hxa74
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/acglu18.mps'...
+Problem: acglu18
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_122.mps'...
+Problem: met_122
+Objective: COST
+1880 rows, 2716 columns, 10588 non-zeros
+11204 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_256.mps'...
+Problem: met_256
+Objective: COST
+1882 rows, 2717 columns, 10595 non-zeros
+11211 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/mal__48.mps'...
+Problem: mal__48
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/hdca41.mps'...
+Problem: hdca41
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_M11.mps'...
+Problem: met_M11
+Objective: COST
+1879 rows, 2714 columns, 10584 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ibuto18.mps'...
+Problem: ibuto18
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ggptr34.mps'...
+Problem: ggptr34
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_M17.mps'...
+Problem: met_M17
+Objective: COST
+1879 rows, 2714 columns, 10583 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_D57.mps'...
+Problem: met_D57
+Objective: COST
+1881 rows, 2716 columns, 10595 non-zeros
+11209 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/glu__36.mps'...
+Problem: glu__36
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/13ppd68.mps'...
+Problem: 13ppd68
+Objective: COST
+1878 rows, 2714 columns, 10581 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_348.mps'...
+Problem: met_348
+Objective: COST
+1883 rows, 2718 columns, 10600 non-zeros
+11216 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_150.mps'...
+Problem: met_150
+Objective: COST
+1881 rows, 2716 columns, 10589 non-zeros
+11205 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/bglyc27.mps'...
+Problem: bglyc27
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/2ppoh26.mps'...
+Problem: 2ppoh26
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11202 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppal89.mps'...
+Problem: ppal89
+Objective: COST
+1879 rows, 2715 columns, 10586 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ppa_p75.mps'...
+Problem: ppa_p75
+Objective: COST
+1879 rows, 2717 columns, 10594 non-zeros
+11208 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_812.mps'...
+Problem: met_812
+Objective: COST
+1879 rows, 2715 columns, 10587 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/12ppd72.mps'...
+Problem: 12ppd72
+Objective: COST
+1878 rows, 2715 columns, 10588 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/4abut12.mps'...
+Problem: 4abut12
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/btd_R42.mps'...
+Problem: btd_R42
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_734.mps'...
+Problem: met_734
+Objective: COST
+1882 rows, 2717 columns, 10594 non-zeros
+11211 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/octa65.mps'...
+Problem: octa65
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ggdp49.mps'...
+Problem: ggdp49
+Objective: COST
+1883 rows, 2719 columns, 10609 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/dca28.mps'...
+Problem: dca28
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/acryl60.mps'...
+Problem: acryl60
+Objective: COST
+1880 rows, 2717 columns, 10595 non-zeros
+11210 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/fum32.mps'...
+Problem: fum32
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/mev__15.mps'...
+Problem: mev__15
+Objective: COST
+1880 rows, 2715 columns, 10590 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_655.mps'...
+Problem: met_655
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/hxa_e45.mps'...
+Problem: hxa_e45
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_139.mps'...
+Problem: met_139
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/sucsa61.mps'...
+Problem: sucsa61
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/akg21.mps'...
+Problem: akg21
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ttdca64.mps'...
+Problem: ttdca64
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/4mop87.mps'...
+Problem: 4mop87
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ttdca63.mps'...
+Problem: ttdca63
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/3mob84.mps'...
+Problem: 3mob84
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/sucsa90.mps'...
+Problem: sucsa90
+Objective: COST
+1878 rows, 2714 columns, 10584 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/glyco40.mps'...
+Problem: glyco40
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/athr_26.mps'...
+Problem: athr_26
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/4hbz14.mps'...
+Problem: 4hbz14
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_151.mps'...
+Problem: met_151
+Objective: COST
+1883 rows, 2719 columns, 10609 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/glyc_66.mps'...
+Problem: glyc_66
+Objective: COST
+1878 rows, 2715 columns, 10589 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ala__23.mps'...
+Problem: ala__23
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/23dhm94.mps'...
+Problem: 23dhm94
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/13ppd78.mps'...
+Problem: 13ppd78
+Objective: COST
+1878 rows, 2715 columns, 10586 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/etoh85.mps'...
+Problem: etoh85
+Objective: COST
+1878 rows, 2713 columns, 10581 non-zeros
+11192 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_632.mps'...
+Problem: met_632
+Objective: COST
+1884 rows, 2720 columns, 10615 non-zeros
+11224 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1706
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ocdca50.mps'...
+Problem: ocdca50
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_D37.mps'...
+Problem: met_D37
+Objective: COST
+1883 rows, 2718 columns, 10607 non-zeros
+11221 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_131.mps'...
+Problem: met_131
+Objective: COST
+1879 rows, 2714 columns, 10583 non-zeros
+11197 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/acser19.mps'...
+Problem: acser19
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/octap55.mps'...
+Problem: octap55
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/dha91.mps'...
+Problem: dha91
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11192 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_120.mps'...
+Problem: met_120
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11218 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/tre62.mps'...
+Problem: tre62
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ocdca51.mps'...
+Problem: ocdca51
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/hdcea43.mps'...
+Problem: hdcea43
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/acald81.mps'...
+Problem: acald81
+Objective: COST
+1878 rows, 2714 columns, 10582 non-zeros
+11194 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/aact15.mps'...
+Problem: aact15
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/sbt6p59.mps'...
+Problem: sbt6p59
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/ibt10.mps'...
+Problem: ibt10
+Objective: COST
+1880 rows, 2715 columns, 10589 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/acg5s17.mps'...
+Problem: acg5s17
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/micit49.mps'...
+Problem: micit49
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/grdp92.mps'...
+Problem: grdp92
+Objective: COST
+1882 rows, 2718 columns, 10605 non-zeros
+11214 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/met_124.mps'...
+Problem: met_124
+Objective: COST
+1879 rows, 2714 columns, 10585 non-zeros
+11197 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+(PE=0) Reading initial population (path: t_interm_universal.pop)...done
+Performing module minimization. MOEA will NOT run.
+Individual:0	Original-modules:657	New-modules:636
+Individual:1	Original-modules:667	New-modules:643
+Individual:2	Original-modules:656	New-modules:636
+Individual:3	Original-modules:755	New-modules:735
+Individual:4	Original-modules:653	New-modules:633
+Individual:5	Original-modules:658	New-modules:640
+Output population written to: t_min_universal.pop
+Barrier reached, all processes exiting...
+Warning: Alpha constraint is not strictly enforced in .pop due to the use of a penalty function. If you do not specify --alpha for your problem, solutions that have more deletions than intended will not be discarded in the output .csv file
+Unique solutions:		 6/6
+Coalesced/original designs: 6/6
+Output written to: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/universal/results/a6_b2_shift.csv
+Completed processing a6_b2 - Thu Apr  2 18:52:56 EDT 2026
+
+=== All processing completed - Thu Apr  2 18:52:56 EDT 2026 ===

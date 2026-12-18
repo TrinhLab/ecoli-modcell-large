@@ -1,0 +1,2517 @@
+=== Starting processing - Fri Nov 14 08:21:37 EST 2025 ===
+
+=== Processing partition folder: partition_1_a ===
+
+=== Processing partition_1_a/wGCP-5-1_200_10000000 - Fri Nov 14 08:21:37 EST 2025 ===
+Designs that meet alpha=5:	 3659/3706
+Unique solutions:		 1771/3659
+Non-dominated solutions:	 625/1771
+Output written to:  t_interm.pop
+625
+Modcell version: b0b7ef6f51035be18c84ca89115cc8c0d3beed51
+Comm size: 1.
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_M10.mps'...
+Problem: met_M10
+Objective: COST
+1879 rows, 2714 columns, 10584 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/grdp50.mps'...
+Problem: grdp50
+Objective: COST
+1882 rows, 2718 columns, 10605 non-zeros
+11213 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/micit76.mps'...
+Problem: micit76
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/2mcac53.mps'...
+Problem: 2mcac53
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/3c3hm55.mps'...
+Problem: 3c3hm55
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/acald43.mps'...
+Problem: acald43
+Objective: COST
+1878 rows, 2714 columns, 10582 non-zeros
+11193 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ddcap66.mps'...
+Problem: ddcap66
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/akg61.mps'...
+Problem: akg61
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/dca65.mps'...
+Problem: dca65
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/3mb19.mps'...
+Problem: 3mb19
+Objective: COST
+1880 rows, 2715 columns, 10588 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_117.mps'...
+Problem: met_117
+Objective: COST
+1883 rows, 2719 columns, 10609 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/acryl32.mps'...
+Problem: acryl32
+Objective: COST
+1880 rows, 2717 columns, 10595 non-zeros
+11209 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/fum68.mps'...
+Problem: fum68
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/13ppd37.mps'...
+Problem: 13ppd37
+Objective: COST
+1878 rows, 2714 columns, 10581 non-zeros
+11194 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_118.mps'...
+Problem: met_118
+Objective: COST
+1879 rows, 2714 columns, 10585 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/limne12.mps'...
+Problem: limne12
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/acser60.mps'...
+Problem: acser60
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ppa46.mps'...
+Problem: ppa46
+Objective: COST
+1878 rows, 2714 columns, 10585 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/4hbz57.mps'...
+Problem: 4hbz57
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/2aobu51.mps'...
+Problem: 2aobu51
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/lipid74.mps'...
+Problem: lipid74
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_725.mps'...
+Problem: met_725
+Objective: COST
+1881 rows, 2716 columns, 10592 non-zeros
+11206 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/13ppd41.mps'...
+Problem: 13ppd41
+Objective: COST
+1878 rows, 2714 columns, 10581 non-zeros
+11194 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/hdca72.mps'...
+Problem: hdca72
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_127.mps'...
+Problem: met_127
+Objective: COST
+1883 rows, 2719 columns, 10609 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/mev__13.mps'...
+Problem: mev__13
+Objective: COST
+1880 rows, 2715 columns, 10590 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/btd_R22.mps'...
+Problem: btd_R22
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/hdcap73.mps'...
+Problem: hdcap73
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/glyc_70.mps'...
+Problem: glyc_70
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/2ippm52.mps'...
+Problem: 2ippm52
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/iamoh28.mps'...
+Problem: iamoh28
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/athr_64.mps'...
+Problem: athr_64
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ocdce78.mps'...
+Problem: ocdce78
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_811.mps'...
+Problem: met_811
+Objective: COST
+1879 rows, 2715 columns, 10587 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ppoh_31.mps'...
+Problem: ppoh_31
+Objective: COST
+1880 rows, 2719 columns, 10605 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ttdce82.mps'...
+Problem: ttdce82
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/hpta23.mps'...
+Problem: hpta23
+Objective: COST
+1881 rows, 2716 columns, 10599 non-zeros
+11207 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/3c4mo56.mps'...
+Problem: 3c4mo56
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/alac_44.mps'...
+Problem: alac_44
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/etoh_67.mps'...
+Problem: etoh_67
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ocdca77.mps'...
+Problem: ocdca77
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/adpac83.mps'...
+Problem: adpac83
+Objective: COST
+1881 rows, 2716 columns, 10591 non-zeros
+11204 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/sucsa81.mps'...
+Problem: sucsa81
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ppoh_30.mps'...
+Problem: ppoh_30
+Objective: COST
+1880 rows, 2716 columns, 10591 non-zeros
+11204 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_121.mps'...
+Problem: met_121
+Objective: COST
+1879 rows, 2714 columns, 10583 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ala__62.mps'...
+Problem: ala__62
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/3c2hm54.mps'...
+Problem: 3c2hm54
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/succ40.mps'...
+Problem: succ40
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ibuto16.mps'...
+Problem: ibuto16
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/lac__42.mps'...
+Problem: lac__42
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/iamac33.mps'...
+Problem: iamac33
+Objective: COST
+1881 rows, 2716 columns, 10591 non-zeros
+11203 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/glyc_48.mps'...
+Problem: glyc_48
+Objective: COST
+1878 rows, 2714 columns, 10584 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ghb_e69.mps'...
+Problem: ghb_e69
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/val__39.mps'...
+Problem: val__39
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/glyco71.mps'...
+Problem: glyco71
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_134.mps'...
+Problem: met_134
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/mal__75.mps'...
+Problem: mal__75
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/appl63.mps'...
+Problem: appl63
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/pyr80.mps'...
+Problem: pyr80
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ibuta24.mps'...
+Problem: ibuta24
+Objective: COST
+1881 rows, 2716 columns, 10591 non-zeros
+11204 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ppal49.mps'...
+Problem: ppal49
+Objective: COST
+1879 rows, 2715 columns, 10586 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_M15.mps'...
+Problem: met_M15
+Objective: COST
+1879 rows, 2714 columns, 10583 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/4mop47.mps'...
+Problem: 4mop47
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/for35.mps'...
+Problem: for35
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_229.mps'...
+Problem: met_229
+Objective: COST
+1882 rows, 2717 columns, 10595 non-zeros
+11210 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ppa_e79.mps'...
+Problem: ppa_e79
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/ipdp36.mps'...
+Problem: ipdp36
+Objective: COST
+1882 rows, 2718 columns, 10605 non-zeros
+11213 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_114.mps'...
+Problem: met_114
+Objective: COST
+1880 rows, 2715 columns, 10584 non-zeros
+11198 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/acglu59.mps'...
+Problem: acglu59
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/frdp38.mps'...
+Problem: frdp38
+Objective: COST
+1882 rows, 2718 columns, 10605 non-zeros
+11213 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_820.mps'...
+Problem: met_820
+Objective: COST
+1880 rows, 2716 columns, 10598 non-zeros
+11207 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/acald58.mps'...
+Problem: acald58
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/met_326.mps'...
+Problem: met_326
+Objective: COST
+1883 rows, 2718 columns, 10600 non-zeros
+11215 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_a/3mob45.mps'...
+Problem: 3mob45
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+(PE=0) Reading initial population (path: t_interm.pop)...done
+Performing module minimization. MOEA will NOT run.
+Individual:0	Original-modules:16	New-modules:0
+Individual:1	Original-modules:6	New-modules:0
+Individual:2	Original-modules:9	New-modules:1
+Individual:3	Original-modules:41	New-modules:1
+Individual:4	Original-modules:4	New-modules:1
+Individual:5	Original-modules:6	New-modules:0
+Individual:6	Original-modules:17	New-modules:0
+Individual:7	Original-modules:12	New-modules:2
+Individual:8	Original-modules:11	New-modules:1
+Individual:9	Original-modules:11	New-modules:1
+Individual:10	Original-modules:3	New-modules:0
+Individual:11	Original-modules:14	New-modules:1
+Individual:12	Original-modules:35	New-modules:1
+Individual:13	Original-modules:16	New-modules:1
+Individual:14	Original-modules:18	New-modules:1
+Individual:15	Original-modules:18	New-modules:1
+Individual:16	Original-modules:7	New-modules:2
+Individual:17	Original-modules:3	New-modules:1
+Individual:18	Original-modules:6	New-modules:1
+Individual:19	Original-modules:35	New-modules:0
+Individual:20	Original-modules:21	New-modules:1
+Individual:21	Original-modules:19	New-modules:4
+Individual:22	Original-modules:19	New-modules:2
+Individual:23	Original-modules:12	New-modules:0
+Individual:24	Original-modules:11	New-modules:0
+Individual:25	Original-modules:17	New-modules:1
+Individual:26	Original-modules:19	New-modules:4
+Individual:27	Original-modules:3	New-modules:0
+Individual:28	Original-modules:27	New-modules:2
+Individual:29	Original-modules:6	New-modules:1
+Individual:30	Original-modules:26	New-modules:2
+Individual:31	Original-modules:27	New-modules:2
+Individual:32	Original-modules:8	New-modules:1
+Individual:33	Original-modules:23	New-modules:2
+Individual:34	Original-modules:14	New-modules:3
+Individual:35	Original-modules:16	New-modules:3
+Individual:36	Original-modules:9	New-modules:1
+Individual:37	Original-modules:23	New-modules:5
+Individual:38	Original-modules:8	New-modules:1
+Individual:39	Original-modules:17	New-modules:4
+Individual:40	Original-modules:18	New-modules:2
+Individual:41	Original-modules:10	New-modules:1
+Individual:42	Original-modules:10	New-modules:0
+Individual:43	Original-modules:30	New-modules:1
+Individual:44	Original-modules:11	New-modules:1
+Individual:45	Original-modules:22	New-modules:5
+Individual:46	Original-modules:16	New-modules:1
+Individual:47	Original-modules:11	New-modules:1
+Individual:48	Original-modules:4	New-modules:0
+Individual:49	Original-modules:14	New-modules:2
+Individual:50	Original-modules:20	New-modules:6
+Individual:51	Original-modules:7	New-modules:4
+Individual:52	Original-modules:22	New-modules:3
+Individual:53	Original-modules:10	New-modules:4
+Individual:54	Original-modules:26	New-modules:2
+Individual:55	Original-modules:12	New-modules:2
+Individual:56	Original-modules:19	New-modules:1
+Individual:57	Original-modules:3	New-modules:0
+Individual:58	Original-modules:9	New-modules:0
+Individual:59	Original-modules:9	New-modules:2
+Individual:60	Original-modules:17	New-modules:0
+Individual:61	Original-modules:10	New-modules:0
+Individual:62	Original-modules:0	New-modules:0
+Individual:63	Original-modules:9	New-modules:1
+Individual:64	Original-modules:13	New-modules:4
+Individual:65	Original-modules:16	New-modules:1
+Individual:66	Original-modules:2	New-modules:0
+Individual:67	Original-modules:21	New-modules:2
+Individual:68	Original-modules:15	New-modules:1
+Individual:69	Original-modules:8	New-modules:1
+Individual:70	Original-modules:4	New-modules:0
+Individual:71	Original-modules:12	New-modules:2
+Individual:72	Original-modules:12	New-modules:1
+Individual:73	Original-modules:1	New-modules:0
+Individual:74	Original-modules:41	New-modules:1
+Individual:75	Original-modules:5	New-modules:1
+Individual:76	Original-modules:17	New-modules:2
+Individual:77	Original-modules:12	New-modules:2
+Individual:78	Original-modules:19	New-modules:1
+Individual:79	Original-modules:27	New-modules:2
+Individual:80	Original-modules:17	New-modules:1
+Individual:81	Original-modules:42	New-modules:1
+Individual:82	Original-modules:17	New-modules:4
+Individual:83	Original-modules:16	New-modules:0
+Individual:84	Original-modules:14	New-modules:1
+Individual:85	Original-modules:14	New-modules:0
+Individual:86	Original-modules:13	New-modules:1
+Individual:87	Original-modules:19	New-modules:0
+Individual:88	Original-modules:16	New-modules:2
+Individual:89	Original-modules:9	New-modules:2
+Individual:90	Original-modules:6	New-modules:1
+Individual:91	Original-modules:17	New-modules:0
+Individual:92	Original-modules:2	New-modules:0
+Individual:93	Original-modules:8	New-modules:2
+Individual:94	Original-modules:16	New-modules:2
+Individual:95	Original-modules:16	New-modules:4
+Individual:96	Original-modules:13	New-modules:2
+Individual:97	Original-modules:1	New-modules:0
+Individual:98	Original-modules:26	New-modules:1
+Individual:99	Original-modules:8	New-modules:1
+Individual:100	Original-modules:16	New-modules:5
+Individual:101	Original-modules:10	New-modules:4
+Individual:102	Original-modules:5	New-modules:1
+Individual:103	Original-modules:18	New-modules:1
+Individual:104	Original-modules:9	New-modules:2
+Individual:105	Original-modules:15	New-modules:3
+Individual:106	Original-modules:5	New-modules:0
+Individual:107	Original-modules:4	New-modules:0
+Individual:108	Original-modules:10	New-modules:3
+Individual:109	Original-modules:15	New-modules:3
+Individual:110	Original-modules:7	New-modules:1
+Individual:111	Original-modules:12	New-modules:0
+Individual:112	Original-modules:13	New-modules:3
+Individual:113	Original-modules:9	New-modules:1
+Individual:114	Original-modules:17	New-modules:2
+Individual:115	Original-modules:6	New-modules:1
+Individual:116	Original-modules:34	New-modules:1
+Individual:117	Original-modules:32	New-modules:0
+Individual:118	Original-modules:6	New-modules:0
+Individual:119	Original-modules:20	New-modules:1
+Individual:120	Original-modules:28	New-modules:1
+Individual:121	Original-modules:36	New-modules:1
+Individual:122	Original-modules:13	New-modules:1
+Individual:123	Original-modules:20	New-modules:1
+Individual:124	Original-modules:24	New-modules:2
+Individual:125	Original-modules:18	New-modules:1
+Individual:126	Original-modules:20	New-modules:0
+Individual:127	Original-modules:8	New-modules:1
+Individual:128	Original-modules:9	New-modules:1
+Individual:129	Original-modules:5	New-modules:0
+Individual:130	Original-modules:16	New-modules:0
+Individual:131	Original-modules:8	New-modules:0
+Individual:132	Original-modules:16	New-modules:1
+Individual:133	Original-modules:23	New-modules:1
+Individual:134	Original-modules:20	New-modules:2
+Individual:135	Original-modules:9	New-modules:0
+Individual:136	Original-modules:21	New-modules:1
+Individual:137	Original-modules:10	New-modules:0
+Individual:138	Original-modules:33	New-modules:0
+Individual:139	Original-modules:8	New-modules:2
+Individual:140	Original-modules:22	New-modules:1
+Individual:141	Original-modules:19	New-modules:3
+Individual:142	Original-modules:18	New-modules:3
+Individual:143	Original-modules:14	New-modules:2
+Individual:144	Original-modules:14	New-modules:1
+Individual:145	Original-modules:8	New-modules:0
+Individual:146	Original-modules:28	New-modules:4
+Individual:147	Original-modules:24	New-modules:3
+Individual:148	Original-modules:22	New-modules:1
+Individual:149	Original-modules:16	New-modules:1
+Individual:150	Original-modules:8	New-modules:1
+Individual:151	Original-modules:28	New-modules:3
+Individual:152	Original-modules:24	New-modules:2
+Individual:153	Original-modules:25	New-modules:2
+Individual:154	Original-modules:14	New-modules:1
+Individual:155	Original-modules:7	New-modules:0
+Individual:156	Original-modules:2	New-modules:0
+Individual:157	Original-modules:11	New-modules:0
+Individual:158	Original-modules:3	New-modules:0
+Individual:159	Original-modules:14	New-modules:0
+Individual:160	Original-modules:9	New-modules:1
+Individual:161	Original-modules:20	New-modules:3
+Individual:162	Original-modules:8	New-modules:0
+Individual:163	Original-modules:31	New-modules:0
+Individual:164	Original-modules:20	New-modules:0
+Individual:165	Original-modules:14	New-modules:0
+Individual:166	Original-modules:15	New-modules:1
+Individual:167	Original-modules:5	New-modules:1
+Individual:168	Original-modules:14	New-modules:2
+Individual:169	Original-modules:22	New-modules:1
+Individual:170	Original-modules:2	New-modules:1
+Individual:171	Original-modules:7	New-modules:0
+Individual:172	Original-modules:23	New-modules:1
+Individual:173	Original-modules:7	New-modules:0
+Individual:174	Original-modules:17	New-modules:0
+Individual:175	Original-modules:16	New-modules:0
+Individual:176	Original-modules:17	New-modules:2
+Individual:177	Original-modules:12	New-modules:0
+Individual:178	Original-modules:26	New-modules:1
+Individual:179	Original-modules:20	New-modules:0
+Individual:180	Original-modules:15	New-modules:3
+Individual:181	Original-modules:14	New-modules:0
+Individual:182	Original-modules:16	New-modules:3
+Individual:183	Original-modules:12	New-modules:0
+Individual:184	Original-modules:12	New-modules:0
+Individual:185	Original-modules:21	New-modules:0
+Individual:186	Original-modules:31	New-modules:3
+Individual:187	Original-modules:35	New-modules:1
+Individual:188	Original-modules:22	New-modules:0
+Individual:189	Original-modules:9	New-modules:1
+Individual:190	Original-modules:9	New-modules:1
+Individual:191	Original-modules:10	New-modules:0
+Individual:192	Original-modules:18	New-modules:0
+Individual:193	Original-modules:20	New-modules:4
+Individual:194	Original-modules:12	New-modules:0
+Individual:195	Original-modules:11	New-modules:0
+Individual:196	Original-modules:14	New-modules:1
+Individual:197	Original-modules:6	New-modules:0
+Individual:198	Original-modules:44	New-modules:0
+Individual:199	Original-modules:12	New-modules:0
+Individual:200	Original-modules:8	New-modules:0
+Individual:201	Original-modules:19	New-modules:3
+Individual:202	Original-modules:24	New-modules:1
+Individual:203	Original-modules:23	New-modules:1
+Individual:204	Original-modules:31	New-modules:2
+Individual:205	Original-modules:10	New-modules:1
+Individual:206	Original-modules:12	New-modules:0
+Individual:207	Original-modules:20	New-modules:3
+Individual:208	Original-modules:15	New-modules:0
+Individual:209	Original-modules:27	New-modules:2
+Individual:210	Original-modules:12	New-modules:0
+Individual:211	Original-modules:23	New-modules:3
+Individual:212	Original-modules:12	New-modules:0
+Individual:213	Original-modules:8	New-modules:0
+Individual:214	Original-modules:12	New-modules:1
+Individual:215	Original-modules:17	New-modules:3
+Individual:216	Original-modules:15	New-modules:3
+Individual:217	Original-modules:11	New-modules:0
+Individual:218	Original-modules:32	New-modules:0
+Individual:219	Original-modules:14	New-modules:3
+Individual:220	Original-modules:8	New-modules:1
+Individual:221	Original-modules:34	New-modules:0
+Individual:222	Original-modules:21	New-modules:1
+Individual:223	Original-modules:5	New-modules:1
+Individual:224	Original-modules:13	New-modules:1
+Individual:225	Original-modules:13	New-modules:0
+Individual:226	Original-modules:21	New-modules:1
+Individual:227	Original-modules:14	New-modules:3
+Individual:228	Original-modules:1	New-modules:1
+Individual:229	Original-modules:23	New-modules:0
+Individual:230	Original-modules:8	New-modules:0
+Individual:231	Original-modules:27	New-modules:3
+Individual:232	Original-modules:21	New-modules:3
+Individual:233	Original-modules:13	New-modules:3
+Individual:234	Original-modules:35	New-modules:0
+Individual:235	Original-modules:24	New-modules:1
+Individual:236	Original-modules:11	New-modules:1
+Individual:237	Original-modules:19	New-modules:1
+Individual:238	Original-modules:20	New-modules:0
+Individual:239	Original-modules:23	New-modules:2
+Individual:240	Original-modules:30	New-modules:1
+Individual:241	Original-modules:16	New-modules:1
+Individual:242	Original-modules:14	New-modules:1
+Individual:243	Original-modules:15	New-modules:1
+Individual:244	Original-modules:14	New-modules:1
+Individual:245	Original-modules:36	New-modules:1
+Individual:246	Original-modules:15	New-modules:0
+Individual:247	Original-modules:15	New-modules:0
+Individual:248	Original-modules:19	New-modules:1
+Individual:249	Original-modules:19	New-modules:0
+Individual:250	Original-modules:2	New-modules:1
+Individual:251	Original-modules:9	New-modules:1
+Individual:252	Original-modules:11	New-modules:1
+Individual:253	Original-modules:4	New-modules:0
+Individual:254	Original-modules:32	New-modules:1
+Individual:255	Original-modules:17	New-modules:1
+Individual:256	Original-modules:16	New-modules:1
+Individual:257	Original-modules:4	New-modules:0
+Individual:258	Original-modules:12	New-modules:1
+Individual:259	Original-modules:15	New-modules:1
+Individual:260	Original-modules:7	New-modules:1
+Individual:261	Original-modules:11	New-modules:0
+Individual:262	Original-modules:18	New-modules:1
+Individual:263	Original-modules:13	New-modules:1
+Individual:264	Original-modules:22	New-modules:0
+Individual:265	Original-modules:11	New-modules:0
+Individual:266	Original-modules:11	New-modules:1
+Individual:267	Original-modules:22	New-modules:4
+Individual:268	Original-modules:4	New-modules:0
+Individual:269	Original-modules:11	New-modules:0
+Individual:270	Original-modules:24	New-modules:0
+Individual:271	Original-modules:15	New-modules:0
+Individual:272	Original-modules:7	New-modules:0
+Individual:273	Original-modules:16	New-modules:1
+Individual:274	Original-modules:20	New-modules:0
+Individual:275	Original-modules:22	New-modules:0
+Individual:276	Original-modules:8	New-modules:1
+Individual:277	Original-modules:19	New-modules:1
+Individual:278	Original-modules:24	New-modules:0
+Individual:279	Original-modules:18	New-modules:0
+Individual:280	Original-modules:23	New-modules:0
+Individual:281	Original-modules:13	New-modules:0
+Individual:282	Original-modules:14	New-modules:0
+Individual:283	Original-modules:10	New-modules:0
+Individual:284	Original-modules:14	New-modules:0
+Individual:285	Original-modules:8	New-modules:1
+Individual:286	Original-modules:15	New-modules:1
+Individual:287	Original-modules:16	New-modules:1
+Individual:288	Original-modules:29	New-modules:0
+Individual:289	Original-modules:19	New-modules:1
+Individual:290	Original-modules:10	New-modules:0
+Individual:291	Original-modules:20	New-modules:1
+Individual:292	Original-modules:29	New-modules:0
+Individual:293	Original-modules:19	New-modules:0
+Individual:294	Original-modules:16	New-modules:3
+Individual:295	Original-modules:16	New-modules:0
+Individual:296	Original-modules:25	New-modules:0
+Individual:297	Original-modules:14	New-modules:0
+Individual:298	Original-modules:18	New-modules:3
+Individual:299	Original-modules:13	New-modules:0
+Individual:300	Original-modules:18	New-modules:1
+Individual:301	Original-modules:10	New-modules:3
+Individual:302	Original-modules:17	New-modules:0
+Individual:303	Original-modules:13	New-modules:0
+Individual:304	Original-modules:14	New-modules:0
+Individual:305	Original-modules:16	New-modules:2
+Individual:306	Original-modules:23	New-modules:4
+Individual:307	Original-modules:35	New-modules:0
+Individual:308	Original-modules:25	New-modules:2
+Individual:309	Original-modules:22	New-modules:1
+Individual:310	Original-modules:9	New-modules:1
+Individual:311	Original-modules:16	New-modules:0
+Individual:312	Original-modules:17	New-modules:0
+Individual:313	Original-modules:17	New-modules:0
+Individual:314	Original-modules:37	New-modules:0
+Individual:315	Original-modules:14	New-modules:3
+Individual:316	Original-modules:17	New-modules:0
+Individual:317	Original-modules:23	New-modules:1
+Individual:318	Original-modules:20	New-modules:0
+Individual:319	Original-modules:23	New-modules:0
+Individual:320	Original-modules:4	New-modules:0
+Individual:321	Original-modules:15	New-modules:1
+Individual:322	Original-modules:14	New-modules:1
+Individual:323	Original-modules:23	New-modules:1
+Individual:324	Original-modules:19	New-modules:0
+Individual:325	Original-modules:10	New-modules:0
+Individual:326	Original-modules:20	New-modules:1
+Individual:327	Original-modules:8	New-modules:2
+Individual:328	Original-modules:16	New-modules:2
+Individual:329	Original-modules:16	New-modules:1
+Individual:330	Original-modules:24	New-modules:2
+Individual:331	Original-modules:21	New-modules:0
+Individual:332	Original-modules:7	New-modules:0
+Individual:333	Original-modules:10	New-modules:0
+Individual:334	Original-modules:14	New-modules:1
+Individual:335	Original-modules:13	New-modules:2
+Individual:336	Original-modules:12	New-modules:0
+Individual:337	Original-modules:18	New-modules:2
+Individual:338	Original-modules:9	New-modules:0
+Individual:339	Original-modules:7	New-modules:0
+Individual:340	Original-modules:13	New-modules:3
+Individual:341	Original-modules:12	New-modules:1
+Individual:342	Original-modules:31	New-modules:0
+Individual:343	Original-modules:19	New-modules:0
+Individual:344	Original-modules:11	New-modules:0
+Individual:345	Original-modules:16	New-modules:0
+Individual:346	Original-modules:14	New-modules:0
+Individual:347	Original-modules:8	New-modules:0
+Individual:348	Original-modules:18	New-modules:1
+Individual:349	Original-modules:19	New-modules:0
+Individual:350	Original-modules:19	New-modules:0
+Individual:351	Original-modules:19	New-modules:2
+Individual:352	Original-modules:17	New-modules:1
+Individual:353	Original-modules:12	New-modules:0
+Individual:354	Original-modules:18	New-modules:0
+Individual:355	Original-modules:21	New-modules:0
+Individual:356	Original-modules:3	New-modules:0
+Individual:357	Original-modules:18	New-modules:2
+Individual:358	Original-modules:11	New-modules:0
+Individual:359	Original-modules:15	New-modules:1
+Individual:360	Original-modules:11	New-modules:1
+Individual:361	Original-modules:18	New-modules:1
+Individual:362	Original-modules:22	New-modules:0
+Individual:363	Original-modules:7	New-modules:0
+Individual:364	Original-modules:19	New-modules:2
+Individual:365	Original-modules:15	New-modules:1
+Individual:366	Original-modules:11	New-modules:0
+Individual:367	Original-modules:34	New-modules:0
+Individual:368	Original-modules:35	New-modules:2
+Individual:369	Original-modules:5	New-modules:0
+Individual:370	Original-modules:15	New-modules:3
+Individual:371	Original-modules:28	New-modules:0
+Individual:372	Original-modules:9	New-modules:0
+Individual:373	Original-modules:14	New-modules:0
+Individual:374	Original-modules:31	New-modules:6
+Individual:375	Original-modules:22	New-modules:0
+Individual:376	Original-modules:1	New-modules:0
+Individual:377	Original-modules:2	New-modules:0
+Individual:378	Original-modules:25	New-modules:4
+Individual:379	Original-modules:4	New-modules:0
+Individual:380	Original-modules:21	New-modules:2
+Individual:381	Original-modules:25	New-modules:0
+Individual:382	Original-modules:14	New-modules:3
+Individual:383	Original-modules:9	New-modules:0
+Individual:384	Original-modules:20	New-modules:1
+Individual:385	Original-modules:24	New-modules:2
+Individual:386	Original-modules:5	New-modules:0
+Individual:387	Original-modules:10	New-modules:2
+Individual:388	Original-modules:10	New-modules:0
+Individual:389	Original-modules:6	New-modules:1
+Individual:390	Original-modules:30	New-modules:0
+Individual:391	Original-modules:21	New-modules:0
+Individual:392	Original-modules:30	New-modules:2
+Individual:393	Original-modules:11	New-modules:0
+Individual:394	Original-modules:6	New-modules:1
+Individual:395	Original-modules:23	New-modules:0
+Individual:396	Original-modules:10	New-modules:0
+Individual:397	Original-modules:17	New-modules:2
+Individual:398	Original-modules:17	New-modules:1
+Individual:399	Original-modules:13	New-modules:1
+Individual:400	Original-modules:10	New-modules:0
+Individual:401	Original-modules:28	New-modules:1
+Individual:402	Original-modules:20	New-modules:0
+Individual:403	Original-modules:49	New-modules:0
+Individual:404	Original-modules:17	New-modules:0
+Individual:405	Original-modules:23	New-modules:1
+Individual:406	Original-modules:18	New-modules:1
+Individual:407	Original-modules:7	New-modules:0
+Individual:408	Original-modules:14	New-modules:6
+Individual:409	Original-modules:9	New-modules:1
+Individual:410	Original-modules:13	New-modules:1
+Individual:411	Original-modules:20	New-modules:0
+Individual:412	Original-modules:14	New-modules:5
+Individual:413	Original-modules:34	New-modules:0
+Individual:414	Original-modules:38	New-modules:0
+Individual:415	Original-modules:14	New-modules:0
+Individual:416	Original-modules:22	New-modules:0
+Individual:417	Original-modules:15	New-modules:1
+Individual:418	Original-modules:22	New-modules:1
+Individual:419	Original-modules:5	New-modules:0
+Individual:420	Original-modules:26	New-modules:1
+Individual:421	Original-modules:13	New-modules:0
+Individual:422	Original-modules:34	New-modules:2
+Individual:423	Original-modules:17	New-modules:1
+Individual:424	Original-modules:15	New-modules:0
+Individual:425	Original-modules:30	New-modules:0
+Individual:426	Original-modules:16	New-modules:1
+Individual:427	Original-modules:38	New-modules:0
+Individual:428	Original-modules:38	New-modules:1
+Individual:429	Original-modules:33	New-modules:0
+Individual:430	Original-modules:21	New-modules:0
+Individual:431	Original-modules:22	New-modules:0
+Individual:432	Original-modules:40	New-modules:1
+Individual:433	Original-modules:26	New-modules:0
+Individual:434	Original-modules:24	New-modules:1
+Individual:435	Original-modules:36	New-modules:1
+Individual:436	Original-modules:31	New-modules:2
+Individual:437	Original-modules:24	New-modules:1
+Individual:438	Original-modules:44	New-modules:1
+Individual:439	Original-modules:20	New-modules:0
+Individual:440	Original-modules:46	New-modules:0
+Individual:441	Original-modules:33	New-modules:2
+Individual:442	Original-modules:34	New-modules:1
+Individual:443	Original-modules:11	New-modules:0
+Individual:444	Original-modules:8	New-modules:0
+Individual:445	Original-modules:20	New-modules:0
+Individual:446	Original-modules:25	New-modules:0
+Individual:447	Original-modules:45	New-modules:0
+Individual:448	Original-modules:0	New-modules:0
+Individual:449	Original-modules:0	New-modules:0
+Individual:450	Original-modules:5	New-modules:0
+Individual:451	Original-modules:17	New-modules:2
+Individual:452	Original-modules:5	New-modules:0
+Individual:453	Original-modules:5	New-modules:0
+Individual:454	Original-modules:37	New-modules:1
+Individual:455	Original-modules:24	New-modules:1
+Individual:456	Original-modules:0	New-modules:0
+Individual:457	Original-modules:8	New-modules:0
+Individual:458	Original-modules:32	New-modules:1
+Individual:459	Original-modules:34	New-modules:1
+Individual:460	Original-modules:18	New-modules:0
+Individual:461	Original-modules:26	New-modules:0
+Individual:462	Original-modules:7	New-modules:0
+Individual:463	Original-modules:5	New-modules:0
+Individual:464	Original-modules:39	New-modules:1
+Individual:465	Original-modules:15	New-modules:1
+Individual:466	Original-modules:20	New-modules:0
+Individual:467	Original-modules:34	New-modules:3
+Individual:468	Original-modules:74	New-modules:2
+Individual:469	Original-modules:13	New-modules:0
+Individual:470	Original-modules:12	New-modules:0
+Individual:471	Original-modules:2	New-modules:0
+Individual:472	Original-modules:30	New-modules:2
+Individual:473	Original-modules:3	New-modules:0
+Individual:474	Original-modules:4	New-modules:0
+Individual:475	Original-modules:19	New-modules:0
+Individual:476	Original-modules:33	New-modules:1
+Individual:477	Original-modules:12	New-modules:0
+Individual:478	Original-modules:16	New-modules:0
+Individual:479	Original-modules:1	New-modules:0
+Individual:480	Original-modules:16	New-modules:0
+Individual:481	Original-modules:21	New-modules:0
+Individual:482	Original-modules:20	New-modules:0
+Individual:483	Original-modules:19	New-modules:0
+Individual:484	Original-modules:32	New-modules:1
+Individual:485	Original-modules:6	New-modules:0
+Individual:486	Original-modules:18	New-modules:0
+Individual:487	Original-modules:40	New-modules:3
+Individual:488	Original-modules:42	New-modules:1
+Individual:489	Original-modules:22	New-modules:0
+Individual:490	Original-modules:7	New-modules:0
+Individual:491	Original-modules:35	New-modules:0
+Individual:492	Original-modules:38	New-modules:0
+Individual:493	Original-modules:18	New-modules:2
+Individual:494	Original-modules:18	New-modules:0
+Individual:495	Original-modules:27	New-modules:0
+Individual:496	Original-modules:24	New-modules:2
+Individual:497	Original-modules:7	New-modules:0
+Individual:498	Original-modules:10	New-modules:0
+Individual:499	Original-modules:10	New-modules:1
+Individual:500	Original-modules:28	New-modules:0
+Individual:501	Original-modules:11	New-modules:1
+Individual:502	Original-modules:28	New-modules:4
+Individual:503	Original-modules:18	New-modules:1
+Individual:504	Original-modules:22	New-modules:0
+Individual:505	Original-modules:28	New-modules:1
+Individual:506	Original-modules:23	New-modules:3
+Individual:507	Original-modules:33	New-modules:0
+Individual:508	Original-modules:27	New-modules:0
+Individual:509	Original-modules:29	New-modules:1
+Individual:510	Original-modules:23	New-modules:0
+Individual:511	Original-modules:19	New-modules:0
+Individual:512	Original-modules:16	New-modules:7
+Individual:513	Original-modules:22	New-modules:0
+Individual:514	Original-modules:28	New-modules:0
+Individual:515	Original-modules:8	New-modules:0
+Individual:516	Original-modules:1	New-modules:0
+Individual:517	Original-modules:28	New-modules:0
+Individual:518	Original-modules:7	New-modules:1
+Individual:519	Original-modules:11	New-modules:1
+Individual:520	Original-modules:11	New-modules:0
+Individual:521	Original-modules:11	New-modules:1
+Individual:522	Original-modules:9	New-modules:0
+Individual:523	Original-modules:21	New-modules:1
+Individual:524	Original-modules:20	New-modules:0
+Individual:525	Original-modules:16	New-modules:0
+Individual:526	Original-modules:12	New-modules:0
+Individual:527	Original-modules:20	New-modules:1
+Individual:528	Original-modules:6	New-modules:0
+Individual:529	Original-modules:14	New-modules:2
+Individual:530	Original-modules:15	New-modules:3
+Individual:531	Original-modules:25	New-modules:1
+Individual:532	Original-modules:16	New-modules:1
+Individual:533	Original-modules:9	New-modules:1
+Individual:534	Original-modules:21	New-modules:0
+Individual:535	Original-modules:20	New-modules:0
+Individual:536	Original-modules:18	New-modules:1
+Individual:537	Original-modules:13	New-modules:0
+Individual:538	Original-modules:7	New-modules:0
+Individual:539	Original-modules:25	New-modules:4
+Individual:540	Original-modules:14	New-modules:1
+Individual:541	Original-modules:14	New-modules:0
+Individual:542	Original-modules:17	New-modules:1
+Individual:543	Original-modules:18	New-modules:3
+Individual:544	Original-modules:13	New-modules:1
+Individual:545	Original-modules:9	New-modules:1
+Individual:546	Original-modules:16	New-modules:0
+Individual:547	Original-modules:24	New-modules:4
+Individual:548	Original-modules:25	New-modules:2
+Individual:549	Original-modules:1	New-modules:0
+Individual:550	Original-modules:11	New-modules:0
+Individual:551	Original-modules:5	New-modules:2
+Individual:552	Original-modules:23	New-modules:0
+Individual:553	Original-modules:23	New-modules:0
+Individual:554	Original-modules:19	New-modules:0
+Individual:555	Original-modules:21	New-modules:3
+Individual:556	Original-modules:36	New-modules:2
+Individual:557	Original-modules:65	New-modules:0
+Individual:558	Original-modules:20	New-modules:3
+Individual:559	Original-modules:16	New-modules:0
+Individual:560	Original-modules:9	New-modules:0
+Individual:561	Original-modules:22	New-modules:1
+Individual:562	Original-modules:17	New-modules:0
+Individual:563	Original-modules:18	New-modules:1
+Individual:564	Original-modules:40	New-modules:0
+Individual:565	Original-modules:25	New-modules:0
+Individual:566	Original-modules:19	New-modules:0
+Individual:567	Original-modules:19	New-modules:0
+Individual:568	Original-modules:42	New-modules:1
+Individual:569	Original-modules:34	New-modules:1
+Individual:570	Original-modules:9	New-modules:0
+Individual:571	Original-modules:22	New-modules:0
+Individual:572	Original-modules:28	New-modules:0
+Individual:573	Original-modules:24	New-modules:0
+Individual:574	Original-modules:24	New-modules:0
+Individual:575	Original-modules:12	New-modules:2
+Individual:576	Original-modules:21	New-modules:0
+Individual:577	Original-modules:2	New-modules:0
+Individual:578	Original-modules:1	New-modules:1
+Individual:579	Original-modules:14	New-modules:1
+Individual:580	Original-modules:26	New-modules:0
+Individual:581	Original-modules:20	New-modules:1
+Individual:582	Original-modules:15	New-modules:2
+Individual:583	Original-modules:19	New-modules:1
+Individual:584	Original-modules:8	New-modules:0
+Individual:585	Original-modules:11	New-modules:0
+Individual:586	Original-modules:19	New-modules:1
+Individual:587	Original-modules:16	New-modules:3
+Individual:588	Original-modules:29	New-modules:1
+Individual:589	Original-modules:18	New-modules:0
+Individual:590	Original-modules:15	New-modules:0
+Individual:591	Original-modules:18	New-modules:1
+Individual:592	Original-modules:20	New-modules:0
+Individual:593	Original-modules:7	New-modules:0
+Individual:594	Original-modules:10	New-modules:0
+Individual:595	Original-modules:42	New-modules:0
+Individual:596	Original-modules:14	New-modules:1
+Individual:597	Original-modules:7	New-modules:0
+Individual:598	Original-modules:14	New-modules:1
+Individual:599	Original-modules:14	New-modules:1
+Individual:600	Original-modules:22	New-modules:2
+Individual:601	Original-modules:13	New-modules:1
+Individual:602	Original-modules:7	New-modules:0
+Individual:603	Original-modules:20	New-modules:0
+Individual:604	Original-modules:23	New-modules:0
+Individual:605	Original-modules:26	New-modules:2
+Individual:606	Original-modules:17	New-modules:1
+Individual:607	Original-modules:60	New-modules:0
+Individual:608	Original-modules:2	New-modules:0
+Individual:609	Original-modules:20	New-modules:1
+Individual:610	Original-modules:24	New-modules:0
+Individual:611	Original-modules:1	New-modules:0
+Individual:612	Original-modules:26	New-modules:0
+Individual:613	Original-modules:3	New-modules:1
+Individual:614	Original-modules:18	New-modules:1
+Individual:615	Original-modules:3	New-modules:1
+Individual:616	Original-modules:5	New-modules:1
+Individual:617	Original-modules:30	New-modules:1
+Individual:618	Original-modules:20	New-modules:1
+Individual:619	Original-modules:32	New-modules:1
+Individual:620	Original-modules:30	New-modules:1
+Individual:621	Original-modules:25	New-modules:0
+Individual:622	Original-modules:21	New-modules:1
+Individual:623	Original-modules:28	New-modules:1
+Individual:624	Original-modules:28	New-modules:1
+Output population written to: t_min.pop
+Barrier reached, all processes exiting...
+Unique solutions:		 530/625
+Non-dominated solutions:	 388/530
+Coalesced/original designs: 355/388
+Output written to: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/partitions/partition_1_a/wGCP-5-1_200_10000000_shift.csv
+Completed processing partition_1_a/wGCP-5-1_200_10000000 - Fri Nov 14 08:29:18 EST 2025
+=== Completed partition folder: partition_1_a ===
+
+=== Processing partition folder: partition_1_b ===
+
+=== Processing partition_1_b/wGCP-5-1_200_10000000 - Fri Nov 14 08:29:18 EST 2025 ===
+Designs that meet alpha=5:	 2897/2926
+Unique solutions:		 1581/2897
+Non-dominated solutions:	 662/1581
+Output written to:  t_interm.pop
+662
+Modcell version: b0b7ef6f51035be18c84ca89115cc8c0d3beed51
+Comm size: 1.
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_324.mps'...
+Problem: met_324
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/actp60.mps'...
+Problem: actp60
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_133.mps'...
+Problem: met_133
+Objective: COST
+1881 rows, 2716 columns, 10589 non-zeros
+11204 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_113.mps'...
+Problem: met_113
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/etoh50.mps'...
+Problem: etoh50
+Objective: COST
+1878 rows, 2713 columns, 10581 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_722.mps'...
+Problem: met_722
+Objective: COST
+1882 rows, 2717 columns, 10594 non-zeros
+11210 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1702
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/hdcea70.mps'...
+Problem: hdcea70
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_514.mps'...
+Problem: met_514
+Objective: COST
+1879 rows, 2714 columns, 10587 non-zeros
+11197 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ala__61.mps'...
+Problem: ala__61
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ppa_p47.mps'...
+Problem: ppa_p47
+Objective: COST
+1878 rows, 2714 columns, 10584 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/sucsa51.mps'...
+Problem: sucsa51
+Objective: COST
+1878 rows, 2714 columns, 10584 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ttdca81.mps'...
+Problem: ttdca81
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ac46.mps'...
+Problem: ac46
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_730.mps'...
+Problem: met_730
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ggptr66.mps'...
+Problem: ggptr66
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_127.mps'...
+Problem: met_127
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/23dhm54.mps'...
+Problem: 23dhm54
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/lac__73.mps'...
+Problem: lac__73
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/13ppd48.mps'...
+Problem: 13ppd48
+Objective: COST
+1878 rows, 2715 columns, 10586 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/acg5s59.mps'...
+Problem: acg5s59
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ggdp32.mps'...
+Problem: ggdp32
+Objective: COST
+1883 rows, 2719 columns, 10609 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/octa39.mps'...
+Problem: octa39
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11194 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/glu__67.mps'...
+Problem: glu__67
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/subea16.mps'...
+Problem: subea16
+Objective: COST
+1879 rows, 2714 columns, 10586 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_612.mps'...
+Problem: met_612
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/12ppd42.mps'...
+Problem: 12ppd42
+Objective: COST
+1878 rows, 2715 columns, 10588 non-zeros
+11199 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ttdce83.mps'...
+Problem: ttdce83
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/12ppd49.mps'...
+Problem: 12ppd49
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11195 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_831.mps'...
+Problem: met_831
+Objective: COST
+1884 rows, 2719 columns, 10612 non-zeros
+11226 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1704
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/actn_28.mps'...
+Problem: actn_28
+Objective: COST
+1879 rows, 2714 columns, 10582 non-zeros
+11194 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/s7p78.mps'...
+Problem: s7p78
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_811.mps'...
+Problem: met_811
+Objective: COST
+1879 rows, 2715 columns, 10592 non-zeros
+11202 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_419.mps'...
+Problem: met_419
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/gal65.mps'...
+Problem: gal65
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/glyc344.mps'...
+Problem: glyc344
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/pta29.mps'...
+Problem: pta29
+Objective: COST
+1880 rows, 2715 columns, 10591 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_R34.mps'...
+Problem: met_R34
+Objective: COST
+1881 rows, 2716 columns, 10594 non-zeros
+11207 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ocdce75.mps'...
+Problem: ocdce75
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_126.mps'...
+Problem: met_126
+Objective: COST
+1880 rows, 2715 columns, 10584 non-zeros
+11198 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/gly69.mps'...
+Problem: gly69
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ppoh_35.mps'...
+Problem: ppoh_35
+Objective: COST
+1879 rows, 2717 columns, 10600 non-zeros
+11209 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/2ppoh17.mps'...
+Problem: 2ppoh17
+Objective: COST
+1880 rows, 2715 columns, 10587 non-zeros
+11201 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/hxa_e72.mps'...
+Problem: hxa_e72
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/glyc_40.mps'...
+Problem: glyc_40
+Objective: COST
+1878 rows, 2715 columns, 10589 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_620.mps'...
+Problem: met_620
+Objective: COST
+1884 rows, 2720 columns, 10615 non-zeros
+11223 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1705
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/4abut57.mps'...
+Problem: 4abut57
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/4abut56.mps'...
+Problem: 4abut56
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/hxa43.mps'...
+Problem: hxa43
+Objective: COST
+1878 rows, 2714 columns, 10583 non-zeros
+11194 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ocdca74.mps'...
+Problem: ocdca74
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_538.mps'...
+Problem: met_538
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/aact58.mps'...
+Problem: aact58
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/octa_76.mps'...
+Problem: octa_76
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/glu__68.mps'...
+Problem: glu__68
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/alaal62.mps'...
+Problem: alaal62
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/dha52.mps'...
+Problem: dha52
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11191 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ddca64.mps'...
+Problem: ddca64
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_636.mps'...
+Problem: met_636
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_718.mps'...
+Problem: met_718
+Objective: COST
+1879 rows, 2714 columns, 10586 non-zeros
+11196 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_223.mps'...
+Problem: met_223
+Objective: COST
+1883 rows, 2719 columns, 10608 non-zeros
+11217 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/bglyc63.mps'...
+Problem: bglyc63
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_D25.mps'...
+Problem: met_D25
+Objective: COST
+1883 rows, 2718 columns, 10607 non-zeros
+11220 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1703
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/23ddh53.mps'...
+Problem: 23ddh53
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ppa_p45.mps'...
+Problem: ppa_p45
+Objective: COST
+1879 rows, 2717 columns, 10594 non-zeros
+11207 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_115.mps'...
+Problem: met_115
+Objective: COST
+1880 rows, 2716 columns, 10588 non-zeros
+11203 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/octap77.mps'...
+Problem: octap77
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/met_D37.mps'...
+Problem: met_D37
+Objective: COST
+1881 rows, 2716 columns, 10595 non-zeros
+11208 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1701
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/leu__41.mps'...
+Problem: leu__41
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ttdca82.mps'...
+Problem: ttdca82
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ser__80.mps'...
+Problem: ser__80
+Objective: COST
+1878 rows, 2712 columns, 10577 non-zeros
+11188 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/sbt6p79.mps'...
+Problem: sbt6p79
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/ibt10.mps'...
+Problem: ibt10
+Objective: COST
+1880 rows, 2715 columns, 10589 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1700
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/btoh21.mps'...
+Problem: btoh21
+Objective: COST
+1879 rows, 2715 columns, 10589 non-zeros
+11200 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/2amsa55.mps'...
+Problem: 2amsa55
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1698
+Reading problem data from '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/partition_1_b/hdcea71.mps'...
+Problem: hdcea71
+Objective: COST
+1878 rows, 2713 columns, 10578 non-zeros
+11190 records were read
+One free row was removed
+Constructing initial basis...
+Size of triangular part is 1699
+(PE=0) Reading initial population (path: t_interm.pop)...done
+Performing module minimization. MOEA will NOT run.
+Individual:0	Original-modules:15	New-modules:1
+Individual:1	Original-modules:10	New-modules:0
+Individual:2	Original-modules:15	New-modules:4
+Individual:3	Original-modules:10	New-modules:0
+Individual:4	Original-modules:16	New-modules:0
+Individual:5	Original-modules:18	New-modules:1
+Individual:6	Original-modules:22	New-modules:0
+Individual:7	Original-modules:13	New-modules:0
+Individual:8	Original-modules:23	New-modules:0
+Individual:9	Original-modules:25	New-modules:1
+Individual:10	Original-modules:26	New-modules:5
+Individual:11	Original-modules:14	New-modules:1
+Individual:12	Original-modules:9	New-modules:1
+Individual:13	Original-modules:18	New-modules:1
+Individual:14	Original-modules:23	New-modules:0
+Individual:15	Original-modules:16	New-modules:0
+Individual:16	Original-modules:26	New-modules:0
+Individual:17	Original-modules:11	New-modules:0
+Individual:18	Original-modules:14	New-modules:0
+Individual:19	Original-modules:18	New-modules:0
+Individual:20	Original-modules:16	New-modules:0
+Individual:21	Original-modules:37	New-modules:2
+Individual:22	Original-modules:19	New-modules:3
+Individual:23	Original-modules:19	New-modules:1
+Individual:24	Original-modules:10	New-modules:1
+Individual:25	Original-modules:25	New-modules:1
+Individual:26	Original-modules:11	New-modules:2
+Individual:27	Original-modules:13	New-modules:1
+Individual:28	Original-modules:1	New-modules:0
+Individual:29	Original-modules:21	New-modules:1
+Individual:30	Original-modules:16	New-modules:1
+Individual:31	Original-modules:26	New-modules:2
+Individual:32	Original-modules:14	New-modules:0
+Individual:33	Original-modules:8	New-modules:2
+Individual:34	Original-modules:18	New-modules:1
+Individual:35	Original-modules:9	New-modules:2
+Individual:36	Original-modules:15	New-modules:0
+Individual:37	Original-modules:17	New-modules:4
+Individual:38	Original-modules:14	New-modules:0
+Individual:39	Original-modules:14	New-modules:1
+Individual:40	Original-modules:30	New-modules:1
+Individual:41	Original-modules:36	New-modules:0
+Individual:42	Original-modules:1	New-modules:0
+Individual:43	Original-modules:31	New-modules:0
+Individual:44	Original-modules:14	New-modules:1
+Individual:45	Original-modules:5	New-modules:0
+Individual:46	Original-modules:17	New-modules:2
+Individual:47	Original-modules:1	New-modules:0
+Individual:48	Original-modules:17	New-modules:0
+Individual:49	Original-modules:7	New-modules:0
+Individual:50	Original-modules:0	New-modules:0
+Individual:51	Original-modules:7	New-modules:0
+Individual:52	Original-modules:15	New-modules:2
+Individual:53	Original-modules:31	New-modules:2
+Individual:54	Original-modules:3	New-modules:1
+Individual:55	Original-modules:28	New-modules:2
+Individual:56	Original-modules:26	New-modules:2
+Individual:57	Original-modules:14	New-modules:0
+Individual:58	Original-modules:17	New-modules:1
+Individual:59	Original-modules:12	New-modules:0
+Individual:60	Original-modules:35	New-modules:0
+Individual:61	Original-modules:2	New-modules:0
+Individual:62	Original-modules:29	New-modules:1
+Individual:63	Original-modules:13	New-modules:0
+Individual:64	Original-modules:8	New-modules:0
+Individual:65	Original-modules:15	New-modules:1
+Individual:66	Original-modules:37	New-modules:0
+Individual:67	Original-modules:43	New-modules:0
+Individual:68	Original-modules:15	New-modules:1
+Individual:69	Original-modules:18	New-modules:2
+Individual:70	Original-modules:17	New-modules:2
+Individual:71	Original-modules:26	New-modules:4
+Individual:72	Original-modules:0	New-modules:0
+Individual:73	Original-modules:2	New-modules:0
+Individual:74	Original-modules:3	New-modules:0
+Individual:75	Original-modules:2	New-modules:0
+Individual:76	Original-modules:21	New-modules:1
+Individual:77	Original-modules:39	New-modules:2
+Individual:78	Original-modules:17	New-modules:1
+Individual:79	Original-modules:32	New-modules:1
+Individual:80	Original-modules:31	New-modules:1
+Individual:81	Original-modules:52	New-modules:1
+Individual:82	Original-modules:12	New-modules:0
+Individual:83	Original-modules:20	New-modules:1
+Individual:84	Original-modules:20	New-modules:1
+Individual:85	Original-modules:2	New-modules:0
+Individual:86	Original-modules:0	New-modules:0
+Individual:87	Original-modules:10	New-modules:0
+Individual:88	Original-modules:19	New-modules:1
+Individual:89	Original-modules:6	New-modules:0
+Individual:90	Original-modules:0	New-modules:0
+Individual:91	Original-modules:19	New-modules:11
+Individual:92	Original-modules:14	New-modules:0
+Individual:93	Original-modules:4	New-modules:0
+Individual:94	Original-modules:7	New-modules:0
+Individual:95	Original-modules:10	New-modules:1
+Individual:96	Original-modules:37	New-modules:3
+Individual:97	Original-modules:10	New-modules:0
+Individual:98	Original-modules:2	New-modules:0
+Individual:99	Original-modules:9	New-modules:0
+Individual:100	Original-modules:1	New-modules:0
+Individual:101	Original-modules:0	New-modules:0
+Individual:102	Original-modules:34	New-modules:2
+Individual:103	Original-modules:22	New-modules:0
+Individual:104	Original-modules:24	New-modules:0
+Individual:105	Original-modules:39	New-modules:2
+Individual:106	Original-modules:19	New-modules:0
+Individual:107	Original-modules:25	New-modules:0
+Individual:108	Original-modules:19	New-modules:1
+Individual:109	Original-modules:9	New-modules:0
+Individual:110	Original-modules:1	New-modules:0
+Individual:111	Original-modules:8	New-modules:0
+Individual:112	Original-modules:5	New-modules:1
+Individual:113	Original-modules:9	New-modules:2
+Individual:114	Original-modules:0	New-modules:0
+Individual:115	Original-modules:14	New-modules:1
+Individual:116	Original-modules:14	New-modules:3
+Individual:117	Original-modules:22	New-modules:0
+Individual:118	Original-modules:15	New-modules:2
+Individual:119	Original-modules:0	New-modules:0
+Individual:120	Original-modules:10	New-modules:1
+Individual:121	Original-modules:6	New-modules:1
+Individual:122	Original-modules:15	New-modules:3
+Individual:123	Original-modules:3	New-modules:0
+Individual:124	Original-modules:16	New-modules:2
+Individual:125	Original-modules:17	New-modules:0
+Individual:126	Original-modules:3	New-modules:0
+Individual:127	Original-modules:16	New-modules:3
+Individual:128	Original-modules:23	New-modules:0
+Individual:129	Original-modules:1	New-modules:0
+Individual:130	Original-modules:29	New-modules:0
+Individual:131	Original-modules:16	New-modules:3
+Individual:132	Original-modules:9	New-modules:0
+Individual:133	Original-modules:7	New-modules:2
+Individual:134	Original-modules:39	New-modules:2
+Individual:135	Original-modules:1	New-modules:0
+Individual:136	Original-modules:40	New-modules:1
+Individual:137	Original-modules:5	New-modules:0
+Individual:138	Original-modules:5	New-modules:0
+Individual:139	Original-modules:23	New-modules:0
+Individual:140	Original-modules:12	New-modules:2
+Individual:141	Original-modules:30	New-modules:3
+Individual:142	Original-modules:12	New-modules:1
+Individual:143	Original-modules:18	New-modules:2
+Individual:144	Original-modules:6	New-modules:1
+Individual:145	Original-modules:6	New-modules:0
+Individual:146	Original-modules:7	New-modules:2
+Individual:147	Original-modules:18	New-modules:1
+Individual:148	Original-modules:9	New-modules:1
+Individual:149	Original-modules:11	New-modules:2
+Individual:150	Original-modules:18	New-modules:1
+Individual:151	Original-modules:12	New-modules:1
+Individual:152	Original-modules:8	New-modules:0
+Individual:153	Original-modules:0	New-modules:0
+Individual:154	Original-modules:18	New-modules:0
+Individual:155	Original-modules:7	New-modules:0
+Individual:156	Original-modules:27	New-modules:1
+Individual:157	Original-modules:45	New-modules:1
+Individual:158	Original-modules:43	New-modules:2
+Individual:159	Original-modules:32	New-modules:5
+Individual:160	Original-modules:39	New-modules:0
+Individual:161	Original-modules:49	New-modules:2
+Individual:162	Original-modules:25	New-modules:0
+Individual:163	Original-modules:19	New-modules:0
+Individual:164	Original-modules:33	New-modules:0
+Individual:165	Original-modules:24	New-modules:0
+Individual:166	Original-modules:27	New-modules:0
+Individual:167	Original-modules:21	New-modules:0
+Individual:168	Original-modules:8	New-modules:2
+Individual:169	Original-modules:12	New-modules:1
+Individual:170	Original-modules:19	New-modules:0
+Individual:171	Original-modules:10	New-modules:1
+Individual:172	Original-modules:4	New-modules:1
+Individual:173	Original-modules:11	New-modules:0
+Individual:174	Original-modules:10	New-modules:1
+Individual:175	Original-modules:34	New-modules:0
+Individual:176	Original-modules:23	New-modules:0
+Individual:177	Original-modules:1	New-modules:1
+Individual:178	Original-modules:1	New-modules:0
+Individual:179	Original-modules:20	New-modules:1
+Individual:180	Original-modules:26	New-modules:3
+Individual:181	Original-modules:9	New-modules:1
+Individual:182	Original-modules:13	New-modules:1
+Individual:183	Original-modules:25	New-modules:0
+Individual:184	Original-modules:13	New-modules:0
+Individual:185	Original-modules:14	New-modules:1
+Individual:186	Original-modules:6	New-modules:1
+Individual:187	Original-modules:1	New-modules:0
+Individual:188	Original-modules:14	New-modules:0
+Individual:189	Original-modules:3	New-modules:0
+Individual:190	Original-modules:16	New-modules:1
+Individual:191	Original-modules:24	New-modules:0
+Individual:192	Original-modules:30	New-modules:0
+Individual:193	Original-modules:14	New-modules:0
+Individual:194	Original-modules:16	New-modules:0
+Individual:195	Original-modules:11	New-modules:1
+Individual:196	Original-modules:17	New-modules:0
+Individual:197	Original-modules:15	New-modules:0
+Individual:198	Original-modules:18	New-modules:0
+Individual:199	Original-modules:10	New-modules:0
+Individual:200	Original-modules:12	New-modules:0
+Individual:201	Original-modules:46	New-modules:1
+Individual:202	Original-modules:4	New-modules:0
+Individual:203	Original-modules:27	New-modules:0
+Individual:204	Original-modules:14	New-modules:0
+Individual:205	Original-modules:19	New-modules:0
+Individual:206	Original-modules:4	New-modules:0
+Individual:207	Original-modules:18	New-modules:0
+Individual:208	Original-modules:10	New-modules:0
+Individual:209	Original-modules:13	New-modules:0
+Individual:210	Original-modules:4	New-modules:1
+Individual:211	Original-modules:24	New-modules:0
+Individual:212	Original-modules:5	New-modules:0
+Individual:213	Original-modules:19	New-modules:0
+Individual:214	Original-modules:31	New-modules:5
+Individual:215	Original-modules:21	New-modules:1
+Individual:216	Original-modules:31	New-modules:2
+Individual:217	Original-modules:7	New-modules:0
+Individual:218	Original-modules:9	New-modules:1
+Individual:219	Original-modules:13	New-modules:0
+Individual:220	Original-modules:31	New-modules:1
+Individual:221	Original-modules:19	New-modules:0
+Individual:222	Original-modules:30	New-modules:0
+Individual:223	Original-modules:20	New-modules:0
+Individual:224	Original-modules:26	New-modules:0
+Individual:225	Original-modules:21	New-modules:0
+Individual:226	Original-modules:27	New-modules:0
+Individual:227	Original-modules:12	New-modules:0
+Individual:228	Original-modules:20	New-modules:0
+Individual:229	Original-modules:24	New-modules:0
+Individual:230	Original-modules:21	New-modules:0
+Individual:231	Original-modules:15	New-modules:0
+Individual:232	Original-modules:2	New-modules:0
+Individual:233	Original-modules:33	New-modules:0
+Individual:234	Original-modules:16	New-modules:0
+Individual:235	Original-modules:31	New-modules:2
+Individual:236	Original-modules:16	New-modules:0
+Individual:237	Original-modules:45	New-modules:5
+Individual:238	Original-modules:34	New-modules:2
+Individual:239	Original-modules:32	New-modules:1
+Individual:240	Original-modules:34	New-modules:1
+Individual:241	Original-modules:35	New-modules:2
+Individual:242	Original-modules:25	New-modules:0
+Individual:243	Original-modules:24	New-modules:0
+Individual:244	Original-modules:12	New-modules:0
+Individual:245	Original-modules:18	New-modules:0
+Individual:246	Original-modules:21	New-modules:0
+Individual:247	Original-modules:18	New-modules:0
+Individual:248	Original-modules:37	New-modules:4
+Individual:249	Original-modules:24	New-modules:1
+Individual:250	Original-modules:26	New-modules:5
+Individual:251	Original-modules:18	New-modules:0
+Individual:252	Original-modules:12	New-modules:0
+Individual:253	Original-modules:39	New-modules:1
+Individual:254	Original-modules:24	New-modules:2
+Individual:255	Original-modules:24	New-modules:0
+Individual:256	Original-modules:9	New-modules:0
+Individual:257	Original-modules:17	New-modules:0
+Individual:258	Original-modules:20	New-modules:1
+Individual:259	Original-modules:26	New-modules:0
+Individual:260	Original-modules:20	New-modules:1
+Individual:261	Original-modules:22	New-modules:0
+Individual:262	Original-modules:14	New-modules:1
+Individual:263	Original-modules:34	New-modules:0
+Individual:264	Original-modules:19	New-modules:0
+Individual:265	Original-modules:27	New-modules:0
+Individual:266	Original-modules:20	New-modules:1
+Individual:267	Original-modules:5	New-modules:0
+Individual:268	Original-modules:15	New-modules:0
+Individual:269	Original-modules:6	New-modules:0
+Individual:270	Original-modules:34	New-modules:1
+Individual:271	Original-modules:32	New-modules:0
+Individual:272	Original-modules:32	New-modules:0
+Individual:273	Original-modules:8	New-modules:0
+Individual:274	Original-modules:12	New-modules:0
+Individual:275	Original-modules:22	New-modules:1
+Individual:276	Original-modules:12	New-modules:0
+Individual:277	Original-modules:5	New-modules:0
+Individual:278	Original-modules:15	New-modules:2
+Individual:279	Original-modules:24	New-modules:0
+Individual:280	Original-modules:8	New-modules:2
+Individual:281	Original-modules:24	New-modules:0
+Individual:282	Original-modules:35	New-modules:2
+Individual:283	Original-modules:23	New-modules:1
+Individual:284	Original-modules:27	New-modules:1
+Individual:285	Original-modules:22	New-modules:1
+Individual:286	Original-modules:40	New-modules:2
+Individual:287	Original-modules:17	New-modules:0
+Individual:288	Original-modules:17	New-modules:0
+Individual:289	Original-modules:30	New-modules:0
+Individual:290	Original-modules:23	New-modules:1
+Individual:291	Original-modules:28	New-modules:0
+Individual:292	Original-modules:16	New-modules:0
+Individual:293	Original-modules:18	New-modules:0
+Individual:294	Original-modules:0	New-modules:0
+Individual:295	Original-modules:21	New-modules:0
+Individual:296	Original-modules:24	New-modules:0
+Individual:297	Original-modules:17	New-modules:0
+Individual:298	Original-modules:26	New-modules:0
+Individual:299	Original-modules:8	New-modules:0
+Individual:300	Original-modules:36	New-modules:5
+Individual:301	Original-modules:23	New-modules:0
+Individual:302	Original-modules:34	New-modules:0
+Individual:303	Original-modules:25	New-modules:0
+Individual:304	Original-modules:20	New-modules:1
+Individual:305	Original-modules:24	New-modules:1
+Individual:306	Original-modules:19	New-modules:0
+Individual:307	Original-modules:30	New-modules:1
+Individual:308	Original-modules:16	New-modules:0
+Individual:309	Original-modules:29	New-modules:0
+Individual:310	Original-modules:39	New-modules:4
+Individual:311	Original-modules:36	New-modules:2
+Individual:312	Original-modules:15	New-modules:0
+Individual:313	Original-modules:18	New-modules:0
+Individual:314	Original-modules:17	New-modules:0
+Individual:315	Original-modules:9	New-modules:0
+Individual:316	Original-modules:28	New-modules:3
+Individual:317	Original-modules:13	New-modules:0
+Individual:318	Original-modules:36	New-modules:0
+Individual:319	Original-modules:6	New-modules:1
+Individual:320	Original-modules:12	New-modules:0
+Individual:321	Original-modules:23	New-modules:2
+Individual:322	Original-modules:19	New-modules:3
+Individual:323	Original-modules:18	New-modules:0
+Individual:324	Original-modules:19	New-modules:3
+Individual:325	Original-modules:10	New-modules:0
+Individual:326	Original-modules:16	New-modules:0
+Individual:327	Original-modules:21	New-modules:4
+Individual:328	Original-modules:14	New-modules:0
+Individual:329	Original-modules:24	New-modules:2
+Individual:330	Original-modules:30	New-modules:1
+Individual:331	Original-modules:35	New-modules:0
+Individual:332	Original-modules:23	New-modules:1
+Individual:333	Original-modules:40	New-modules:2
+Individual:334	Original-modules:21	New-modules:2
+Individual:335	Original-modules:25	New-modules:0
+Individual:336	Original-modules:15	New-modules:0
+Individual:337	Original-modules:21	New-modules:0
+Individual:338	Original-modules:15	New-modules:0
+Individual:339	Original-modules:17	New-modules:0
+Individual:340	Original-modules:19	New-modules:2
+Individual:341	Original-modules:23	New-modules:0
+Individual:342	Original-modules:15	New-modules:0
+Individual:343	Original-modules:34	New-modules:0
+Individual:344	Original-modules:18	New-modules:0
+Individual:345	Original-modules:27	New-modules:0
+Individual:346	Original-modules:16	New-modules:3
+Individual:347	Original-modules:19	New-modules:1
+Individual:348	Original-modules:11	New-modules:0
+Individual:349	Original-modules:18	New-modules:0
+Individual:350	Original-modules:24	New-modules:0
+Individual:351	Original-modules:32	New-modules:2
+Individual:352	Original-modules:13	New-modules:0
+Individual:353	Original-modules:5	New-modules:0
+Individual:354	Original-modules:23	New-modules:0
+Individual:355	Original-modules:28	New-modules:1
+Individual:356	Original-modules:26	New-modules:0
+Individual:357	Original-modules:16	New-modules:0
+Individual:358	Original-modules:31	New-modules:1
+Individual:359	Original-modules:12	New-modules:1
+Individual:360	Original-modules:20	New-modules:1
+Individual:361	Original-modules:9	New-modules:1
+Individual:362	Original-modules:22	New-modules:2
+Individual:363	Original-modules:13	New-modules:1
+Individual:364	Original-modules:33	New-modules:8
+Individual:365	Original-modules:3	New-modules:0
+Individual:366	Original-modules:14	New-modules:0
+Individual:367	Original-modules:30	New-modules:2
+Individual:368	Original-modules:11	New-modules:2
+Individual:369	Original-modules:8	New-modules:0
+Individual:370	Original-modules:12	New-modules:0
+Individual:371	Original-modules:2	New-modules:0
+Individual:372	Original-modules:12	New-modules:1
+Individual:373	Original-modules:5	New-modules:0
+Individual:374	Original-modules:24	New-modules:0
+Individual:375	Original-modules:27	New-modules:6
+Individual:376	Original-modules:23	New-modules:4
+Individual:377	Original-modules:40	New-modules:1
+Individual:378	Original-modules:28	New-modules:2
+Individual:379	Original-modules:21	New-modules:1
+Individual:380	Original-modules:12	New-modules:1
+Individual:381	Original-modules:31	New-modules:2
+Individual:382	Original-modules:22	New-modules:0
+Individual:383	Original-modules:12	New-modules:1
+Individual:384	Original-modules:28	New-modules:1
+Individual:385	Original-modules:11	New-modules:1
+Individual:386	Original-modules:9	New-modules:0
+Individual:387	Original-modules:16	New-modules:0
+Individual:388	Original-modules:14	New-modules:0
+Individual:389	Original-modules:30	New-modules:8
+Individual:390	Original-modules:16	New-modules:0
+Individual:391	Original-modules:22	New-modules:3
+Individual:392	Original-modules:10	New-modules:0
+Individual:393	Original-modules:13	New-modules:0
+Individual:394	Original-modules:25	New-modules:1
+Individual:395	Original-modules:8	New-modules:1
+Individual:396	Original-modules:27	New-modules:11
+Individual:397	Original-modules:11	New-modules:0
+Individual:398	Original-modules:17	New-modules:1
+Individual:399	Original-modules:1	New-modules:0
+Individual:400	Original-modules:10	New-modules:0
+Individual:401	Original-modules:17	New-modules:1
+Individual:402	Original-modules:22	New-modules:0
+Individual:403	Original-modules:27	New-modules:1
+Individual:404	Original-modules:41	New-modules:0
+Individual:405	Original-modules:17	New-modules:2
+Individual:406	Original-modules:3	New-modules:1
+Individual:407	Original-modules:5	New-modules:0
+Individual:408	Original-modules:4	New-modules:0
+Individual:409	Original-modules:15	New-modules:0
+Individual:410	Original-modules:19	New-modules:0
+Individual:411	Original-modules:20	New-modules:3
+Individual:412	Original-modules:22	New-modules:1
+Individual:413	Original-modules:17	New-modules:0
+Individual:414	Original-modules:6	New-modules:0
+Individual:415	Original-modules:27	New-modules:5
+Individual:416	Original-modules:19	New-modules:3
+Individual:417	Original-modules:7	New-modules:1
+Individual:418	Original-modules:5	New-modules:0
+Individual:419	Original-modules:19	New-modules:0
+Individual:420	Original-modules:21	New-modules:1
+Individual:421	Original-modules:26	New-modules:5
+Individual:422	Original-modules:18	New-modules:0
+Individual:423	Original-modules:17	New-modules:2
+Individual:424	Original-modules:15	New-modules:2
+Individual:425	Original-modules:7	New-modules:0
+Individual:426	Original-modules:17	New-modules:0
+Individual:427	Original-modules:13	New-modules:0
+Individual:428	Original-modules:24	New-modules:1
+Individual:429	Original-modules:8	New-modules:0
+Individual:430	Original-modules:21	New-modules:4
+Individual:431	Original-modules:17	New-modules:0
+Individual:432	Original-modules:14	New-modules:2
+Individual:433	Original-modules:18	New-modules:1
+Individual:434	Original-modules:25	New-modules:1
+Individual:435	Original-modules:29	New-modules:2
+Individual:436	Original-modules:14	New-modules:7
+Individual:437	Original-modules:10	New-modules:0
+Individual:438	Original-modules:11	New-modules:2
+Individual:439	Original-modules:24	New-modules:1
+Individual:440	Original-modules:7	New-modules:0
+Individual:441	Original-modules:16	New-modules:1
+Individual:442	Original-modules:8	New-modules:0
+Individual:443	Original-modules:13	New-modules:0
+Individual:444	Original-modules:20	New-modules:4
+Individual:445	Original-modules:23	New-modules:2
+Individual:446	Original-modules:11	New-modules:2
+Individual:447	Original-modules:30	New-modules:0
+Individual:448	Original-modules:28	New-modules:0
+Individual:449	Original-modules:34	New-modules:1
+Individual:450	Original-modules:3	New-modules:0
+Individual:451	Original-modules:15	New-modules:1
+Individual:452	Original-modules:3	New-modules:0
+Individual:453	Original-modules:15	New-modules:0
+Individual:454	Original-modules:24	New-modules:2
+Individual:455	Original-modules:15	New-modules:1
+Individual:456	Original-modules:22	New-modules:1
+Individual:457	Original-modules:14	New-modules:0
+Individual:458	Original-modules:15	New-modules:0
+Individual:459	Original-modules:18	New-modules:2
+Individual:460	Original-modules:7	New-modules:1
+Individual:461	Original-modules:14	New-modules:2
+Individual:462	Original-modules:9	New-modules:2
+Individual:463	Original-modules:8	New-modules:0
+Individual:464	Original-modules:15	New-modules:0
+Individual:465	Original-modules:10	New-modules:1
+Individual:466	Original-modules:15	New-modules:1
+Individual:467	Original-modules:14	New-modules:1
+Individual:468	Original-modules:10	New-modules:0
+Individual:469	Original-modules:2	New-modules:0
+Individual:470	Original-modules:5	New-modules:0
+Individual:471	Original-modules:12	New-modules:1
+Individual:472	Original-modules:32	New-modules:0
+Individual:473	Original-modules:16	New-modules:0
+Individual:474	Original-modules:20	New-modules:0
+Individual:475	Original-modules:8	New-modules:0
+Individual:476	Original-modules:7	New-modules:0
+Individual:477	Original-modules:12	New-modules:0
+Individual:478	Original-modules:21	New-modules:0
+Individual:479	Original-modules:5	New-modules:0
+Individual:480	Original-modules:18	New-modules:0
+Individual:481	Original-modules:13	New-modules:0
+Individual:482	Original-modules:13	New-modules:2
+Individual:483	Original-modules:22	New-modules:2
+Individual:484	Original-modules:13	New-modules:0
+Individual:485	Original-modules:28	New-modules:0
+Individual:486	Original-modules:28	New-modules:3
+Individual:487	Original-modules:19	New-modules:1
+Individual:488	Original-modules:17	New-modules:1
+Individual:489	Original-modules:19	New-modules:1
+Individual:490	Original-modules:9	New-modules:0
+Individual:491	Original-modules:10	New-modules:0
+Individual:492	Original-modules:6	New-modules:0
+Individual:493	Original-modules:20	New-modules:2
+Individual:494	Original-modules:1	New-modules:0
+Individual:495	Original-modules:12	New-modules:3
+Individual:496	Original-modules:17	New-modules:0
+Individual:497	Original-modules:49	New-modules:2
+Individual:498	Original-modules:6	New-modules:0
+Individual:499	Original-modules:16	New-modules:0
+Individual:500	Original-modules:18	New-modules:1
+Individual:501	Original-modules:21	New-modules:0
+Individual:502	Original-modules:14	New-modules:0
+Individual:503	Original-modules:8	New-modules:0
+Individual:504	Original-modules:46	New-modules:1
+Individual:505	Original-modules:11	New-modules:0
+Individual:506	Original-modules:23	New-modules:1
+Individual:507	Original-modules:32	New-modules:0
+Individual:508	Original-modules:5	New-modules:0
+Individual:509	Original-modules:12	New-modules:0
+Individual:510	Original-modules:7	New-modules:1
+Individual:511	Original-modules:34	New-modules:0
+Individual:512	Original-modules:45	New-modules:1
+Individual:513	Original-modules:28	New-modules:1
+Individual:514	Original-modules:29	New-modules:1
+Individual:515	Original-modules:5	New-modules:0
+Individual:516	Original-modules:28	New-modules:0
+Individual:517	Original-modules:30	New-modules:0
+Individual:518	Original-modules:16	New-modules:0
+Individual:519	Original-modules:2	New-modules:0
+Individual:520	Original-modules:22	New-modules:0
+Individual:521	Original-modules:20	New-modules:5
+Individual:522	Original-modules:25	New-modules:0
+Individual:523	Original-modules:4	New-modules:0
+Individual:524	Original-modules:16	New-modules:0
+Individual:525	Original-modules:6	New-modules:1
+Individual:526	Original-modules:28	New-modules:3
+Individual:527	Original-modules:8	New-modules:2
+Individual:528	Original-modules:22	New-modules:3
+Individual:529	Original-modules:19	New-modules:0
+Individual:530	Original-modules:11	New-modules:0
+Individual:531	Original-modules:7	New-modules:0
+Individual:532	Original-modules:34	New-modules:5
+Individual:533	Original-modules:11	New-modules:0
+Individual:534	Original-modules:21	New-modules:1
+Individual:535	Original-modules:1	New-modules:0
+Individual:536	Original-modules:10	New-modules:1
+Individual:537	Original-modules:5	New-modules:1
+Individual:538	Original-modules:14	New-modules:0
+Individual:539	Original-modules:24	New-modules:0
+Individual:540	Original-modules:16	New-modules:0
+Individual:541	Original-modules:18	New-modules:2
+Individual:542	Original-modules:26	New-modules:0
+Individual:543	Original-modules:17	New-modules:2
+Individual:544	Original-modules:13	New-modules:4
+Individual:545	Original-modules:20	New-modules:0
+Individual:546	Original-modules:13	New-modules:1
+Individual:547	Original-modules:24	New-modules:0
+Individual:548	Original-modules:0	New-modules:0
+Individual:549	Original-modules:13	New-modules:1
+Individual:550	Original-modules:6	New-modules:0
+Individual:551	Original-modules:0	New-modules:0
+Individual:552	Original-modules:29	New-modules:0
+Individual:553	Original-modules:17	New-modules:1
+Individual:554	Original-modules:21	New-modules:1
+Individual:555	Original-modules:6	New-modules:0
+Individual:556	Original-modules:29	New-modules:1
+Individual:557	Original-modules:9	New-modules:0
+Individual:558	Original-modules:14	New-modules:0
+Individual:559	Original-modules:14	New-modules:1
+Individual:560	Original-modules:28	New-modules:1
+Individual:561	Original-modules:24	New-modules:1
+Individual:562	Original-modules:34	New-modules:1
+Individual:563	Original-modules:5	New-modules:0
+Individual:564	Original-modules:27	New-modules:0
+Individual:565	Original-modules:23	New-modules:1
+Individual:566	Original-modules:6	New-modules:1
+Individual:567	Original-modules:19	New-modules:0
+Individual:568	Original-modules:6	New-modules:0
+Individual:569	Original-modules:35	New-modules:1
+Individual:570	Original-modules:3	New-modules:0
+Individual:571	Original-modules:6	New-modules:0
+Individual:572	Original-modules:25	New-modules:1
+Individual:573	Original-modules:8	New-modules:0
+Individual:574	Original-modules:29	New-modules:1
+Individual:575	Original-modules:19	New-modules:0
+Individual:576	Original-modules:29	New-modules:1
+Individual:577	Original-modules:28	New-modules:0
+Individual:578	Original-modules:21	New-modules:2
+Individual:579	Original-modules:35	New-modules:2
+Individual:580	Original-modules:16	New-modules:0
+Individual:581	Original-modules:1	New-modules:0
+Individual:582	Original-modules:24	New-modules:0
+Individual:583	Original-modules:25	New-modules:1
+Individual:584	Original-modules:18	New-modules:0
+Individual:585	Original-modules:17	New-modules:0
+Individual:586	Original-modules:12	New-modules:1
+Individual:587	Original-modules:18	New-modules:0
+Individual:588	Original-modules:18	New-modules:0
+Individual:589	Original-modules:11	New-modules:1
+Individual:590	Original-modules:20	New-modules:1
+Individual:591	Original-modules:20	New-modules:0
+Individual:592	Original-modules:24	New-modules:0
+Individual:593	Original-modules:16	New-modules:0
+Individual:594	Original-modules:19	New-modules:3
+Individual:595	Original-modules:9	New-modules:0
+Individual:596	Original-modules:0	New-modules:0
+Individual:597	Original-modules:29	New-modules:0
+Individual:598	Original-modules:12	New-modules:0
+Individual:599	Original-modules:6	New-modules:0
+Individual:600	Original-modules:16	New-modules:0
+Individual:601	Original-modules:35	New-modules:1
+Individual:602	Original-modules:28	New-modules:1
+Individual:603	Original-modules:19	New-modules:0
+Individual:604	Original-modules:13	New-modules:0
+Individual:605	Original-modules:16	New-modules:0
+Individual:606	Original-modules:0	New-modules:0
+Individual:607	Original-modules:23	New-modules:3
+Individual:608	Original-modules:15	New-modules:2
+Individual:609	Original-modules:27	New-modules:1
+Individual:610	Original-modules:28	New-modules:0
+Individual:611	Original-modules:11	New-modules:1
+Individual:612	Original-modules:4	New-modules:2
+Individual:613	Original-modules:16	New-modules:2
+Individual:614	Original-modules:18	New-modules:0
+Individual:615	Original-modules:24	New-modules:0
+Individual:616	Original-modules:17	New-modules:0
+Individual:617	Original-modules:8	New-modules:0
+Individual:618	Original-modules:8	New-modules:0
+Individual:619	Original-modules:16	New-modules:1
+Individual:620	Original-modules:24	New-modules:1
+Individual:621	Original-modules:11	New-modules:0
+Individual:622	Original-modules:22	New-modules:1
+Individual:623	Original-modules:14	New-modules:0
+Individual:624	Original-modules:29	New-modules:0
+Individual:625	Original-modules:18	New-modules:0
+Individual:626	Original-modules:23	New-modules:0
+Individual:627	Original-modules:5	New-modules:1
+Individual:628	Original-modules:12	New-modules:0
+Individual:629	Original-modules:7	New-modules:0
+Individual:630	Original-modules:47	New-modules:0
+Individual:631	Original-modules:4	New-modules:1
+Individual:632	Original-modules:23	New-modules:0
+Individual:633	Original-modules:26	New-modules:3
+Individual:634	Original-modules:24	New-modules:0
+Individual:635	Original-modules:32	New-modules:0
+Individual:636	Original-modules:18	New-modules:2
+Individual:637	Original-modules:17	New-modules:2
+Individual:638	Original-modules:29	New-modules:0
+Individual:639	Original-modules:37	New-modules:0
+Individual:640	Original-modules:5	New-modules:0
+Individual:641	Original-modules:45	New-modules:0
+Individual:642	Original-modules:20	New-modules:1
+Individual:643	Original-modules:32	New-modules:0
+Individual:644	Original-modules:19	New-modules:0
+Individual:645	Original-modules:19	New-modules:0
+Individual:646	Original-modules:31	New-modules:2
+Individual:647	Original-modules:5	New-modules:0
+Individual:648	Original-modules:25	New-modules:2
+Individual:649	Original-modules:5	New-modules:0
+Individual:650	Original-modules:5	New-modules:0
+Individual:651	Original-modules:17	New-modules:0
+Individual:652	Original-modules:5	New-modules:0
+Individual:653	Original-modules:26	New-modules:0
+Individual:654	Original-modules:4	New-modules:0
+Individual:655	Original-modules:6	New-modules:0
+Individual:656	Original-modules:15	New-modules:0
+Individual:657	Original-modules:26	New-modules:0
+Individual:658	Original-modules:3	New-modules:0
+Individual:659	Original-modules:26	New-modules:0
+Individual:660	Original-modules:4	New-modules:1
+Individual:661	Original-modules:9	New-modules:0
+Output population written to: t_min.pop
+Barrier reached, all processes exiting...
+Unique solutions:		 559/662
+Non-dominated solutions:	 435/559
+Coalesced/original designs: 395/435
+Output written to: /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/partitions/partition_1_b/wGCP-5-1_200_10000000_shift.csv
+Completed processing partition_1_b/wGCP-5-1_200_10000000 - Fri Nov 14 08:37:03 EST 2025
+=== Completed partition folder: partition_1_b ===
+
+
+=== All processing completed - Fri Nov 14 08:37:03 EST 2025 ===

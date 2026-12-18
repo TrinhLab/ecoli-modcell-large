@@ -1,0 +1,1478 @@
+LP solver set as : gurobi
+Set cobra solver to gurobi...
+
+ > changeCobraSolver: Gurobi interface added to MATLAB path.
+ > isCompatible: The compatibility can only be verified on Linux Ubuntu.
+ > isCompatible: The solver compatibility cannot be verified with MATLAB R2023a.
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver>checkSolverInstallationFile')" style="font-weight:bold">changeCobraSolver>checkSolverInstallationFile</a>
+changeCobraSolver: Solver gurobi is not installed. Please follow <a href="https://opencobra.github.io/cobratoolbox/docs/solvers.html">these instructions</a> in order to install the solver properly.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m', 475)" style="font-weight:bold">changeCobraSolver</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m',475,0)">line 475</a>)
+            solverOK = checkSolverInstallationFile(solverName, 'gurobi.m', printLevel);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 126)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',126,0)">line 126</a>)
+            if changeCobraSolver('gurobi') ~=1
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 126)
+opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',126,0)
+create_prodnets
+LP solver set as : glpk
+Set cobra solver to gurobi...
+
+ > changeCobraSolver: Gurobi interface added to MATLAB path.
+ > isCompatible: The compatibility can only be verified on Linux Ubuntu.
+ > isCompatible: The solver compatibility cannot be verified with MATLAB R2023a.
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver>checkSolverInstallationFile')" style="font-weight:bold">changeCobraSolver>checkSolverInstallationFile</a>
+changeCobraSolver: Solver gurobi is not installed. Please follow <a href="https://opencobra.github.io/cobratoolbox/docs/solvers.html">these instructions</a> in order to install the solver properly.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m', 475)" style="font-weight:bold">changeCobraSolver</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m',475,0)">line 475</a>)
+            solverOK = checkSolverInstallationFile(solverName, 'gurobi.m', printLevel);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 126)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',126,0)">line 126</a>)
+            if changeCobraSolver('gurobi') ~=1
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+create_prodnets
+LP solver set as : glpk
+Set cobra solver to gurobi...
+ > isCompatible: The compatibility can only be verified on Linux Ubuntu.
+ > isCompatible: The solver compatibility cannot be verified with MATLAB R2023a.
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('load')" style="font-weight:bold">load</a>
+Unable to find file or directory
+'/nfs/home/gkhan2/ModCell/ModCell2/problems/ecoli_gem_148/parent-model-generation/parent-known-l.mat'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 169)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',169,0)">line 169</a>)
+            parent_mod = load(input_info.parent_model_path);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+create_prodnets
+LP solver set as : glpk
+Set cobra solver to gurobi...
+ > isCompatible: The compatibility can only be verified on Linux Ubuntu.
+ > isCompatible: The solver compatibility cannot be verified with MATLAB R2023a.
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('load')" style="font-weight:bold">load</a>
+Unable to find file or directory
+'/nfs/home/gkhan2/ModCell/ModCell2/problems/ecoli_gem_148/parent-model-generation/parent-known-l.mat'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 169)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',169,0)">line 169</a>)
+            parent_mod = load(input_info.parent_model_path);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+create_prodnets
+LP solver set as : glpk
+Set cobra solver to gurobi...
+ > isCompatible: The compatibility can only be verified on Linux Ubuntu.
+ > isCompatible: The solver compatibility cannot be verified with MATLAB R2023a.
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('load')" style="font-weight:bold">load</a>
+Unable to find file or directory
+'/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/cases/ecoli_gem_148/parent-model-generation/parent-known-l.mat'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 169)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',169,0)">line 169</a>)
+            parent_mod = load(input_info.parent_model_path);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+create_prodnets
+LP solver set as : glpk
+Set cobra solver to gurobi...
+ > isCompatible: The compatibility can only be verified on Linux Ubuntu.
+ > isCompatible: The solver compatibility cannot be verified with MATLAB R2023a.
+
+-----------------------------------------------------------
+|              Creating production networks               |
+-----------------------------------------------------------
+Production network for: ibt
+Adding heterologus metabolites...ibcoa_c, ibt_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: IBTCOAT, OIVD2
+	Fixed module (includes associated genes): ACLS, DHAD1, KARA1
+
+-----------------------------------------------------------
+Production network for: met_MP2TN
+Adding heterologus metabolites...met_MP2TN_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: MP2TNP
+	Fixed module (includes associated genes): MMCD, MMM
+
+-----------------------------------------------------------
+Production network for: met_88764
+Adding heterologus metabolites...met_88764_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: BAAT, T2ECRD
+	Fixed module (includes associated genes): ACACT1r, ECOAH1, HACD1
+
+-----------------------------------------------------------
+Production network for: limnen
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, limnen_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, HMGCOAR, HMGCOAS, LMNST, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, MECDPDH5, MECDPS, MEPCT
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('assert')" style="font-weight:bold">assert</a>
+Assertion failed.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet/create_production_networks>add_heterologus_and_module_reactions', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m', 258)" style="font-weight:bold">Prodnet/create_production_networks>add_heterologus_and_module_reactions</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m',258,0)">line 258</a>)
+    assert(sum(startsWith(module_rxns, 'DM')) == 1 )
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet/create_production_networks>create_production_network', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m', 98)" style="font-weight:bold">Prodnet/create_production_networks>create_production_network</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m',98,0)">line 98</a>)
+pnmodel = add_heterologus_and_module_reactions(pnmodel, pt_row, rt, verbose,keep_box_constraints);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet/create_production_networks', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m', 61)" style="font-weight:bold">Prodnet/create_production_networks</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m',61,0)">line 61</a>)
+    pnmodel = create_production_network(obj, pt(obj.prod_id{i},:), rt, mt, sc,  check_balance, true, keep_box_constraints);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 180)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',180,0)">line 180</a>)
+                create_production_networks(obj);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m',258,0)
+create_prodnets
+LP solver set as : glpk
+Set cobra solver to gurobi...
+ > isCompatible: The compatibility can only be verified on Linux Ubuntu.
+ > isCompatible: The solver compatibility cannot be verified with MATLAB R2023a.
+
+-----------------------------------------------------------
+|              Creating production networks               |
+-----------------------------------------------------------
+Production network for: ibt
+Adding heterologus metabolites...ibcoa_c, ibt_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: IBTCOAT, OIVD2
+	Fixed module (includes associated genes): ACLS, DHAD1, KARA1
+
+-----------------------------------------------------------
+Production network for: met_MP2TN
+Adding heterologus metabolites...met_MP2TN_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: MP2TNP
+	Fixed module (includes associated genes): MMCD, MMM
+
+-----------------------------------------------------------
+Production network for: met_88764
+Adding heterologus metabolites...met_88764_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: BAAT, T2ECRD
+	Fixed module (includes associated genes): ACACT1r, ECOAH1, HACD1
+
+-----------------------------------------------------------
+Production network for: limnen
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, limnen_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, HMGCOAR, HMGCOAS, LMNST, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_87755
+Adding heterologus metabolites...met_87755_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: PKS3MOPN, PPCOAC
+	Fixed module (includes associated genes): MMCD, MMM
+
+-----------------------------------------------------------
+Production network for: mev__R
+Adding heterologus metabolites...hmgcoa_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: HMGCOAR, HMGCOAS
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: met_15687
+Adding heterologus metabolites...actn__R_c, met_15687_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC, ARSR
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: met_M2P2TEN
+Adding heterologus metabolites...met_M2P2TEN_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: M2P2TENP
+	Fixed module (includes associated genes): MMCD, MMM
+
+-----------------------------------------------------------
+Production network for: ibutoh
+Adding heterologus metabolites...2mppal_c, ibutoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ADHIBO, KIVDIBA
+	Fixed module (includes associated genes): ACLS, DHAD1, KARA1
+
+-----------------------------------------------------------
+Production network for: met_63910
+Adding heterologus metabolites...met_17998_c, met_63910_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ADH64M1PTO, LEUKIVD3
+	Fixed module (includes associated genes): ACLS, DHAD1, IPMD, IPPMIa, IPPMIb, IPPS, KARA1, OMCDC
+
+-----------------------------------------------------------
+Production network for: met_10418
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_10418_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: BFSST, DPMVD, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, GRTT, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_5M2OPT
+Adding heterologus metabolites...met_5M2OPT_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: LEU2KIHPT
+	Fixed module (includes associated genes): ACLS, DHAD1, IPMD, IPPMIa, IPPMIb, IPPS, KARA1, OMCDC
+
+-----------------------------------------------------------
+Production network for: met_18351
+Adding heterologus metabolites...met_16997_c, met_18351_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: HHO34, PPDAC, PPDD
+	Fixed module (includes associated genes): ALR2x, MGSA, TPI
+
+-----------------------------------------------------------
+Production network for: met_17447
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_17447_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, GROS, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_17128_path_1
+Adding heterologus metabolites...met_17128_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ADPR
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: subeac
+Adding heterologus metabolites...subeac_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: SUBSP
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 2ppoh
+Adding heterologus metabolites...2ppoh_c, acetone_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACACDC, ALCD20y
+	Fixed module (includes associated genes): ACACCT
+Updating bounds of module reaction: ACACCT...
+	lb: 0 --> -Inf
+	ub: Inf --> Inf
+
+-----------------------------------------------------------
+Production network for: 3mb
+Adding heterologus metabolites...3mb_c, 3mbald_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: 4MOPDC, ADHIVL
+	Fixed module (includes associated genes): ACLS, DHAD1, IPMD, IPPMIa, IPPMIb, IPPS, KARA1, OMCDC
+
+-----------------------------------------------------------
+Production network for: met_76283
+Adding heterologus metabolites...met_76283_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: SEBSP
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: met_48946
+Adding heterologus metabolites...2mbcoa_c, met_48946_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACT2MB, PCTFADBI1
+	Fixed module (includes associated genes): MMCD, MMM
+
+-----------------------------------------------------------
+Production network for: met_89209
+Adding heterologus metabolites...ivcoa_c, met_89209_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: OIVD1r, PKS5M3HN, PPCOAC
+	Fixed module (includes associated genes): ACLS, DHAD1, IPMD, IPPMIa, IPPMIb, IPPS, KARA1, MMCD, MMM, OMCDC
+
+-----------------------------------------------------------
+Production network for: met_16997
+Adding heterologus metabolites...met_16997_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: PPDAC
+	Fixed module (includes associated genes): ALR2, MGSA, TPI
+
+-----------------------------------------------------------
+Production network for: met_62898
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_62898_c, met_65078_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, HMGCOAR, HMGCOAS, MEVK1, NUDF1, NUDF2, PMEVK
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: btoh
+Adding heterologus metabolites...btoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: BUTAD, T2ECRD
+	Fixed module (includes associated genes): ACACT1r, ECOAH1, HACD1
+
+-----------------------------------------------------------
+Production network for: met_75460_path_1
+Adding heterologus metabolites...actn__R_c, met_15687_c, met_16812_c, met_75460_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC, ARSR, MSBDDH2, SACRD
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: met_28660
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_28660_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: APINS, DPMVD, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_35194
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_35194_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, HMGCOAR, HMGCOAS, ISPS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMPPS, DXPRIi, DXPS, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_DHBA
+Adding heterologus metabolites...met_57317_c, met_DHBA_c, met_DHBCoA_c, met_DHB_c, met_MalSA_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DHBAR, DHBCoR, DHBR, MalCoA, MalSAR
+	Fixed module (includes associated genes): MDH
+
+-----------------------------------------------------------
+Production network for: met_19641
+Adding heterologus metabolites...met_131780_c, met_19641_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: HIBACL, HIBTCM
+	Fixed module (includes associated genes): ACACT1r, HACD1
+
+-----------------------------------------------------------
+Production network for: met_10280
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_10280_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: AFSST, DPMVD, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, GRTT, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: actn__R
+Adding heterologus metabolites...actn__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: pta
+Adding heterologus metabolites...pta_c, ptcoa_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: CCE1, FACOAE50
+	Fixed module (includes associated genes): MMCD, MMM
+
+-----------------------------------------------------------
+Production network for: btd_RR
+Adding heterologus metabolites...actn__R_c, btd_RR_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC, BTDD_RR
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: met_74904
+Adding heterologus metabolites...ibcoa_c, met_74904_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ICSP, OIVD2
+	Fixed module (includes associated genes): ACLS, DHAD1, KARA1
+
+-----------------------------------------------------------
+Production network for: hpta
+Adding heterologus metabolites...hpta_c, hptcoa_c, ptcoa_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: CCE1, CCE2, FACOAE70
+	Fixed module (includes associated genes): MMCD, MMM
+
+-----------------------------------------------------------
+Production network for: ibutac
+Adding heterologus metabolites...2mppal_c, ibutac_c, ibutoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ADHIBO, KIVDIBA, OHACT4
+	Fixed module (includes associated genes): ACLS, DHAD1, KARA1
+
+-----------------------------------------------------------
+Production network for: met_88063
+Adding heterologus metabolites...met_57317_c, met_88063_c, met_DHBA_c, met_DHBCoA_c, met_DHB_c, met_MalSA_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: BTER, DHBAR, DHBCoR, DHBR, MalCoA, MalSAR
+	Fixed module (includes associated genes): MDH
+
+-----------------------------------------------------------
+Production network for: met_75460
+Adding heterologus metabolites...actn__R_c, btd_RR_c, met_75460_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC, BTDD_RR, MSBDDH1
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: met_35687
+Adding heterologus metabolites...actn__R_c, btd_RR_c, met_28398_c, met_35687_c, met_75460_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC, ADH2BO, BGDH, BTDD_RR, MSBDDH1
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: ggdp
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, ggdp_c, hmgcoa_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, FRTT, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, GRTT, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_16812
+Adding heterologus metabolites...actn__R_c, met_15687_c, met_16812_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC, ARSR, SACRD
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: met_16619
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_16619_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, FNDPP, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, GRTT, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_R13BDO
+Adding heterologus metabolites...met_57315_c, met_R13BDO_c, met_R3HBC_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: AACOAR_syn, ADHBC, ADHBDO
+	Fixed module (includes associated genes): ACACT1r
+
+-----------------------------------------------------------
+Production network for: iamoh
+Adding heterologus metabolites...3mbald_c, iamoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: 4MOPDC, ALCD24xi
+	Fixed module (includes associated genes): ACLS, DHAD1, IPMD, IPPMIa, IPPMIb, IPPS, KARA1, OMCDC
+
+-----------------------------------------------------------
+Production network for: ppoh_path_1
+Adding heterologus metabolites...ppoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ALCD3ir, MMSAD2, PROCOAS, SPT2OBRD
+	Fixed module (includes associated genes): THRD_L
+
+-----------------------------------------------------------
+Production network for: met_61677
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_61677_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ASTST, DPMVD, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, GRTT, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: met_28398_path_1
+Adding heterologus metabolites...actn__R_c, btd_RR_c, met_28398_c, met_75460_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACLDC, BGDH, BTDD_RR, MSBDDH1
+	Fixed module (includes associated genes): ACLS
+
+-----------------------------------------------------------
+Production network for: ppoh_path_3
+Adding heterologus metabolites...met_16997_c, ppoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ALCD3ir, PPDAC, PPDD
+	Fixed module (includes associated genes): ALR2x, MGSA, TPI
+
+-----------------------------------------------------------
+Production network for: ppoh_path_2
+Adding heterologus metabolites...laccoa_c, ppoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ALCD3ir, LCCOADH, LDH_L, MMSAD2, PPCOATF, PPCOATF2
+	Fixed module (includes associated genes): PCNO, PPCSCT
+Updating bounds of module reaction: PPCSCT...
+	lb: 0 --> 0
+	ub: 1000 --> Inf
+
+-----------------------------------------------------------
+Production network for: acryl
+Adding heterologus metabolites...acryl_c, laccoa_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ACYDG, LCCOADH, LDH_L, PPCOATF
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: met_50029
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_50029_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, HMGCOAR, HMGCOAS, MEVK1, PMEVK, SABST
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: iamac
+Adding heterologus metabolites...3mbald_c, iamac_c, iamoh_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: 4MOPDC, ALCD24xi, OHACT2
+	Fixed module (includes associated genes): ACLS, DHAD1, IPMD, IPPMIa, IPPMIb, IPPS, KARA1, OMCDC
+
+-----------------------------------------------------------
+Production network for: met_17221
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, met_17221_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, HMGCOAR, HMGCOAS, MEVK1, MYRCST, PMEVK
+	Fixed module (includes associated genes): CDPMEK, DMATT, DMPPS, DXPRIi, DXPS, MECDPDH5, MECDPS, MEPCT
+
+-----------------------------------------------------------
+Production network for: acgam1p
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acgam1p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 1pyr5c
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_1pyr5c_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: acon_C
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acon_C_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: anth
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_anth_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: acetol_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acetol_c
+	Fixed module (includes associated genes): ALR2x
+
+-----------------------------------------------------------
+Production network for: lys__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_lys__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: succ_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_succ_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: for
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_for_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: trp__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_trp__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: asp__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_asp__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: octa
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_octa_c, T2ECRD
+	Fixed module (includes associated genes): ACACT2r
+
+-----------------------------------------------------------
+Production network for: 34hpp
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_34hpp_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: thr__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_thr__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 15dap
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_15dap_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: tyr__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_tyr__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glyc
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glyc_c
+	Fixed module (includes associated genes): DHAPT
+Updating bounds of module reaction: DHAPT...
+	lb: 0 --> -Inf
+	ub: Inf --> Inf
+
+-----------------------------------------------------------
+Production network for: glyc_path_2
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: ALCD19y, EX_glyc_c, r0393
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: mal__L_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_mal__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: pser__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_pser__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: acorn
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acorn_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ipdp
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, EX_ipdp_c, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: fum
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_fum_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 13ppd
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_13ppd_c, GLYCDH
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: gly
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_gly_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: frdp
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, EX_frdp_c, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: argsuc
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_argsuc_c
+	Fixed module (includes associated genes): OCBT
+
+-----------------------------------------------------------
+Production network for: skm
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_skm_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: leu__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_leu__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: gam6p
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_gam6p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: val__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_val__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: acetol
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acetol_c
+	Fixed module (includes associated genes): ALR2
+
+-----------------------------------------------------------
+Production network for: cit
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_cit_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: mthgxl
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_mthgxl_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ichor
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ichor_c
+	Fixed module (includes associated genes): ICHORS_copy1
+Updating bounds of module reaction: ICHORS_copy1...
+	lb: 0 --> -Inf
+	ub: 1000 --> Inf
+
+-----------------------------------------------------------
+Production network for: 12ppd__R
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_12ppd__R_c, LCARR, MTGRR
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: acgam6p
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acgam6p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: succ
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_succ_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: hxa
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_hxa_c, T2ECRD
+	Fixed module (includes associated genes): ACACT2r
+
+-----------------------------------------------------------
+Production network for: acgam
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acgam_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glyc3p
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glyc3p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 4abz
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_4abz_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 2dda7p
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_2dda7p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ppa_path_2
+Adding heterologus metabolites...laccoa_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ppa_c, LCCOADH, LDH_L, PPCOATF, PPCOATF2
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: arg__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_arg__L_c
+	Fixed module (includes associated genes): OCBT
+
+-----------------------------------------------------------
+Production network for: ac
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ac_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: chor
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_chor_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: gln__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_gln__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 4abutn
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_4abutn_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ppa_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ppa_c, PPCOL
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 13ppd_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: 13PPDH, EX_13ppd_c, GLYCDH
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: phpyr
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_phpyr_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 13ppd_path_2
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_13ppd_c, GLYCDH
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 4hbz
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_4hbz_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: lac__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_lac__L_c, LDH_L
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: acald
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_acald_c, PYRDC
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 12ppd__S
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_12ppd__S_c, MTGRS
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glu5p
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glu5p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glyc__R
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glyc__R_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glu__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glu__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: alac__S
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_alac__S_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: gam1p
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_gam1p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 3mob
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_3mob_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: aspsa
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_aspsa_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ile__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ile__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: hom__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_hom__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: gam6p_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_gam6p_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 2obut
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_2obut_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ptrc
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ptrc_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: dhap
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_dhap_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: met__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_met__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 36dahx
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_36dahx_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: pro__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_pro__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: icit
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_icit_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ppa
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ppa_c, SPT2OBRD
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: citr__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_citr__L_c
+	Fixed module (includes associated genes): OCBT
+
+-----------------------------------------------------------
+Production network for: 4abut
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_4abut_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 4mop
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_4mop_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: fum_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_fum_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 3php
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_3php_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ala_B
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ala_B_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glyc_path_3
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glyc_c, r0393
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: pphn
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_pphn_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: 4abut_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_4abut_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: mal__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_mal__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ser__L
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ser__L_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: orn
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_orn_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glu5sa
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glu5sa_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: uacgam
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_uacgam_c
+	Fixed module (includes associated genes): UAGDP
+
+-----------------------------------------------------------
+Production network for: 3dhsk
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_3dhsk_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: ppal
+Adding heterologus metabolites...met_16997_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_ppal_c, PPDAC, PPDD
+	Fixed module (includes associated genes): ALR2x
+
+-----------------------------------------------------------
+Production network for: dha
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_dha_c
+	Fixed module (includes associated genes): DHAPT
+Updating bounds of module reaction: DHAPT...
+	lb: 0 --> -Inf
+	ub: Inf --> Inf
+
+-----------------------------------------------------------
+Production network for: grdp
+Adding heterologus metabolites...5dpmev_c, 5pmev_c, hmgcoa_c, mev__R_c
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: DPMVD, EX_grdp_c, HMGCOAR, HMGCOAS, MEVK1, PMEVK
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: glx
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glx_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+Production network for: agm
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_agm_c
+	Fixed module (includes associated genes): OCBT
+
+-----------------------------------------------------------
+Production network for: glyc_path_1
+Adding heterologus metabolites...
+Adding heterologus reactions and specifying fixed module reactions/genes...
+	Heterologus: EX_glyc_c
+	Fixed module (includes associated genes): 
+GPR information may be missing. Gene deletions cannot be used.
+
+-----------------------------------------------------------
+{Error using <a href="matlab:matlab.internal.language.introspective.errorDocCallback('tabular/dotParenReference')" style="font-weight:bold">tabular/dotParenReference</a>
+Unrecognized table variable name 'minimum_growth_rate'.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet/create_production_networks', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m', 74)" style="font-weight:bold">Prodnet/create_production_networks</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/create_production_networks.m',74,0)">line 74</a>)
+obj.min_growth_rate = parameters.minimum_growth_rate(1);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 180)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',180,0)">line 180</a>)
+                create_production_networks(obj);
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+clear
+clear all
+clc
+create_prodnets
+LP solver set as : glpk
+Set cobra solver to gurobi...
+
+***Local changes to submodules have been stashed. See https://git-scm.com/docs/git-stash.
+Entering 'binary'
+No local changes to save
+Entering 'external/analysis/CnaCobraInterface'
+No local changes to save
+Entering 'external/analysis/GeoCalcLib'
+No local changes to save
+Entering 'external/analysis/PolytopeSamplerMatlab'
+No local changes to save
+Entering 'external/analysis/Volume-and-Sampling'
+No local changes to save
+Entering 'external/analysis/gaimc'
+No local changes to save
+Entering 'external/analysis/octave-networks-toolbox'
+No local changes to save
+Entering 'external/base/io/xlread'
+No local changes to save
+Entering 'external/base/samplers/looplessFluxSampler'
+No local changes to save
+Entering 'external/base/solvers/lusol'
+No local changes to save
+Entering 'external/base/solvers/pdco'
+No local changes to save
+Entering 'external/base/utilities/Smith-Decomposition'
+No local changes to save
+Entering 'external/base/utilities/condalab'
+No local changes to save
+Entering 'external/visualization/MatGPT'
+No local changes to save
+Entering 'papers'
+No local changes to save
+Entering 'test/models'
+No local changes to save
+Entering 'tutorials'
+Saved working directory and index state WIP on (no branch): 3337dac Add files via upload
+
+git status: Interrupt
+{Operation terminated by user during <a href="matlab:matlab.internal.language.introspective.errorDocCallback('getFilesInDir')" style="font-weight:bold">getFilesInDir</a>
+
+
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m', 239)" style="font-weight:bold">changeCobraSolver</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m',239,0)">line 239</a>)
+    origFiles = getFilesInDir('type','ignoredByCOBRA','checkSubFolders',false);
+
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('initCobraToolbox', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m', 492)" style="font-weight:bold">initCobraToolbox</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m',492,0)">line 492</a>)
+    [solverOK,solverInstalled] = changeCobraSolver(supportedSolversNames{i},SOLVERS.(supportedSolversNames{i}).type{1},0, 2);
+
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m', 231)" style="font-weight:bold">changeCobraSolver</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m',231,0)">line 231</a>)
+    initCobraToolbox(false); %Don't update the toolbox automatically
+
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('Prodnet', '/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m', 126)" style="font-weight:bold">Prodnet</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/ModCell/ModCell2/src/@Prodnet/Prodnet.m',126,0)">line 126</a>)
+            if changeCobraSolver('glpk') ~=1
+
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('create_prodnets', '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m', 7)" style="font-weight:bold">create_prodnets</a> (<a href="matlab: opentoline('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/create_prodnets.m',7,0)">line 7</a>)
+prodnet = Prodnet(input_info);
+} 
+
+initCobraToolbox(false);
+Gurobi installed at this location? 
+Licence file current? 
+[Warning: Cplex is not on the MATLAB path. Complete the installation as specified here:
+https://opencobra.github.io/cobratoolbox/stable/installation.html#ibm-ilog-cplex] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m', 452)" style="font-weight:bold">changeCobraSolver</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m',452,0)">line 452</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('initCobraToolbox', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m', 492)" style="font-weight:bold">initCobraToolbox</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m',492,0)">line 492</a>)] 
+changeCobraSolver: problem initialising CPLEX object: Undefined function 'Cplex' for input arguments of type 'struct'.
+Could not find installation of ibm_cplex, so it cannot be tested
+Could not find installation of tomlab_cplex, so it cannot be tested
+GLPK Simplex Optimizer, v4.42
+1 row, 2 columns, 1 non-zero
+Preprocessing...
+~     0: obj =   0.000000000e+00  infeas =  0.000e+00
+OPTIMAL SOLUTION FOUND BY LP PREPROCESSOR
+
+ > [glpk] Primal optimality condition in solveCobraLP satisfied.Could not find installation of mosek, so it cannot be tested
+
+ > [matlab] Primal optimality condition in solveCobraLP satisfied.
+   --------------------------------------------------------
+   pdco.m                      Version pdco5 of 15 Jun 2018
+   Primal-dual barrier method to minimize a convex function
+   subject to linear constraints Ax + r = b,  bl <= x <= bu
+                                                           
+   Michael Saunders       SOL and ICME, Stanford University
+   Contributors:     Byunggyoo Kim (SOL), Chris Maes (ICME)
+                     Santiago Akle (ICME), Matt Zahr (ICME)
+                     Aekaansh Verma (ME)                   
+   --------------------------------------------------------
+
+The objective is linear
+The matrix A is an explicit sparse matrix
+
+m        =        1     n        =        2      nnz(A)  =        1
+max |b | =        0     max |x0| =  1.0e+00      xsize   =  1.0e+00
+max |y0| =        1     max |z0| =  1.0e+00      zsize   =  1.0e+00
+
+x0min    =        1     featol   =  1.0e-06      d1max   =  1.0e-04
+z0min    =        1     opttol   =  1.0e-06      d2max   =  5.0e-04
+mu0      =  1.0e-01     steptol  =     0.99     bigcenter=     1000
+
+LSMR/MINRES:
+atol1    =  1.0e-10     atol2    =  1.0e-15      btol    =  0.0e+00
+conlim   =  1.0e+12     itnlim   =       10      show    =        0
+
+Method   =        2     (1 or 11=chol  2 or 12=QR  3 or 13=LSMR  4 or 14=MINRES 21=SQD(LU)  22=SQD(MA57))
+Eliminating dy before dx  
+ 
+
+Bounds:
+  [0,inf]  [-inf,0]  Finite bl  Finite bu  Two bnds   Fixed    Free
+        0         0          0          0         0       2       0
+  [0, bu]  [bl,  0]  excluding fixed variables
+        0         0
+
+Itn   mu stepx stepz  Pinf  Dinf  Cinf   Objective    nf  center       QR
+  0                   -6.6 -99.0  -Inf  1.2500000e-07        1.0
+  1 -1.0 1.000 1.000 -99.0 -99.0  -Inf  0.0000000e+00  1     1.0        1
+  2 -3.0 1.000 1.000 -99.0 -99.0  -Inf  0.0000000e+00  1     1.0
+  3 -5.0 1.000 1.000 -99.0 -99.0  -Inf  0.0000000e+00  1     1.0
+  4 -7.0 1.000 1.000 -99.0 -99.0  -Inf  0.0000000e+00  1     1.0
+   Converged
+
+max |x| =     0.000    max |y| =     0.000    max |z| =     0.000   scaled
+max |x| =     0.000    max |y| =     0.000    max |z| =     0.000 unscaled
+max |x| and max |z| exclude fixed variables
+PDitns  =         4     QRitns =         0    cputime =       0.0
+
+Distribution of vector     x         z
+[      1,     10 )         0         2
+[    0.1,      1 )         0         0
+[   0.01,    0.1 )         0         0
+[  0.001,   0.01 )         0         0
+[ 0.0001,  0.001 )         0         0
+[  1e-05, 0.0001 )         0         0
+[  1e-06,  1e-05 )         0         0
+[  1e-07,  1e-06 )         0         0
+[  1e-08,  1e-07 )         0         0
+[      0,  1e-08 )         2         0 
+Elapsed time is 0.038323 seconds.
+
+ > [pdco] Primal optimality condition in solveCobraLP satisfied.
+ > [pdco] Dual optimality condition in solveCobraLP satisfied.
+Elapsed time is 0.017788 seconds.
+In 0.017866 sec, file written to /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/binary/glnxa64/bin/minos/data/FBA/qFBA.txt
+
+./run1DQQ aModelID /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/binary/glnxa64/bin/DQQError: /nfs/home/gkhan2/MATLAB/MPS/aModelID.mps  not found
+
+Could not find installation of cplex_direct, so it cannot be tested
+[Warning: Cplex is not on the MATLAB path. Complete the installation as specified here:
+https://opencobra.github.io/cobratoolbox/stable/installation.html#ibm-ilog-cplex] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('changeCobraSolver', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m', 452)" style="font-weight:bold">changeCobraSolver</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/base/solvers/getSetSolver/changeCobraSolver.m',452,0)">line 452</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('initCobraToolbox', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m', 492)" style="font-weight:bold">initCobraToolbox</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m',492,0)">line 492</a>)] 
+changeCobraSolver: problem initialising CPLEX object: Undefined function 'Cplex' for input arguments of type 'struct'.
+Could not find installation of cplexlp, so it cannot be tested
+Could not find installation of tomlab_snopt, so it cannot be tested
+[Warning: Unable to save path to file
+'/sw/isaac/applications/matlab/r2023a/rhel8.7_gnu10.2.0/matlab-r2023a/toolbox/local/pathdef.m'. You can save your path to a
+different location by calling SAVEPATH with an input argument that specifies the full path. For MATLAB to use that path in
+future sessions, save the path to 'pathdef.m' in your MATLAB startup folder.] 
+[> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('savepath', '/sw/isaac/applications/matlab/r2023a/rhel8.7_gnu10.2.0/matlab-r2023a/toolbox/matlab/general/savepath.m', 203)" style="font-weight:bold">savepath</a> (<a href="matlab: opentoline('/sw/isaac/applications/matlab/r2023a/rhel8.7_gnu10.2.0/matlab-r2023a/toolbox/matlab/general/savepath.m',203,0)">line 203</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('initCobraToolbox', '/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m', 591)" style="font-weight:bold">initCobraToolbox</a> (<a href="matlab: opentoline('/nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/initCobraToolbox.m',591,0)">line 591</a>)] 
+Gurobi installed at this location? 
+Licence file current? 
+Gurobi installed at this location? 
+Licence file current? 
+Gurobi installed at this location? 
+Licence file current? 
+Gurobi installed at this location? 
+Licence file current? 
+removing: /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/analysis/thermo/componentContribution/new
+removing: /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/analysis/thermo/groupContribution/new
+removing: /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/analysis/thermo/inchi/new
+removing: /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/analysis/thermo/molFiles/new
+removing: /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/analysis/thermo/protons/new
+removing: /nfs/home/gkhan2/MATLAB Add-Ons/Collections/The COnstraint-Based Reconstruction and Analysis Toolbox/src/analysis/thermo/trainingModel/new
+create_prodnets
