@@ -86,7 +86,7 @@ from pathlib import Path
 import pandas as pd
 
 # Target folder
-problems_dir = Path("/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc")
+problems_dir = Path("../../Problems/micro-glc")
 
 # Build mapping: new_model_ids -> og_model_ids
 # Priority: existing in-memory `new_model_ids`; fallback to modelidmap.csv in target folder
@@ -512,7 +512,7 @@ import functools
 from pathlib import Path
 
 # ── ID maps loaded once (same Problems dir as ncand block above) ───────────────
-_PROBLEMS_DIR = Path("/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc")
+_PROBLEMS_DIR = Path("../../Problems/micro-glc")
 
 _rxnidmap   = pd.read_csv(_PROBLEMS_DIR / "rxnidmap.csv")
 _ec_to_mps: dict = dict(zip(_rxnidmap["all_ids"], _rxnidmap["new_ids"]))
@@ -851,10 +851,10 @@ def ec_model_prot_matrix_maker(ec_model):
 
 
 # %%
-# design_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/micro-glc/results/a6_b2.csv"
+# design_path = "../../Analysis/micro-glc/results/a6_b2.csv"
 solution_id = 'a6_b2'
 
-base_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+base_path = "../.."
 pf_path = os.path.join(base_path,f'Analysis/universal/results/{solution_id}_delmin.csv')
 design_path = pf_path
 index_to_analyze = 4

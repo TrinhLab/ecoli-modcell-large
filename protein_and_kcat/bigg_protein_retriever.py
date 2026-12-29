@@ -52,7 +52,7 @@ _UNIPROT_STREAM_URL = "https://rest.uniprot.org/uniprotkb/stream"
 
 KCAT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = KCAT_DIR.parents[0]
-USEFUL_DB_TAR = Path("/lustre/isaac24/proj/UTK0336/Modcell/useful_db/Reactions_BKMS.tar.gz")
+USEFUL_DB_TAR = KCAT_DIR / "output" / "Reactions_BKMS.tar.gz"
 DEFAULT_BKMS_CACHE = KCAT_DIR / "output" / "Reactions_BKMS.tsv"
 DEFAULT_MANUAL_CURATION_DIR = KCAT_DIR / "manual_curation"
 

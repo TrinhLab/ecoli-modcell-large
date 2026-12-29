@@ -3,7 +3,8 @@
 # See README.md. Run ONE step at a time:
 #
 #   export BUILD_ROOT=/path/for/compiled/code      # outside ModCell_tool, never the original study folders
-#   export CASE_DIR=/path/for/new/case_folder      # must NOT be the original ecoli_gem_148 folder
+#   export CASE_DIR=/path/for/new/case_folder      # must be outside this repository
+#   export GLPK_DIR=/path/to/glpk-4.65             # built GLPK 4.65
 #   bash reproduce.sh build                        # 1. compile modcell (C) and modcell3 (C++)
 #   bash reproduce.sh evolve <alpha> <beta>        # 2. MOEA run (needs Slurm allocation, MPI)
 #   bash reproduce.sh modmin <merged.csv|pop...>   # 3. module minimization + coalesce + shift
@@ -15,14 +16,19 @@
 set -euo pipefail
 
 TOOL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ORIGINAL_CASE_DIR="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+ORIGINAL_CASE_DIR="$(dirname "$TOOL_DIR")"
 
 # ---- Settings (override via environment) -------------------------------------------------
-GLPK_DIR="${GLPK_DIR:-/nfs/home/gkhan2/ModCell/glpk-4.65}"   # GLPK 4.65 source tree, already built (src/.libs/libglpk.a)
+GLPK_DIR="${GLPK_DIR:-}"                                       # GLPK 4.65 source tree, already built (src/.libs/libglpk.a)
 HPC3_VARIANT="${HPC3_VARIANT:-may2026}"                        # may2026 (076fac3) | main (2bdf46d)
 NTASKS="${NTASKS:-48}"                                         # MPI ranks for evolve (original: 48)
 PROBLEM_NAME="micro-glc"                                       # fixed: module_min_uni.sh hard-codes Problems/micro-glc
 # -------------------------------------------------------------------------------------------
+
+# Make user-supplied directories absolute (the scripts change directory)
+for dir_var in BUILD_ROOT CASE_DIR GLPK_DIR; do
+  if [ -n "${!dir_var:-}" ]; then printf -v "$dir_var" '%s' "$(realpath -m "${!dir_var}")"; fi
+done
 
 die() { echo "ERROR: $*" >&2; exit 1; }
 
@@ -45,6 +51,7 @@ hpc3_source_dir() {
 build() {
   require_safe_dir BUILD_ROOT "${BUILD_ROOT:-}"
   command -v mpicc >/dev/null && command -v mpic++ >/dev/null || die "mpicc/mpic++ not found: run 'module load openmpi'"
+  [ -n "$GLPK_DIR" ] || die "GLPK_DIR is not set"
   [ -f "$GLPK_DIR/src/.libs/libglpk.a" ] || die "GLPK static lib not found: $GLPK_DIR/src/.libs/libglpk.a (build GLPK 4.65 first)"
 
   mkdir -p "$BUILD_ROOT"
@@ -69,6 +76,13 @@ build() {
 
   # libdom (python helper used by csv2pop/pop2csv); requires gcc
   make -C "$BUILD_ROOT/modcell-hpc/io/libdom"
+
+  # Follow-up runs call $MODCELLHPC3_PATH/{io,tools}; reuse the modcell-hpc copies
+  local entry
+  for entry in "$BUILD_ROOT/modcell-hpc/io/"*; do
+    [ -e "$BUILD_ROOT/modcell-hpc3/io/$(basename "$entry")" ] || cp -r "$entry" "$BUILD_ROOT/modcell-hpc3/io/"
+  done
+  cp -r "$BUILD_ROOT/modcell-hpc/tools" "$BUILD_ROOT/modcell-hpc3/tools"
   echo "Built: $BUILD_ROOT/modcell-hpc/src/modcell and $BUILD_ROOT/modcell-hpc3/src/modcell3"
 }
 
@@ -80,7 +94,7 @@ setup_env() {
   [ -x "$MODCELLHPC_PATH/src/modcell" ] || die "Run 'build' first"
   [ -f "$CASE_DIR/Problems/$PROBLEM_NAME/modelidmap.csv" ] || die "Missing problem folder: $CASE_DIR/Problems/$PROBLEM_NAME (copy the MPS problem inputs there, read-only copy; see README)"
   command -v python >/dev/null || die "Activate the python env first (see README)"
-  mkdir -p "$CASE_DIR/work"; cd "$CASE_DIR/work"   # scripts write temp files in the cwd
+  mkdir -p "$CASE_DIR/work"; cd "$CASE_DIR/work"   # scripts write temp files in the cwd; give modmin absolute paths
 }
 
 evolve() {  # $1 alpha, $2 beta
@@ -114,5 +128,5 @@ case "$step" in
   evolve) evolve "$@" ;;
   modmin) modmin "$@" ;;
   delmin) delmin ;;
-  *) sed -n 2,16p "${BASH_SOURCE[0]}"; exit 1 ;;
+  *) sed -n 2,14p "${BASH_SOURCE[0]}"; exit 1 ;;
 esac

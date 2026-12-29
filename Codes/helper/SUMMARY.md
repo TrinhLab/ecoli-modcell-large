@@ -46,13 +46,13 @@
 
 ```bash
 # Navigate to helper directory
-cd /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Codes/helper
+cd "$CASE_ROOT/Codes/helper"
 
 # Run max compatibility
-python calc_max_comp.py ../../Analysis/ecoli_gem_148/results --output max_compat.csv
+python calc_max_comp.py ../../Analysis/micro-glc/results --output max_compat.csv
 
 # Run min cover
-python calc_min_cover.py ../../Analysis/ecoli_gem_148/results --output min_cover.csv
+python calc_min_cover.py ../../Analysis/micro-glc/results --output min_cover.csv
 ```
 
 ### Notebook Usage
@@ -61,7 +61,7 @@ python calc_min_cover.py ../../Analysis/ecoli_gem_148/results --output min_cover
 # Add helper to path
 import sys
 import os
-base_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+base_path = ".."  # repository root, seen from Codes/
 sys.path.insert(0, os.path.join(base_path, 'Codes', 'helper'))
 
 # Import functions
@@ -69,7 +69,7 @@ from calc_max_comp import process_folder as process_max_comp
 from calc_min_cover import process_folder as process_min_cover
 
 # Process folder
-results_folder = os.path.join(base_path, 'Analysis/ecoli_gem_148/results')
+results_folder = os.path.join(base_path, 'Analysis/micro-glc/results')
 
 max_comp_df = process_max_comp(results_folder, verbose=True)
 min_cover_df = process_min_cover(results_folder, solver='gurobi', verbose=True)
@@ -139,7 +139,7 @@ combined_df = pd.merge(
 
 ## File Locations
 
-All files in: `/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Codes/helper/`
+All files in: `Codes/helper/`
 
 ```
 helper/

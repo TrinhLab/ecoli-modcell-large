@@ -1,4 +1,3 @@
-
 #!/bin/bash
 
 # Script to run deletion minimizer on all .pop and .pop-eligible .csv files in the Results directory.
@@ -13,6 +12,12 @@ MODCELLHPC_PATH="${MODCELLHPC_PATH:?set MODCELLHPC_PATH (built modcell-hpc tree,
 # MODCELL_ROOT="$(dirname "$(dirname "$MODCELL_BIN")")"
 CSV2POP="$MODCELLHPC_PATH/io/csv2pop.py"
 POP2CSV="$MODCELLHPC_PATH/io/pop2csv.py"
+
+PROBLEM_DIR="$(realpath "$PROBLEM_DIR")/"
+MODCELL_BIN="$(realpath "$MODCELL_BIN")"
+CSV2POP="$(realpath "$CSV2POP")"
+POP2CSV="$(realpath "$POP2CSV")"
+export PYTHONPATH="$(dirname "$POP2CSV")/libdom${PYTHONPATH:+:$PYTHONPATH}"
 
 # Change to the results directory
 cd "$RESULTS_DIR" || exit

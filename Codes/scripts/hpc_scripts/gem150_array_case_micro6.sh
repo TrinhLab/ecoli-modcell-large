@@ -7,8 +7,8 @@
 #SBATCH --cpus-per-task=1           # Number of cpus per task
 #SBATCH --partition=campus            # If not specified then default is "campus"
 #SBATCH --time=16:00:00             # Wall time (days-hh:mm:ss)
-#SBATCH --error=/lustre/isaac24/scratch/gkhan2/modcell_temp/job_%A_%a.e   # FIXED: Use %A_%a for array jobs
-#SBATCH --output=/lustre/isaac24/scratch/gkhan2/modcell_temp/job_%A_%a.o  # FIXED: Use %A_%a for array jobs
+#SBATCH --error=job_%A_%a.e   # FIXED: Use %A_%a for array jobs
+#SBATCH --output=job_%A_%a.o  # FIXED: Use %A_%a for array jobs
 #SBATCH --qos=campus
 #SBATCH --gpus=0
 
@@ -17,15 +17,22 @@
 module load openmpi
 
 export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK}
+
+# Submit from the repository root, or export CASE_ROOT before sbatch
+CASE_ROOT="${CASE_ROOT:-$SLURM_SUBMIT_DIR}"
+[ -d "$CASE_ROOT/Codes/scripts" ] || { echo "ERROR: CASE_ROOT=$CASE_ROOT is not the repository root" >&2; exit 1; }
+export CASE_ROOT
 # export SLURM_ACCOUNT="ISAAC-UTK0336"
 
 # Construct CSV filename using task ID
-CSV_FILE="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Codes/scripts/run_files_micro_glc/run_file_${SLURM_ARRAY_TASK_ID}.csv"
+CSV_FILE="$CASE_ROOT/Codes/scripts/run_files_micro_glc/run_file_${SLURM_ARRAY_TASK_ID}.csv"
 
 # Construct log filename using task ID
-LOG_FILE="/lustre/isaac24/proj/UTK0336/Modcell/Time_logs/modcell148_micro_glc/run_file_${SLURM_ARRAY_TASK_ID}.log"
+LOG_FILE="$CASE_ROOT/work/time_logs/modcell148_micro_glc/run_file_${SLURM_ARRAY_TASK_ID}.log"
 
 hostname
 sleep 5
-cd /lustre/isaac24/scratch/gkhan2/modcell_temp
-bash /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Codes/scripts/hpc_scripts/ecoli_gem_pipeline_gem150.sh "$CSV_FILE" "$LOG_FILE"
+work_dir="$CASE_ROOT/work/${SLURM_JOB_ID:-$$}_${SLURM_ARRAY_TASK_ID:-0}"
+mkdir -p "$work_dir"
+cd "$work_dir" || exit 1
+bash "$CASE_ROOT/Codes/scripts/ecoli_gem_pipeline_gem150.sh" "$CSV_FILE" "$LOG_FILE"

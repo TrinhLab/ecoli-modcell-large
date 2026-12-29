@@ -10,7 +10,9 @@
 #       Convert each CSV to .pop via csv2pop.py, then same minimization / coalesce / shift as above.
 #       Alpha and beta are taken from --alpha/--beta if set, else from filename aA_bB.csv or *-A-B_*.
 
-set -e
+set -e -o pipefail
+: "${MODCELLHPC_PATH:?set MODCELLHPC_PATH (built modcell-hpc tree)}"
+export PYTHONPATH="$MODCELLHPC_PATH/io/libdom${PYTHONPATH:+:$PYTHONPATH}"
 
 usage() {
 	echo "usage: $0 <case_path>" >&2
@@ -179,4 +181,4 @@ fi
 echo "" | tee -a "$log_file"
 echo "=== All processing completed - $(date) ===" | tee -a "$log_file"
 
-rm -f "$interm_pop"
+rm -f "$interm_pop" "$minimized_pop"

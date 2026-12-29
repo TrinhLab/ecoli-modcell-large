@@ -1,2 +1,2 @@
 product_id,problem_folder,output_folder,alpha,beta,population_size,n_generations,new_product_id
-partition_2_b,/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/partition_problems/micro-glc/,/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Results/partitions/micro-glc/,6,2,200,10000000,partition_2_b
+partition_2_b,partition_problems/micro-glc/,Results/partitions/micro-glc/,6,2,200,10000000,partition_2_b

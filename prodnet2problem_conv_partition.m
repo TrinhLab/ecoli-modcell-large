@@ -1,6 +1,7 @@
 clc; clear;
 
-modcell_master_folder = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148';
+modcell_master_folder = fileparts(mfilename('fullpath'));
+addpath(fullfile(modcell_master_folder, 'ModCell_tool', 'modcell-hpc', 'io', 'create_input'));
 parentFolder = fullfile(modcell_master_folder,'partitions','micro-glc');
 listing = dir(parentFolder);
 isSubfolder = [listing.isdir] & ~ismember({listing.name}, {'.', '..'});

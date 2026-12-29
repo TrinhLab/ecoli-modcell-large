@@ -18,27 +18,22 @@
 #SBATCH --partition=short
 #SBATCH --qos=short
 #SBATCH --time=3:00:00                       # wall time hh:mm:ss (11 combos/task)
-#SBATCH --error=/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/resource_allocation/logs/ra_sweep_%A_%a.e
-#SBATCH --output=/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/resource_allocation/logs/ra_sweep_%A_%a.o
+#SBATCH --error=ra_sweep_%A_%a.e
+#SBATCH --output=ra_sweep_%A_%a.o
 
-# Submit from the code directory:
+# Submit from the code directory with the Python environment active:
 #   sbatch run_sweep.slurm
 # Run a single combo interactively instead:
 #   python run_sweep_combo.py --p-total 0.15 --kcat-label k10
 
 set -euo pipefail
 
-CODE_DIR="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/resource_allocation/code"
-PYENV="/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy"
+CODE_DIR="$SLURM_SUBMIT_DIR"
+[ -f "$CODE_DIR/run_sweep_combo.py" ] || { echo "ERROR: submit run_sweep.slurm from resource_allocation/code" >&2; exit 1; }
 
 cd "$CODE_DIR"
 
-# Gurobi license: use the global token-server license (floating, served by
-# LICMGR1.UTK). Set GRB_LICENSE_FILE explicitly so the batch job does not rely
-# on SLURM inheriting the submitting shell's environment. The file lives on NFS
-# and the token server is reachable from compute nodes, so this works on any
-# node. Override by exporting GRB_LICENSE_FILE before sbatch if needed.
-export GRB_LICENSE_FILE="${GRB_LICENSE_FILE:-/nfs/home/gkhan2/gurobi.lic}"
+# Gurobi license: export GRB_LICENSE_FILE before sbatch if your license is not in a default location.
 
 # One Gurobi thread per solve. THIS IS THE KEY FIX: by default Gurobi uses many
 # threads per solve, so N parallel pfba workers x ~8 solver threads each
@@ -57,5 +52,5 @@ export MKL_NUM_THREADS=1
 
 hostname
 echo "Array group ${SLURM_ARRAY_TASK_ID}: ${SLURM_CPUS_PER_TASK} CPUs, start $(date)"
-"$PYENV/bin/python" -u run_sweep_combo.py --group "${SLURM_ARRAY_TASK_ID}"
+python -u run_sweep_combo.py --group "${SLURM_ARRAY_TASK_ID}"
 echo "Array group ${SLURM_ARRAY_TASK_ID} done $(date)"

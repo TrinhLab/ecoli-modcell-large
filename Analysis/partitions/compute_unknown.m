@@ -1,5 +1,5 @@
 diary create_prodnets.log
-MODCELLHPC_S_PATH = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148';
+MODCELLHPC_S_PATH = fileparts(fileparts(fileparts(mfilename('fullpath'))));
 
 prodnet_path = fullfile(MODCELLHPC_S_PATH,'prodnet-known-l.mat');
 
@@ -12,15 +12,13 @@ pn = getfield(load(prodnet_path), 'prodnet');
 
 %% loop through each partition to find 
 
-%cases = {'partition_1_a','partition_1_b'}; %,'partition_2_a','partition_2_b','partition_3_a','partition_3_b'};
-
-cases = {'partition_2_a','partition_2_b','partition_3_a','partition_3_b'};
+cases = {'partition_1_a','partition_1_b','partition_2_a','partition_2_b','partition_3_a','partition_3_b'};
 
 for i =1:length(cases)
     partition_name = cases{i};
     
     solution_path = fullfile(MODCELLHPC_S_PATH, ...
-        'analysis', 'partitions','micro-glc', partition_name, 'results','a6_b2.csv');
+        'Analysis', 'partitions','micro-glc', partition_name, 'results','a6_b2.csv');
     
     T_in = readtable(solution_path);
     T_calc = calc_objs(solution_path, pn, design_objective);

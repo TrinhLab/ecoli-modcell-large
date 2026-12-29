@@ -225,7 +225,7 @@ def all_setcovers_to_microglc(sol_df, cover_df_main, case_id, threshold=0.5, out
         template_path = template_csv
     else:
         if base_path is None:
-            base_path = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148'
+            base_path = '..'
         template_path = f'{base_path}/Analysis/micro-glc/results/{case_id}.csv'
 
     micro_full = pd.read_csv(template_path, low_memory=False)
@@ -262,7 +262,7 @@ def all_setcovers_to_microglc(sol_df, cover_df_main, case_id, threshold=0.5, out
 
 
 # Example: load set-cover + micro-glc for solution_id, run batch (same case as single-row cells above)
-_base = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+_base = ".."
 _setcover_csv = f"{_base}/min_cover/setcover_results_formatted_{solution_id}.csv"
 _micro_csv = f"{_base}/Analysis/micro-glc/results/{solution_id}.csv"
 
@@ -315,7 +315,7 @@ df_uni_mod['Deletion_id'].str.split(',').str.len()
 
 solution_id = 'a6_b2'
 
-base_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+base_path = ".."
 pf_path = os.path.join(base_path,f'Analysis/universal/results/{solution_id}_delmin.csv')
 pathway_table_path = os.path.join(base_path, 'input','pathway_table.csv')
 
@@ -1040,7 +1040,7 @@ plt.show()
 obj_ins[obj_ins['retention']>=0.9].shape[0]/116
 
 # %%
-df_pathway = pd.read_csv("/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/pathway_table_all.csv")
+df_pathway = pd.read_csv("../pathway_table_all.csv")
 print(df_pathway['id'].nunique())
 # df_pathway.head()
 

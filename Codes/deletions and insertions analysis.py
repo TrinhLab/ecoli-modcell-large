@@ -62,7 +62,7 @@ df = freq.copy()
 # %%
 ### Use this only if you do not have subsystem informations.
 ### Caution: this may be slow
-# model = cb.io.load_json_model('/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/input/parent-model-generation/iML1515.json')
+# model = cb.io.load_json_model('../input/parent-model-generation/iML1515.json')
 
 # reaction_dict = {'ID': [], 'Name': [], 'Formula': [], 'Subsystem': []}
 # for r in model.reactions:
@@ -251,7 +251,7 @@ create_bar_plot(
 # %%
 solution_id = 'a6_b2'
 
-base_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+base_path = ".."
 pf_path = os.path.join(base_path,'Analysis/micro-glc/results','{}.csv'.format(solution_id))
 
 pathway_table_path = os.path.join(base_path, 'input','pathway_table.csv')

@@ -26,26 +26,35 @@ from rdkit import Chem
 # -----------------------------------------------------------------------------
 # Paths (edit only these as needed)
 # -----------------------------------------------------------------------------
-BASE_DIR = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/protein_and_kcat'
+def require_env_path(name: str, description: str) -> str:
+    """Return an absolute path from a required environment variable."""
+    value = os.environ.get(name)
+    if not value:
+        raise EnvironmentError(f'Set {name} to {description}.')
+    return os.path.abspath(value)
+
+
+BASE_DIR = str(Path(__file__).resolve().parent)
 INPUT = f'{BASE_DIR}/catpred_input_combined_reactants.csv'
 INPUT_FIXED = f'{BASE_DIR}/catpred_input_for_catpred.csv'
 BATCH_DIR = f'{BASE_DIR}/output/catpred_batches'
 LOG_FILE = f'{BASE_DIR}/catpred_run.log'
 MERGED_OUTPUT = f'{BASE_DIR}/catpred_input_for_catpred_input_output.csv'
 
-# External CatPred repo + local checkpoint copy under project .tmp
-# Weights: CatPred production/kcat ensemble (10 .pt), same as batch_demo.ipynb.
-CATPRED = '/lustre/isaac24/proj/UTK0336/MetNet/Literature_repo/CatPred'
-CHECKPOINT_DIR = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/.tmp/catpred_production_kcat'
+# External CatPred install (github.com/maranasgroup/CatPred, commit fbb5ef0 + catpred_args.patch)
+# Weights: CatPred production/kcat ensemble (10 .pt), data/pretrained/production/kcat.
+CATPRED = require_env_path('CATPRED_DIR', 'the CatPred repository folder')
+CATPRED_PYTHON = require_env_path('CATPRED_PYTHON', 'the python executable of the CatPred environment')
+CHECKPOINT_DIR = require_env_path('CATPRED_CHECKPOINT_DIR', 'the CatPred data/pretrained/production/kcat folder')
 RESULTS_DIR = os.path.realpath(f'{CATPRED}/../results')
 
 BATCH_SIZE = 2048
 ESM_MAX_AA = 2048  # CatPred ESM truncates beyond this; warn + truncate explicitly
 
 # Torch / HF weights cache (separate from ESM embedding cache)
-CACHE_DIR = '/lustre/isaac24/proj/UTK0336/MetNet/Ctherm_ecgem/data/.cache'
+CACHE_DIR = require_env_path('CATPRED_MODEL_CACHE', 'a writable folder for Torch / Hugging Face weights')
 # ESM embedding torch.save cache — must NOT use $HOME (quota); use scratch
-ESM_CACHE_DIR = '/lustre/isaac24/scratch/gkhan2/catpred_esm_cache'
+ESM_CACHE_DIR = require_env_path('CATPRED_ESM_CACHE', 'a writable scratch folder for ESM embeddings')
 
 os.makedirs(CACHE_DIR, exist_ok=True)
 os.makedirs(ESM_CACHE_DIR, exist_ok=True)
@@ -116,8 +125,7 @@ def validate_pdbpath_integrity(df: pd.DataFrame) -> None:
 def build_catpred_cmd(input_file: str) -> str:
     """Shell command to run CatPred demo_run on one input CSV."""
     return (
-        f'source /sw/isaac/applications/anaconda3/2023.09/rhel8_cascadelake_binary/anaconda3-2023.09/etc/profile.d/conda.sh && '
-        f'conda activate /lustre/isaac24/proj/UTK0336/MetNet/Virtual_Env/catpred && '
+        f'export PATH={os.path.dirname(CATPRED_PYTHON)}:$PATH && '
         f'cd {CATPRED} && '
         f'export CUDA_VISIBLE_DEVICES=0 && '
         f'export TORCH_HOME={CACHE_DIR} && '
@@ -125,7 +133,7 @@ def build_catpred_cmd(input_file: str) -> str:
         f'export TRANSFORMERS_CACHE={CACHE_DIR} && '
         f'export CATPRED_CACHE_PATH={ESM_CACHE_DIR} && '
         f'export CATPRED_TRUSTED_DESERIALIZATION_ROOTS={CHECKPOINT_DIR} && '
-        f'python demo_run.py '
+        f'{CATPRED_PYTHON} demo_run.py '
         f'--parameter kcat '
         f'--input_file {input_file} '
         f'--checkpoint_dir {CHECKPOINT_DIR} '

@@ -1,0 +1,72 @@
+diff --git a/catpred/args.py b/catpred/args.py
+index 99cc1b3..f154c8c 100644
+--- a/catpred/args.py
++++ b/catpred/args.py
+@@ -11,8 +11,9 @@ import torch
+ from tap import Tap  # pip install typed-argument-parser (https://github.com/swansonk14/typed-argument-parser)
+ import numpy as np
+ 
+-import catpred.data.utils
+-from catpred.data import set_cache_mol, empty_cache
++# Moved imports to avoid circular import - imported lazily where needed
++# import catpred.data.utils  
++# from catpred.data import set_cache_mol, empty_cache
+ from catpred.features import get_available_features_generators
+ from catpred.security import load_index_artifact
+ 
+@@ -239,6 +240,7 @@ class CommonArgs(Tap):
+             raise NotImplementedError('Bond descriptors are currently only supported with one molecule '
+                                       'per input (i.e., number_of_molecules = 1).')
+ 
++        from catpred.data import set_cache_mol, empty_cache
+         set_cache_mol(not self.no_cache_mol)
+ 
+         if self.empty_cache:
+@@ -672,6 +674,7 @@ class TrainArgs(CommonArgs):
+         """
+         if self.is_atom_bond_targets and self.constraints_path:
+             if not self._bond_constraints:
++                import catpred.data.utils
+                 header = catpred.data.utils.get_header(self.constraints_path)
+                 self._bond_constraints = [target in header for target in self.bond_targets]
+         else:
+@@ -688,6 +691,7 @@ class TrainArgs(CommonArgs):
+             raise ValueError('In reaction_solvent mode, --number_of_molecules 2 must be specified.')
+ 
+         # Process SMILES columns
++        import catpred.data.utils
+         self.smiles_columns = catpred.data.utils.preprocess_smiles_columns(
+             path=self.data_path,
+             smiles_columns=self.smiles_columns,
+@@ -703,6 +707,7 @@ class TrainArgs(CommonArgs):
+ 
+         # Determine the target_columns when training atomic and bond targets
+         if self.is_atom_bond_targets:
++            import catpred.data.utils
+             self.atom_targets, self.bond_targets, self.molecule_targets = catpred.data.utils.get_mixed_task_names(
+                 path=self.data_path,
+                 smiles_columns=self.smiles_columns,
+@@ -1000,6 +1005,7 @@ class PredictArgs(CommonArgs):
+         if self.uncertainty_method == 'dropout' and version.parse(torch.__version__) < version.parse('1.9.0'):
+             raise ValueError('Dropout uncertainty is only supported for pytorch versions >= 1.9.0')
+ 
++        import catpred.data.utils
+         self.smiles_columns = catpred.data.utils.preprocess_smiles_columns(
+             path=self.test_path,
+             smiles_columns=self.smiles_columns,
+@@ -1069,6 +1075,7 @@ class InterpretArgs(CommonArgs):
+     def process_args(self) -> None:
+         super(InterpretArgs, self).process_args()
+ 
++        import catpred.data.utils
+         self.smiles_columns = catpred.data.utils.preprocess_smiles_columns(
+             path=self.data_path,
+             smiles_columns=self.smiles_columns,
+@@ -1224,6 +1231,7 @@ class SklearnPredictArgs(CommonArgs):
+ 
+     def process_args(self) -> None:
+ 
++        import catpred.data.utils
+         self.smiles_columns = catpred.data.utils.preprocess_smiles_columns(
+             path=self.test_path,
+             smiles_columns=self.smiles_columns,

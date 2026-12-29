@@ -90,7 +90,7 @@ plt.rcParams["patch.force_edgecolor"] = True # bar plot edges
 
 solution_id = 'a6_b2'
 
-base_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+base_path = ".."
 pf_path = os.path.join(base_path,'Analysis/micro-glc/results','{}.csv'.format(solution_id))
 pathway_table_path = os.path.join(base_path, 'input','pathway_table.csv')
 
@@ -252,8 +252,8 @@ temp = compc[compc['norm']>0].index
 # %%
 ### Testing if they were compatible in previous studies
 
-aerobic_klamt = pd.read_excel("/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/input/parse-targets/ncomms15956-s1.xlsx", sheet_name='E. coli aerobic', skiprows=2)
-anaerobic_klamt = pd.read_excel("/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/input/parse-targets/ncomms15956-s1.xlsx", sheet_name='E. coli anaerobic')
+aerobic_klamt = pd.read_excel("../input/parse-targets/ncomms15956-s1.xlsx", sheet_name='E. coli aerobic', skiprows=2)
+anaerobic_klamt = pd.read_excel("../input/parse-targets/ncomms15956-s1.xlsx", sheet_name='E. coli anaerobic')
 
 aerobic_klamt.columns
 
@@ -372,7 +372,7 @@ def create_bar_plot(data, threshold=0, bar_fill='navy', bar_edge='black', figsiz
     plt.tight_layout()
     fig.set_size_inches(figsize[0], figsize[1])
 
-    plt.savefig(os.path.join('./Analysis', figure_name), dpi=dpi)
+    plt.savefig(os.path.join('../Analysis', figure_name), dpi=dpi)
 
     plt.show()
 
@@ -605,7 +605,7 @@ for threshold in threshold_list:
 
     plt.tight_layout()
     fig.set_size_inches(3.5,3.5)
-    plt.savefig(f'figures/distance-tradeoff/micro-glc/compatibility-vs-min-distance-{str(int(threshold*100))}-{solution_id}.png', dpi=300)
+    plt.savefig(f'../figures/distance-tradeoff/micro-glc/compatibility-vs-min-distance-{str(int(threshold*100))}-{solution_id}.png', dpi=300)
     plt.close()
 
     # Print summary
@@ -715,7 +715,7 @@ for threshold in threshold_list:
 
     plt.tight_layout()
     fig.set_size_inches(3.5,3.5)
-    plt.savefig(f'figures/distance-tradeoff/micro-glc/compatibility-vs-distance-ci-{str(int(threshold*100))}-{solution_id}.png', dpi=300)
+    plt.savefig(f'../figures/distance-tradeoff/micro-glc/compatibility-vs-distance-ci-{str(int(threshold*100))}-{solution_id}.png', dpi=300)
     plt.close()
 
     # Print summary
@@ -918,7 +918,7 @@ for threshold in threshold_list:
 
     plt.tight_layout()
     fig.set_size_inches(4,4)
-    # plt.savefig(f'figures/distance-tradeoff/micro-glc/pareto_compatibility-vs-distance-ci-{str(int(threshold*100))}-{solution_id}.png', dpi=300)
+    # plt.savefig(f'../figures/distance-tradeoff/micro-glc/pareto_compatibility-vs-distance-ci-{str(int(threshold*100))}-{solution_id}.png', dpi=300)
     plt.show()
 
     # Print summary
@@ -1026,7 +1026,7 @@ plt.show()
 # Get rows with minimum avg_distance for each compatibility level
 # save the results
 min_idx = result_df_filtered.groupby('compatibility')['avg_distance'].idxmin()
-result_df_filtered.loc[min_idx].to_csv(f'Analysis/lowest_tradeoff_designs_by_compatibility-50-{solution_id}.csv', index=True)
+result_df_filtered.loc[min_idx].to_csv(f'../Analysis/lowest_tradeoff_designs_by_compatibility-50-{solution_id}.csv', index=True)
 
 # %%
 import matplotlib.patches as mpatches
@@ -1075,7 +1075,7 @@ for best_index in result_df_filtered.loc[min_idx].index:
     sns.despine()
     plt.tight_layout()
     # save plot
-    plt.savefig(f'figures/Trade-offs/micro-glc/tradeoff-{solution_id}-{best_index}-{compat_number["max"]}-horizontal.png', dpi=300)
+    plt.savefig(f'../figures/Trade-offs/micro-glc/tradeoff-{solution_id}-{best_index}-{compat_number["max"]}-horizontal.png', dpi=300)
     plt.close(fig)
     # plt.show()
 

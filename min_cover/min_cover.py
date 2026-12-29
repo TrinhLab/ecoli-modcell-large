@@ -6,7 +6,7 @@
 #       extension: .py
 #       format_name: percent
 #       format_version: '1.3'
-#       jupytext_version: 1.19.3
+#       jupytext_version: 1.19.4
 #   kernelspec:
 #     display_name: gpyjp
 #     language: python
@@ -45,34 +45,7 @@ px_palette_pastel = [c if c.startswith('#') else '#{:02x}{:02x}{:02x}'.format(*m
 px_palette_ant = [c if c.startswith('#') else '#{:02x}{:02x}{:02x}'.format(*map(int, re.findall(r'\d+', c)[:3])) for c in px.colors.qualitative.Antique]
 
 # %%
-# sol_df = pd.read_csv(r'/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_het40/Results/modcell_het40/wGCP-4-0_400_500-nd.csv')
-
-# sol_df['count'] =( sol_df[sol_df.columns[sol_df.columns.str.contains(r"\(objective\)")]]>=0.6).sum(axis=1)
-# obj_idx = sol_df.columns.str.contains(r"\(objective\)|index|count")
-
-# sol_df.sort_values(by='count', ascending=True, inplace=True)
-# sol_df.drop_duplicates(subset=sol_df.columns[np.logical_not(obj_idx)], inplace=True, keep='last')
-# sol_df['Solution index'] = [i for i in range(len(sol_df))]
-# sol_df.drop(columns=['count'], inplace=True)
-
-# sol_df['Solution index'] =  sol_df['Solution index'].map(lambda x: x + 1)
-# sol_df.set_index('Solution index', inplace=True)
-# print(sol_df.shape)
-# sol_df.to_csv('design_wgcp-4-0.csv', index=True)
-
-# %%
-# # !python "/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py" /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_het40/min_cover/design_wgcp-4-0.csv -t=0.6 --solver='gurobi'
-
-# %%
-# # Save output to CSV using tee (shows output AND saves to file)
-# # !python "/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py" /lustre/isaac24/proj/UTK0336/Modcell/modcell_study_sg_repeat/min_cover/design_wgcp-4-0.csv -t=0.6 --solver='gurobi' | tee setcover_results.csv
-
-# %%
-# Option 2: Save output directly to CSV (no display)
-# # !python "/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py" /lustre/isaac24/proj/UTK0336/Modcell/modcell_study_sg_repeat/min_cover/design_wgcp-4-0.csv -t=0.6 --solver='gurobi' > setcover_results.csv
-
-# %%
-input_file = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/micro-glc/results/a6_b2.csv'
+input_file = '../Analysis/micro-glc/results/a6_b2.csv'
 case_id = input_file.split('/')[-1].replace('.csv','') 
 
 # %%
@@ -81,18 +54,18 @@ case_id = input_file.split('/')[-1].replace('.csv','')
 # import pandas as pd
 # import re
 
-# input_file = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/micro-glc/results/a6_b2.csv'
-# # input_file = '/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/resource_allocation/data/yield_ec/a6_b2.csv'
+# input_file = '../Analysis/micro-glc/results/a6_b2.csv'
+# # input_file = '../resource_allocation/data/yield_ec/a6_b2.csv'
 # case_id = input_file.split('/')[-1].replace('.csv','') 
 # # Run the command and capture output
 # # result = subprocess.run([
-# #     'python', '/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py', 
+# #     'python', '../ModCell_tool/modcell-hpc/tools/mc_setcover.py', 
 # #     input_file,
 # #     '-t=0.5', '--solver=gurobi', '--max_sol=100', '--tol=1e-7', '--compat_weight=False', '--objective_weight=False'
 # # ], capture_output=True, text=True)
 
 # result = subprocess.run([
-#     'python', '/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py', 
+#     'python', '../ModCell_tool/modcell-hpc/tools/mc_setcover.py', 
 #     input_file,
 #     '-t=0.5', '--max_sol=100', '--tol=1e-6', '--solver=gurobi'
 # ], capture_output=True, text=True)
@@ -650,7 +623,7 @@ def _parse_product_list(value: object) -> Set[str]:
 output_dir = Path("cytoscape_input")
 output_dir.mkdir(parents=True, exist_ok=True)
 
-product_precursor_csv_path = Path("../input/pathway_table_gem148_updated.csv")
+product_precursor_csv_path = Path("../resource_allocation/data/pathway_table_gem148_updated.csv")
 product_precursor_df = pd.read_csv(product_precursor_csv_path)
 
 required_cols = {"id", "precursor_ids"}
@@ -1548,13 +1521,13 @@ except Exception as e:
 # Use the helper script to process all CSV files and generate a summary dataframe with alpha, beta, and min_cover.
 
 # %%
-base_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+base_path = ".."
 
 # %%
 # Import the helper module
 import sys
 import os
-base_path = "/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148"
+base_path = ".."
 sys.path.insert(0, os.path.join(base_path, 'Codes', 'helper'))
 from calc_min_cover import process_folder
 
@@ -1563,7 +1536,7 @@ results_folder = os.path.join(base_path, 'Analysis/micro-glc/results')
 min_cover_df = process_folder(
     folder_path=results_folder, 
     threshold=0.5,
-    mc_setcover_path='/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py',
+    mc_setcover_path='../ModCell_tool/modcell-hpc/tools/mc_setcover.py',
     solver='gurobi',
     max_sol=1,
     tol=1e-8,

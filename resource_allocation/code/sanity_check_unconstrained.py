@@ -37,8 +37,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MODULE_NAME = "resource_allocation_gem148"
-REFERENCE_H5 = ("/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/"
-                "ecoli_gem_148/Analysis/mps_eval/sol_rxn_universal.h5")
+CASE_ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
+REFERENCE_H5 = os.path.join(CASE_ROOT, "Analysis", "mps_eval", "sol_rxn_universal.h5")
 REFERENCE_KEY = "design_0"
 
 

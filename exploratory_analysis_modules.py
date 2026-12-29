@@ -308,7 +308,6 @@ for spine in ax.spines.values():
 ax.set_xlim(right=21)
 # ax.set_ylim(top=18)
 sns.despine()
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Models\stats\syl_sg\Figures","pathway_length_vs_yield_unzero.png"), dpi=300, bbox_inches='tight')
 plt.show()
 
 
@@ -359,7 +358,6 @@ def plot_hist(data, ax, xlabel, ylabel,bins, bin_color='#66c2a5', bin_edgecolor=
 # plt.xlim(0, 1.0)
 # plt.tight_layout()
 # # plt.savefig("biochemical-native-bc.svgz")
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Models\stats\syl_sg\Figures","Cmol_yield_unzero.png"), dpi=300, bbox_inches=None)
 # plt.show()
 
 # %%
@@ -499,7 +497,6 @@ plot_hist(data=data, ax=ax, xlabel="Reactions in pathway", ylabel="Products",bin
 
 plt.xlim(0, 20)
 plt.tight_layout()
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Models\stats\syl_sg\Figures","pathway_length_unzero.png"), dpi=300, bbox_inches=None)
 plt.show()
 
 
@@ -597,7 +594,6 @@ for spine in ax.spines.values():
         spine.set_color('black')
         spine.set_linewidth(1)
 sns.despine()
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Models\stats\syl_sg\Figures","precursors_vs_yield_unzero.png"), dpi=300, bbox_inches='tight')
 plt.show()
 
 # %%
@@ -666,42 +662,3 @@ create_barh_plot(data=df_count['count'], threshold=0.00, bar_fill=npj_hex[1], ba
 
 # %%
 df.product_tags
-
-# %%
-import pandas as pd
-import re
-
-# Example input dataframes (replace with your actual data)
-# df_pathways: pathway, reaction_name
-df_pathways = pd.read_csv(r"D:\1. UTK PhD\1. Lab Works\Modcell\Resource alloaction\modcell-resource-allocation\data\pathway_table.csv")
-df_pathways['rxns'] = df_pathways['rxns'].apply(lambda x: x.replace("[","").replace("]","").replace("'","").split(", "))  # Convert string of reactions to list
-df_reactions = pd.read_csv(r"D:\1. UTK PhD\1. Lab Works\Modcell\Resource alloaction\modcell-resource-allocation\data\reaction_table.csv")
-cofactors = ['nadh_c', 'atp_c', 'nadph_c', 'gtp_c']
-# Create a mapping from reaction_name to reaction_equation
-reaction_eq_map = dict(zip(df_reactions['id'], df_reactions['rxn_str']))
-
-# Function to extract cofactors from a single equation string
-def get_cofactors_used(equation, cofactors):
-    eq = equation.lower()
-    found = []
-    for cofactor in cofactors:
-        if re.search(r'\b{}\b'.format(re.escape(cofactor)), eq):
-            found.append(cofactor)
-    return found
-
-# For each pathway, collect all cofactors used in its reactions
-result = []
-for idx, row in df_pathways.iterrows():
-    pathway = row['id']
-    reactions = row['rxns']
-    cofactors_found = []
-    for rxn in reactions:
-        eq = reaction_eq_map.get(rxn, "")
-        cofactors_found.extend(get_cofactors_used(eq, cofactors))
-    # Count each cofactor
-    cofactor_counts = pd.Series(cofactors_found).value_counts().reindex(cofactors, fill_value=0)
-    result.append({'pathway': pathway, **cofactor_counts.to_dict()})
-
-# Create final dataframe
-cofactor_usage = pd.DataFrame(result).set_index('pathway')
-cofactor_usage

@@ -4,10 +4,10 @@ Benchmark of how well **eciML1515** predicts the measured *E. coli* proteome
 under three kcat parameterizations, following the simulation conventions of
 Heckmann et al. 2020 (PNAS 2001562117). Implemented in
 `resource_allocation/code/proteome_prediction_benchmark.py` (jupytext percent;
-paired `.ipynb`). Run with the `gpy` env:
+paired `.ipynb`). Run with the repository Python environment:
 
 ```
-/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python \
+python \
     resource_allocation/code/proteome_prediction_benchmark.py
 ```
 

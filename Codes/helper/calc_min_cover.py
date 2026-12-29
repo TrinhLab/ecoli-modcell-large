@@ -16,6 +16,9 @@ import re
 import subprocess
 from typing import List, Tuple, Optional, Dict
 
+_CASE_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+DEFAULT_SETCOVER_PATH = os.path.join(_CASE_ROOT, 'ModCell_tool', 'modcell-hpc', 'tools', 'mc_setcover.py')
+
 
 def parse_filename(filename: str) -> Tuple[Optional[int], Optional[int]]:
     """
@@ -45,7 +48,7 @@ def run_setcover(
     max_sol: int = 100,
     tol: float = 1e-8,
     solver: str = 'gurobi',
-    mc_setcover_path: str = '/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py',
+    mc_setcover_path: str = DEFAULT_SETCOVER_PATH,
     verbose: bool = True
 ) -> Dict:
     """
@@ -179,7 +182,7 @@ def process_folder(
     folder_path: str,
     threshold: float = 0.5,
     pattern: str = 'a*_b*.csv',
-    mc_setcover_path: str = '/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py',
+    mc_setcover_path: str = DEFAULT_SETCOVER_PATH,
     max_sol: int = 1,
     tol: float = 1e-8,
     solver: str = 'gurobi',
@@ -354,7 +357,7 @@ def main():
     parser.add_argument(
         '--mc_setcover_path',
         type=str,
-        default='/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py',
+        default=DEFAULT_SETCOVER_PATH,
         help='Path to mc_setcover.py script'
     )
     parser.add_argument(

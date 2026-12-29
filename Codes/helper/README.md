@@ -205,7 +205,7 @@ results_df = process_folder(
     folder_path='/path/to/csv/folder',
     threshold=0.5,
     pattern='a*_b*.csv',
-    mc_setcover_path='/nfs/home/gkhan2/ModCell/modcell-hpc/tools/mc_setcover.py',
+    # mc_setcover_path defaults to the bundled ModCell_tool/modcell-hpc/tools/mc_setcover.py
     solver='gurobi',
     verbose=True
 )
@@ -304,7 +304,7 @@ sys.path.insert(0, os.path.join(base_path, 'Codes', 'helper'))
 from calc_min_cover import process_folder
 
 # Process all CSV files
-results_folder = os.path.join(base_path, 'Analysis/ecoli_gem_148/results')
+results_folder = os.path.join(base_path, 'Analysis/micro-glc/results')
 min_cover_df = process_folder(
     results_folder, 
     threshold=0.5,

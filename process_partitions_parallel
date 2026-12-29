@@ -4,7 +4,10 @@
 # 	- Since module minimization is relatively slow, the population is processed first to drop duplicates and non-pareto optimal solutions and then module minimization is done. Then duplicates are dropped again (Module minimzation also has looser objective value tolerance so more new unique solutions might also become dominated)
 #	- This parallel version runs multiple files concurrently across all partitions and skips files that have already been processed
 
-set -e
+set -e -o pipefail
+: "${MODCELLHPC_PATH:?set MODCELLHPC_PATH (built modcell-hpc tree)}"
+export PYTHONPATH="$MODCELLHPC_PATH/io/libdom${PYTHONPATH:+:$PYTHONPATH}"
+pids=()
 
 if [ "$#" != "1" ]; then
 	echo "error. usage: $0 case_path" && exit
@@ -103,12 +106,12 @@ for partition_folder in "$partitions_base"/*/ ; do
 
 			# # # Convert to csv (drop duplicates and non-pareto optimal)
 			output_file="${output_path}/${case_n}_not_minimized.csv"
-			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $fullfile --alpha=$alpha --output_path=$output_file " 2>&1 | tee -a "$log_file"
+			eval "python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $fullfile --alpha=$alpha --output_path=$output_file " 2>&1 | tee -a "$log_file"
 
 
 			# # Minimize module reactions
 			# ## Convert csv back to pop
-			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/csv2pop.py $problem_path $output_file -o $interm_pop" 2>&1 | tee -a "$log_file"
+			eval "python ${MODCELLHPC_PATH}/io/csv2pop.py $problem_path $output_file -o $interm_pop" 2>&1 | tee -a "$log_file"
 
 
 			if [ "$beta" -ge 1 ]; then # minimizer does not make sense otherwise
@@ -119,7 +122,7 @@ for partition_folder in "$partitions_base"/*/ ; do
 				eval "${MODCELLHPC_PATH}/src/modcell $problem_path $minimized_pop --initial_population=$interm_pop --objective_type=$objective_type --alpha=$alpha --beta=$beta --population_size=$population_size --minimize_modules" 2>&1 | tee -a "$log_file"
 				## Convert pop to csv
 				output_file2="${output_path}/${case_n}.csv"
-				eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $minimized_pop -a $alpha -o $output_file2 " 2>&1 | tee -a "$log_file"
+				eval "python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $minimized_pop -a $alpha -o $output_file2 " 2>&1 | tee -a "$log_file"
 
 			else
 				echo "No module minimzation performed due to beta=0"
@@ -130,11 +133,11 @@ for partition_folder in "$partitions_base"/*/ ; do
 
 			## Coalesce modules
 			output_file3="${output_path}/${case_n}_coal.csv"
-			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_coalesce_modules.py $output_file2 -o $output_file3 " 2>&1 | tee -a "$log_file"
+			eval "python ${MODCELLHPC_PATH}/tools/mc_coalesce_modules.py $output_file2 -o $output_file3 " 2>&1 | tee -a "$log_file"
 
 			##  Shift index
 			output_file4="${output_path}/${case_n}_shift.csv"
-			eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_shiftindex.py $output_file3 -o $output_file4 " 2>&1 | tee -a "$log_file"
+			eval "python ${MODCELLHPC_PATH}/tools/mc_shiftindex.py $output_file3 -o $output_file4 " 2>&1 | tee -a "$log_file"
 
 			## Rename final file and remove intermediates
 			mv "$output_file4" "${output_path}/a${alpha}_b${beta}.csv"
@@ -147,6 +150,7 @@ for partition_folder in "$partitions_base"/*/ ; do
 			echo "Completed processing $partition_name/$case_n - $(date)" | tee -a "$log_file"
 
 		) &  # Run in background
+		pids+=($!)
 
 	done
 
@@ -155,7 +159,14 @@ done
 # Wait for all background jobs to complete
 echo "" | tee -a "$log_file"
 echo "=== Waiting for all background jobs to complete... ===" | tee -a "$log_file"
-wait
+failed_jobs=0
+for pid in "${pids[@]}"; do
+	wait "$pid" || failed_jobs=$((failed_jobs + 1))
+done
+if [ "$failed_jobs" -gt 0 ]; then
+	echo "ERROR: $failed_jobs processing job(s) failed; see $log_file" | tee -a "$log_file" >&2
+	exit 1
+fi
 
 echo "" | tee -a "$log_file"
 echo "=== Processing Summary ===" | tee -a "$log_file"

@@ -1,0 +1,51 @@
+diff --git a/src/@Prodnet/create_production_networks.m b/src/@Prodnet/create_production_networks.m
+index 1cf9d80..24fd06b 100644
+--- a/src/@Prodnet/create_production_networks.m
++++ b/src/@Prodnet/create_production_networks.m
+@@ -26,15 +26,28 @@ end
+ 
+ printSeparator('centeredMessage','Creating production networks')
+ 
+-% Load input tables:
+-pt = readtable(fullfile(obj.input_file_directory, 'pathway_table.csv'), 'Delimiter', ',');
+-rt = readtable(fullfile(obj.input_file_directory, 'reaction_table.csv'), 'Delimiter', ',');
+-mt = readtable(fullfile(obj.input_file_directory, 'metabolite_table.csv'), 'Delimiter', ',');
+-parameters =  readtable(fullfile(obj.input_file_directory, 'parameters.csv'), 'Delimiter', ',');
++% Load input tables with explicit DataLines to avoid auto-detection issues:
++opts_pt = detectImportOptions(fullfile(obj.input_file_directory, 'pathway_table.csv'), 'Delimiter', ',');
++opts_pt.DataLines = [2 Inf];
++pt = readtable(fullfile(obj.input_file_directory, 'pathway_table.csv'), opts_pt);
++
++opts_rt = detectImportOptions(fullfile(obj.input_file_directory, 'reaction_table.csv'), 'Delimiter', ',');
++opts_rt.DataLines = [2 Inf];
++rt = readtable(fullfile(obj.input_file_directory, 'reaction_table.csv'), opts_rt);
++
++opts_mt = detectImportOptions(fullfile(obj.input_file_directory, 'metabolite_table.csv'), 'Delimiter', ',');
++opts_mt.DataLines = [2 Inf];
++mt = readtable(fullfile(obj.input_file_directory, 'metabolite_table.csv'), opts_mt);
++
++opts_params = detectImportOptions(fullfile(obj.input_file_directory, 'parameters.csv'), 'Delimiter', ',');
++opts_params.DataLines = [2 Inf];
++parameters = readtable(fullfile(obj.input_file_directory, 'parameters.csv'), opts_params);
+ 
+ sec_file = fullfile(obj.input_file_directory, 'secrection_constraints.csv');
+ if exist(sec_file, 'file') == 2
+-    sc = readtable(sec_file, 'Delimiter', ',');
++    opts_sc = detectImportOptions(sec_file, 'Delimiter', ',');
++    opts_sc.DataLines = [2 Inf];
++    sc = readtable(sec_file, opts_sc);
+ else
+     sc = [];
+ end
+@@ -253,9 +266,9 @@ if any(exch)
+         error("Input specifies more than one exchange reaction")
+     end
+     ex_rxn_id = het_rxn_id(exch);
+-elseif any(startsWith(module_rxns, 'DM')) % A module reaction is a demand and it is the secretion target
++elseif any(startsWith(module_rxns, 'DM_')) % A module reaction is a demand and it is the secretion target
+     ex_rxn_id = module_rxns{find(startsWith(module_rxns, 'DM'))};
+-    assert(sum(startsWith(module_rxns, 'DM')) == 1 )
++    assert(sum(startsWith(module_rxns, 'DM_')) == 1 )
+     warning('A demand reaction present in the parent model is considred as product secretion target, ensure this is what you want') %i.e., this is a hack
+ else
+     % First see if product is present as external metabolite

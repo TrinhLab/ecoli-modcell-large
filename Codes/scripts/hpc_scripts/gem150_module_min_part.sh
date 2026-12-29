@@ -6,8 +6,8 @@
 #SBATCH --cpus-per-task=16           # Number of cpus per task
 #SBATCH --partition=campus            # If not specified then default is "campus"
 #SBATCH --time=10:00:00             # Wall time (days-hh:mm:ss)
-#SBATCH --error=/lustre/isaac24/scratch/gkhan2/modcell_temp/job_%A.e   # FIXED: Use %A_%a for array jobs
-#SBATCH --output=/lustre/isaac24/scratch/gkhan2/modcell_temp/job_%A.o  # FIXED: Use %A_%a for array jobs
+#SBATCH --error=job_%A.e   # FIXED: Use %A_%a for array jobs
+#SBATCH --output=job_%A.o  # FIXED: Use %A_%a for array jobs
 #SBATCH --qos=campus
 
 # Now list your executable command/commands.
@@ -15,8 +15,16 @@
 module load openmpi
 
 export OMP_NUM_THREADS=${SLURM_CPUS_PER_TASK}
+
+# Submit from the repository root, or export CASE_ROOT before sbatch
+CASE_ROOT="${CASE_ROOT:-$SLURM_SUBMIT_DIR}"
+[ -d "$CASE_ROOT/Codes/scripts" ] || { echo "ERROR: CASE_ROOT=$CASE_ROOT is not the repository root" >&2; exit 1; }
+export CASE_ROOT
 # export SLURM_ACCOUNT="ISAAC-UTK0336"
 
 hostname
 
-bash /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/process_partitions_parallel /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148
+work_dir="$CASE_ROOT/work/${SLURM_JOB_ID:-$$}"
+mkdir -p "$work_dir"
+cd "$work_dir" || exit 1
+bash "$CASE_ROOT/process_partitions_parallel" "$CASE_ROOT"

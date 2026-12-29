@@ -226,7 +226,7 @@ echo "Results saved to $OUTPUT_DIR"
 
 Both scripts are located in:
 ```
-/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Codes/helper/
+Codes/helper/
 ```
 
 See `README.md` in the same directory for detailed documentation.

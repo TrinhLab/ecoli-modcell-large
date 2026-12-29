@@ -1,7 +1,7 @@
 # Protein retrieval and kcat prediction methods
 
 Pipeline location: `protein_and_kcat/`  
-Entry points: `run_protein_pipeline.py` → `run_catpred.py` → `build_reaction_table_kcat.py`
+Entry points: `run_protein_pipeline.py` → `postfilter_huge_reaction_proteins.py` → `run_catpred.py` → `build_reaction_table_kcat.py`
 
 Goal: for each reaction in `input/reaction_table_combined.csv`, retrieve enzyme amino-acid sequences and, for heterologous / non-iML1515 reactions, predict catalytic turnover (`kcat`, 1/s) with CatPred.
 
@@ -23,8 +23,8 @@ Goal: for each reaction in `input/reaction_table_combined.csv`, retrieve enzyme 
 
 **Environments:**
 
-- Protein pipeline: conda `.../virtual_env_modcell/gpy/`
-- CatPred inference: conda `.../MetNet/Virtual_Env/catpred` + CatPred repo under `MetNet/Literature_repo/CatPred`
+- Protein pipeline: repository Python environment (see `../README.md`)
+- CatPred inference: [CatPred](https://github.com/maranasgroup/CatPred) commit `fbb5ef0` with `catpred_args.patch` applied (`git apply catpred_args.patch`) and its own conda environment
 
 ---
 
@@ -73,7 +73,7 @@ Within each reaction, drop duplicate proteins by **sequence** (case-insensitive)
 
 ### Post-filter for huge reactions (no re-search)
 
-Script: `postfilter_huge_reaction_proteins.py`.
+Script: `postfilter_huge_reaction_proteins.py`. Requires `names.dmp` and `nodes.dmp` from the NCBI `taxdump.tar.gz` in `output/ncbi_taxdump/`.
 
 For reactions with **>1000** proteins in `protein_reaction.csv`:
 1. Keep **Bacteria + Fungi only** (local NCBI taxdump classification; drop other Eukaryota/Archaea/unresolved).
@@ -113,11 +113,11 @@ iML1515 reactions are **not** sent to CatPred.
 
 ## 4. kcat prediction (CatPred)
 
-Script: `run_catpred.py`.
+Script: `run_catpred.py`. Set `CATPRED_DIR`, `CATPRED_PYTHON`, `CATPRED_CHECKPOINT_DIR`, `CATPRED_MODEL_CACHE` and `CATPRED_ESM_CACHE` first.
 
 1. Prep input → `catpred_input_for_catpred.csv` (`SMILES`, `sequence`, `pdbpath`); sequences truncated to 2048 AA (ESM max).
 2. Preflight: RDKit SMILES validity; each `pdbpath` maps to exactly one sequence.
-3. Split into batches of **2048 rows** under `output/catpred_batches/`; run CatPred production **kcat** ensemble per batch (`demo_run.py --parameter kcat --use_gpu`) with local checkpoints under `.tmp/catpred_production_kcat`.
+3. Split into batches of **2048 rows** under `output/catpred_batches/`; run CatPred production **kcat** ensemble per batch (`demo_run.py --parameter kcat --use_gpu`) with the production checkpoints (`data/pretrained/production/kcat` from the CatPred data capsule).
 4. ESM embedding cache uses scratch via `CATPRED_CACHE_PATH` (not `$HOME`, avoids quota write failures).
 5. Merge batch outputs → `catpred_input_for_catpred_input_output.csv`.
 
@@ -180,8 +180,9 @@ Always computed from the ensemble mean / variance (independent of whether the po
 ## 6. Reproducibility checklist
 
 1. `bash run_protein_pipeline.sh` (needs network: BiGG, UniProt, NCBI).
-2. `python run_catpred.py` (GPU + catpred env).
-3. `python build_reaction_table_kcat.py`.
+2. `python postfilter_huge_reaction_proteins.py`.
+3. `python run_catpred.py` (GPU + catpred env).
+4. `python build_reaction_table_kcat.py`.
 
 Key parameters to log: iML1515 reaction-id source, `ORGANISM_FILTER`, CatPred checkpoint path, `SD_MULTIPLIER` (currently **1** → mean + 1 SD on log₁₀; **0** = ensemble mean only; **1.96** = approximate 95% upper bound for extreme sensitivity), BKMS cache path, conda envs.
 

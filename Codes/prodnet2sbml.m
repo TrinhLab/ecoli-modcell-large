@@ -1,3 +1,6 @@
+case_root = fileparts(fileparts(mfilename('fullpath')));
+prodnet = getfield(load(fullfile(case_root, 'prodnet-known-l-micro-glc.mat')), 'prodnet');
+cd(fullfile(case_root, 'input', 'prod_models'));
 for i = 1:length(prodnet.model_array)
     disp(i)
     model = prodnet.model_array(i);  % Extract the i-th model
@@ -18,7 +21,6 @@ for i = 1:length(prodnet.model_array)
         % Replace invalid entries (e.g., numbers) with empty strings
         model.subSystems{j} = cellfun(@(x) num2str(x), model.subSystems{j}, 'UniformOutput', false);
     end
-    cd /lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/input/prod_models/
     filename = sprintf('iML1515_%s', string(prodnet.prod_id(i)));  % Generate unique filename
     writeCbModel(model, 'format', 'SBML', 'fileName', filename);
     %model = readCbModel(filename);

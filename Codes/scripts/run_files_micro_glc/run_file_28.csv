@@ -1,2 +1,2 @@
 product_id,problem_folder,output_folder,alpha,beta,population_size,n_generations,new_product_id
-modcell_148,/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/,/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Results/micro-glc/,15,6,200,100000000,modcell_148
+modcell_148,Problems/micro-glc/,Results/micro-glc/,15,6,200,100000000,modcell_148

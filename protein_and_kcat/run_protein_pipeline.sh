@@ -4,7 +4,7 @@
 #   bash run_protein_pipeline.sh
 set -euo pipefail
 DIR="$(cd "$(dirname "$0")" && pwd)"
-PY="${PY:-/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python}"
+PY="${PY:-python}"
 cd "$DIR"
 mkdir -p output
 # Clearr sandbox proxies if present

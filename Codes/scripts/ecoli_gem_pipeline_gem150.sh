@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# Repository root; relative folders in the run file are resolved against it
+CASE_ROOT="${CASE_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"
+: "${MODCELLHPC_PATH:?set MODCELLHPC_PATH (built modcell-hpc tree)}"
+export PYTHONPATH="$MODCELLHPC_PATH/io/libdom${PYTHONPATH:+:$PYTHONPATH}"
+
 # Accept command-line arguments
 INPUT_CSV="$1"
 LOG_FILE="$2"
@@ -31,6 +36,8 @@ do
     product_id=$(echo "$product_id" | tr -d '"' | xargs)
     problem_folder=$(echo "$problem_folder" | tr -d '"' | xargs)
     output_folder=$(echo "$output_folder" | tr -d '"' | xargs)
+    [[ $problem_folder == /* ]] || problem_folder="$CASE_ROOT/$problem_folder"
+    [[ $output_folder == /* ]] || output_folder="$CASE_ROOT/$output_folder"
     alpha=$(echo "$alpha" | tr -d '"' | xargs)
     beta=$(echo "$beta" | tr -d '"' | xargs)
     population_size=$(echo "$population_size" | tr -d '"' | xargs | grep -o '[0-9]\+')
@@ -43,22 +50,16 @@ do
     # create input path
     input_path="${problem_folder}"
 
-    previous_output="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/ecoli_gem_150/results/a${alpha}_b${beta}.csv"
-    init_pop_path="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Results/init_pop/a${alpha}_b${beta}_init.pop"
-
-    # eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/csv2pop.py $input_path $previous_output -o $init_pop_path"
 
     # Create output path with .pop extension
-    # init_pop_path="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_150/Results/${new_product_id}/wGCP-${alpha}-0_${population_size}_${n_generations}--.pop"
-    # init_pop_path="${init_pop_path/??./.}"
 
     output_path="${output_folder}/${new_product_id}/wGCP-${alpha}-${beta}_${population_size}_${n_generations}--.pop"
-    output_path="${output_path/??./.}"
+    output_path="${output_path%--.pop}.pop"
     echo "Output path: $output_path"
 
     # create output path with .csv extension
     output_csv_path="${output_folder}/${new_product_id}/wGCP-${alpha}-${beta}_${population_size}_${n_generations}-nd--.csv"
-    output_csv_path="${output_csv_path/??./.}"
+    output_csv_path="${output_csv_path%--.csv}.csv"
 
     # Create output directory if it doesn't exist
     mkdir -p "$(dirname "$output_path")"
@@ -76,8 +77,6 @@ do
     # if [ "$beta" -gt 0 ]; then
     # 	echo "run greater than 0, getting initial population from zero beta"
 	#     echo "from $init_pop_run"
-    # 	init_pop_path="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_150/Results/${new_product_id}/wGCP-${alpha}-0_${population_size}_${n_generations}--.pop"
-    #     init_pop_path="${init_pop_path/??./.}"
     # 	echo "init population path: $init_pop_path"
 	#     echo "Processing $product_id with \alpha=$alpha \beta=$beta"
     # 	srun -n 4 ${MODCELLHPC_PATH}/src/modcell "$input_path" "$output_path" --alpha="$alpha" --beta="$beta" --population_size="$new_population_size" --n_generations="$n_generations" --max_run_time=1000000 --initial_population="$init_pop_path" < /dev/null
@@ -87,7 +86,7 @@ do
     # fi
 
     echo "Processing $product_id with \alpha=$alpha \beta=$beta"
-    srun -n 48 ${MODCELLHPC_PATH}/src/modcell "$input_path" "$output_path" --alpha="$alpha" --beta="$beta" --population_size="$new_population_size" --n_generations="$n_generations" --max_run_time=54000 --crossover_probability=0.8 --mutation_probability=0.05 --migration_fraction=0.3 --migration_interval=25 --migration_topology=0 --migration_policy=0 < /dev/null
+    srun -n "${NTASKS:-48}" ${MODCELLHPC_PATH}/src/modcell "$input_path" "$output_path" --alpha="$alpha" --beta="$beta" --population_size="$new_population_size" --n_generations="$n_generations" --max_run_time=54000 --crossover_probability=0.8 --mutation_probability=0.05 --migration_fraction=0.3 --migration_interval=25 --migration_topology=0 --migration_policy=0 < /dev/null
 
     # log endtime
     end_time=$(date '+%Y-%m-%d %H:%M:%S')
@@ -95,10 +94,10 @@ do
     duration=$((end_sec - start_sec))
 
     # merge pop files into one
-    sh /nfs/home/gkhan2/ModCell/modcell-hpc/io/popmerge.sh "$output_folder" "${new_product_id}/wGCP-${alpha}-${beta}_${population_size}_${n_generations}"
+    sh "${MODCELLHPC_PATH}/io/popmerge.sh" "$output_folder" "${new_product_id}/wGCP-${alpha}-${beta}_${population_size}_${n_generations}"
 
     # # convert to csv
-    python "/nfs/home/gkhan2/ModCell/modcell-hpc/io/pop2csv.py" $input_path $output_path -o $output_csv_path --alpha="$alpha"
+    python "${MODCELLHPC_PATH}/io/pop2csv.py" $input_path $output_path -o $output_csv_path --alpha="$alpha"
 
     # save timelogs
     echo "$n_generations,$population_size,$alpha,$beta,$new_product_id,$start_time,$end_time,$duration" >> "$LOG_FILE"

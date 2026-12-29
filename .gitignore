@@ -36,3 +36,11 @@ separate_incompatible/
 .tmp/
 kcat_prediction/
 protein_and_kcat/output/ncbi_taxdump/
+protein_and_kcat/output/Reactions_BKMS.tar.gz
+# Scratch folder used by the hpc_scripts jobs
+/work/
+# Slurm logs
+job_*.e
+job_*.o
+ra_sweep_*.e
+ra_sweep_*.o

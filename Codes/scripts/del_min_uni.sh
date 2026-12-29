@@ -1,17 +1,24 @@
-
 #!/bin/bash
 
 # Script to run deletion minimizer on all .pop and .pop-eligible .csv files in the Results directory.
 # CSV inputs are converted via csv2pop.py to an interim .pop first.
 # Saves output with _delmin appended to filename (same stem as the input, not the interim file).
 
-RESULTS_DIR="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Analysis/universal/results/"
-PROBLEM_DIR="/lustre/isaac24/proj/UTK0336/Modcell/Modcell_study_new/Cases/ecoli_gem_148/Problems/micro-glc/"
-MODCELL_BIN="/lustre/isaac24/proj/UTK0336/Modcell/modcell-hpc3/src/modcell3"
+CASE_ROOT="${CASE_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}"
+RESULTS_DIR="${RESULTS_DIR:-$CASE_ROOT/Analysis/universal/results/}"
+PROBLEM_DIR="${PROBLEM_DIR:-$CASE_ROOT/Problems/micro-glc/}"
+MODCELL_BIN="${MODCELL_BIN:?set MODCELL_BIN (built modcell3)}"
+MODCELLHPC_PATH="${MODCELLHPC_PATH:?set MODCELLHPC_PATH (built modcell-hpc tree, for csv2pop/pop2csv)}"
 
 # MODCELL_ROOT="$(dirname "$(dirname "$MODCELL_BIN")")"
 CSV2POP="$MODCELLHPC_PATH/io/csv2pop.py"
 POP2CSV="$MODCELLHPC_PATH/io/pop2csv.py"
+
+PROBLEM_DIR="$(realpath "$PROBLEM_DIR")/"
+MODCELL_BIN="$(realpath "$MODCELL_BIN")"
+CSV2POP="$(realpath "$CSV2POP")"
+POP2CSV="$(realpath "$POP2CSV")"
+export PYTHONPATH="$(dirname "$POP2CSV")/libdom${PYTHONPATH:+:$PYTHONPATH}"
 
 # Change to the results directory
 cd "$RESULTS_DIR" || exit

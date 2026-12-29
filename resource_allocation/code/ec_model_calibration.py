@@ -6,7 +6,7 @@
 #       extension: .py
 #       format_name: percent
 #       format_version: '1.3'
-#       jupytext_version: 1.19.3
+#       jupytext_version: 1.19.4
 #   kernelspec:
 #     display_name: Python 3
 #     language: python
@@ -77,22 +77,15 @@ for r in ec_model.metabolites.glc__D_e.reactions:
     print(r.id, r.reaction)
 
 # %%
-# Heckmann 2020 (PNAS 2001562117) turnover numbers.
-# Calibration policy = proteome_prediction_benchmark
-# ``heckmann_davidi_s1b_full_pred_up`` (best four-way proteome RMSE):
-#   - Dataset_S1B *keys* -> FULL replace with S1C KO_ALE_davidi values
-#     (fallback to S1B measured κappmax if davidi missing)
-#   - else S1C KO_ALE_davidi -> UP-ONLY (replace only when GECKO < Heckmann)
-# Manual exceptions (protein GPRs unchanged):
-#   - TYRL  -> S1B sampling 95% CI upper bound (kappmax_samp_95CI_ub)
-#   - METAT -> keep published GECKO kcat (exclude from Heckmann updates)
-# react_id is a BiGG id with '_b' marking reverse; kappmax is in 1/s.
-_HECKMANN_XLSX = r"../models/Heckmann_data/pnas.2001562117.sd01.xlsx"
-heckman_data = pd.read_excel(_HECKMANN_XLSX, sheet_name="Dataset_S1C_turnover_n")
-heckman_s1b = pd.read_excel(_HECKMANN_XLSX, sheet_name="Dataset_S1B_kappmax_ta")
+# Heckmann 2020 (PNAS 2001562117) turnover numbers. Use the KO_ALE_davidi
+# ensemble kappmax vector, which was the best-performing variant for proteome
+# prediction (see models/simulation_test.md). react_id is a BiGG id with '_b'
+# marking the reverse direction; kappmax is in 1/s.
+heckman_data = pd.read_excel(
+    r"../models/Heckmann_data/pnas.2001562117.sd01.xlsx",
+    sheet_name="Dataset_S1C_turnover_n",
+)
 HECKMANN_KAPP_COLUMN = "kappmax_KO_ALE_davidi_per_pp_per_s_ensemble_model"
-HECKMANN_S1B_KAPP_COLUMN = "kappmax_per_s_br_avg"
-HECKMANN_S1B_CI_UB_COLUMN = "kappmax_samp_95CI_ub"
 heckman_data.head()
 
 # %%
@@ -169,68 +162,42 @@ def build_heckman_kappmax_lookup(
     return {(str(b), bool(rev)): float(v) for (b, rev), v in grouped.items()}
 
 
-def apply_heckman_davidi_s1b_full_pred_up(
+def apply_heckman_kappmax_replacement(
     ec_model,
-    predicted_lookup: Dict[Tuple[str, bool], float],
-    measured_lookup: Dict[Tuple[str, bool], float],
+    heckman_kapp_lookup: Dict[Tuple[str, bool], float],
 ) -> pd.DataFrame:
-    """Hybrid matching ``heckmann_davidi_s1b_full_pred_up``.
+    """Replace each protein kcat with the Heckmann kappmax where available.
 
-    For each protein-reaction:
-      - S1B key -> full overwrite with KO_ALE_davidi value when available,
-        else S1B measured κappmax;
-      - else S1C davidi key -> replace only if GECKO < Heckmann;
-      - else keep published GECKO kcat.
+    This is a full REPLACEMENT (not a floor): for every protein and every
+    reaction in ``protein.kcats``, the ec reaction id is mapped to Heckmann
+    ``(base, direction)``; if a matching kappmax exists, the model kcat is
+    overwritten with it regardless of whether it is larger or smaller. Reactions
+    without a Heckmann match keep their published kcat.
 
     Args:
         ec_model: Geckopy ec model with ``proteins`` and per-protein ``kcats``.
-        predicted_lookup: S1C davidi map from :func:`build_heckman_kappmax_lookup`.
-        measured_lookup: S1B measured map (keys = measured set; values = fallback).
+        heckman_kapp_lookup (dict): Pre-built map from
+            :func:`build_heckman_kappmax_lookup` (keys ``(base_id, is_reverse)``,
+            values kappmax in s^-1 (1/s)).
 
     Returns:
-        pd.DataFrame: One row per *changed* kcat with columns ``protein_id``,
+        pd.DataFrame: One row per replacement with columns ``protein_id``,
             ``reaction_id``, ``kcat_old``, ``kcat_new``, ``heckman_base``,
-            ``is_reverse``, ``policy`` (``s1b_davidi_full``, ``s1b_meas_fallback``,
-            or ``predicted_up``).
+            ``is_reverse``.
     """
-    rows: list[tuple[str, str, object, float, str, bool, str]] = []
-    n_s1b_davidi = 0
-    n_s1b_fallback = 0
-    n_up = 0
-    n_pred_keep = 0
+    lookup_get = heckman_kapp_lookup.get
+    rows: list[tuple[str, str, object, float, str, bool]] = []
     for prot in ec_model.proteins:
         pid = prot.id
         kcats = prot.kcats
         for rxn, kcat in list(kcats.items()):
             rid = rxn.id
             base, is_rev = parse_ec_reaction_id_to_heckman_base(rid)
-            key = (base, is_rev)
-            if key in measured_lookup:
-                if key in predicted_lookup:
-                    kapp = float(predicted_lookup[key])
-                    policy = "s1b_davidi_full"
-                    n_s1b_davidi += 1
-                else:
-                    kapp = float(measured_lookup[key])
-                    policy = "s1b_meas_fallback"
-                    n_s1b_fallback += 1
-                kcats[rxn] = kapp
-                rows.append((pid, rid, kcat, kapp, base, is_rev, policy))
-                continue
-            kapp = predicted_lookup.get(key)
+            kapp = lookup_get((base, is_rev))
             if kapp is None:
                 continue
-            k_old = float(kcat)
-            if not (math.isfinite(k_old) and k_old > 0):
-                continue
-            if float(kapp) > k_old:
-                kcats[rxn] = float(kapp)
-                rows.append(
-                    (pid, rid, kcat, float(kapp), base, is_rev, "predicted_up")
-                )
-                n_up += 1
-            else:
-                n_pred_keep += 1
+            kcats[rxn] = kapp
+            rows.append((pid, rid, kcat, kapp, base, is_rev))
     cols = [
         "protein_id",
         "reaction_id",
@@ -238,67 +205,16 @@ def apply_heckman_davidi_s1b_full_pred_up(
         "kcat_new",
         "heckman_base",
         "is_reverse",
-        "policy",
     ]
-    df = pd.DataFrame.from_records(rows, columns=cols)
-    df.attrs["n_s1b_davidi_full"] = n_s1b_davidi
-    df.attrs["n_s1b_meas_fallback"] = n_s1b_fallback
-    df.attrs["n_predicted_up"] = n_up
-    df.attrs["n_predicted_kept_gecko"] = n_pred_keep
-    return df
+    return pd.DataFrame.from_records(rows, columns=cols)
 
 
-heckman_kapp_lookup = build_heckman_kappmax_lookup(
-    heckman_data, kapp_column=HECKMANN_KAPP_COLUMN
-)
-heckman_measured_lookup = build_heckman_kappmax_lookup(
-    heckman_s1b, kapp_column=HECKMANN_S1B_KAPP_COLUMN
-)
-heckman_ci_ub_lookup = build_heckman_kappmax_lookup(
-    heckman_s1b, kapp_column=HECKMANN_S1B_CI_UB_COLUMN
-)
-
-# Copy lookups before TYRL / METAT exceptions.
-heckman_kapp_lookup = dict(heckman_kapp_lookup)
-heckman_measured_lookup = dict(heckman_measured_lookup)
-_TYRL_KEY = ("TYRL", False)
-_METAT_KEY = ("METAT", False)
-if _TYRL_KEY not in heckman_ci_ub_lookup:
-    raise KeyError(f"{_TYRL_KEY} missing from S1B column {HECKMANN_S1B_CI_UB_COLUMN}")
-heckman_kapp_lookup[_TYRL_KEY] = float(heckman_ci_ub_lookup[_TYRL_KEY])
-# Keep TYRL in measured set so S1B-full path applies the CI-ub value above.
-heckman_measured_lookup.pop(_METAT_KEY, None)
-heckman_kapp_lookup.pop(_METAT_KEY, None)
+heckman_kapp_lookup = build_heckman_kappmax_lookup(heckman_data)
+df_kcat_heckman_updates = apply_heckman_kappmax_replacement(ec_model, heckman_kapp_lookup)
 print(
-    f"Exceptions: TYRL kapp -> S1B 95% CI ub "
-    f"{heckman_kapp_lookup[_TYRL_KEY]:.6g} 1/s; METAT kept at GECKO default"
+    f"Heckman lookup keys: {len(heckman_kapp_lookup)}; "
+    f"kcat entries replaced: {len(df_kcat_heckman_updates)}"
 )
-
-df_kcat_heckman_updates = apply_heckman_davidi_s1b_full_pred_up(
-    ec_model, heckman_kapp_lookup, heckman_measured_lookup
-)
-df_kcat_heckman_updates.loc[
-    df_kcat_heckman_updates["heckman_base"].eq("TYRL"), "policy"
-] = "tyrl_s1b_95ci_ub"
-print(
-    f"Heckmann S1C predicted keys: {len(heckman_kapp_lookup)}; "
-    f"S1B measured keys: {len(heckman_measured_lookup)}; "
-    f"changed: {len(df_kcat_heckman_updates)} "
-    f"(s1b_davidi_full={df_kcat_heckman_updates.attrs.get('n_s1b_davidi_full')}, "
-    f"s1b_meas_fallback={df_kcat_heckman_updates.attrs.get('n_s1b_meas_fallback')}, "
-    f"predicted_up={df_kcat_heckman_updates.attrs.get('n_predicted_up')}, "
-    f"predicted_kept_gecko="
-    f"{df_kcat_heckman_updates.attrs.get('n_predicted_kept_gecko')})"
-)
-print(
-    "TYRL / METAT rows in updates:\n",
-    df_kcat_heckman_updates[
-        df_kcat_heckman_updates["heckman_base"].isin(["TYRL", "METAT"])
-    ].to_string(index=False),
-)
-_updates_csv = "../data/heckmann_davidi_s1b_full_pred_up_kcat_updates.csv"
-df_kcat_heckman_updates.to_csv(_updates_csv, index=False)
-print(f"Saved kcat updates -> {_updates_csv}")
 df_kcat_heckman_updates.head(10)
 
 # %%
@@ -332,7 +248,7 @@ ax.set_xscale('log')
 ax.set_yscale('log')
 ax.set_xlabel('kcat_old')
 ax.set_ylabel('kcat_new')
-ax.set_title('Heckmann kcat updates (S1B keys←davidi full + pred up-only)')
+ax.set_title('Heckman kcat updates')
 ax.text(0.05, 0.95, f'$R^2$ = {_r2:.3f} (log-log)', transform=ax.transAxes,
         va='top', ha='left', fontsize=12)
 ax.legend(loc='lower right')
@@ -584,7 +500,7 @@ df_ec_model_proteins.head()
 df_ec_model_proteins[df_ec_model_proteins['kcat'] <= 1].drop_duplicates(subset=['parent_reaction','protein_id'])
 
 # %%
-df_ec_model_proteins[df_ec_model_proteins['kcat'] <= 1].drop_duplicates(subset=['parent_reaction','protein_id']).to_csv('../../kcat_prediction/ec_model_native_proteins_kcat_lte_1.csv',index=False)
+df_ec_model_proteins[df_ec_model_proteins['kcat'] <= 1].drop_duplicates(subset=['parent_reaction','protein_id']).to_csv('../data/ec_model_native_proteins_kcat_lte_1.csv',index=False)
 
 # %%
 ec_core = geckopy.io.read_sbml_ec_model(r"../models/ec_coli_core.xml")

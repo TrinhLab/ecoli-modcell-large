@@ -10,7 +10,9 @@
 #       Convert each CSV to .pop via csv2pop.py, then same minimization / coalesce / shift as above.
 #       Alpha and beta are taken from --alpha/--beta if set, else from filename aA_bB.csv or *-A-B_*.
 
-set -e
+set -e -o pipefail
+: "${MODCELLHPC_PATH:?set MODCELLHPC_PATH (built modcell-hpc tree)}"
+export PYTHONPATH="$MODCELLHPC_PATH/io/libdom${PYTHONPATH:+:$PYTHONPATH}"
 
 usage() {
 	echo "usage: $0 <case_path>" >&2
@@ -127,10 +129,10 @@ run_one() {
 	if [ "$from_csv" = "1" ]; then
 		cp -f "$fullfile" "$output_file"
 	else
-		eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $fullfile --alpha=$alpha --output_path=$output_file " 2>&1 | tee -a "$log_file"
+		eval "python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $fullfile --alpha=$alpha --output_path=$output_file " 2>&1 | tee -a "$log_file"
 	fi
 
-	eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/csv2pop.py $problem_path $output_file -o $interm_pop" 2>&1 | tee -a "$log_file"
+	eval "python ${MODCELLHPC_PATH}/io/csv2pop.py $problem_path $output_file -o $interm_pop" 2>&1 | tee -a "$log_file"
 
 	if [ "$beta" -ge 1 ]; then
 		objective_type="wgcp"
@@ -138,7 +140,7 @@ run_one() {
 		echo $population_size | tee -a "$log_file"
 		eval "${MODCELLHPC_PATH}/src/modcell $problem_path $minimized_pop --initial_population=$interm_pop --objective_type=$objective_type --alpha=$alpha --beta=$beta --population_size=$population_size --minimize_modules" 2>&1 | tee -a "$log_file"
 		output_file2="${output_path}/${case_n}.csv"
-		eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $minimized_pop --write_all -o $output_file2 " 2>&1 | tee -a "$log_file"
+		eval "python ${MODCELLHPC_PATH}/io/pop2csv.py $problem_path $minimized_pop --write_all -o $output_file2 " 2>&1 | tee -a "$log_file"
 
 	else
 		echo "No module minimzation performed due to beta=0"
@@ -147,10 +149,10 @@ run_one() {
 	fi
 
 	output_file3="${output_path}/${case_n}_coal.csv"
-	eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_coalesce_modules.py $output_file2 -o $output_file3 " 2>&1 | tee -a "$log_file"
+	eval "python ${MODCELLHPC_PATH}/tools/mc_coalesce_modules.py $output_file2 -o $output_file3 " 2>&1 | tee -a "$log_file"
 
 	output_file4="${output_path}/${case_n}_shift.csv"
-	eval "/lustre/isaac24/proj/UTK0336/Modcell/virtual_env_modcell/gpy/bin/python ${MODCELLHPC_PATH}/tools/mc_shiftindex.py $output_file3 -o $output_file4 " 2>&1 | tee -a "$log_file"
+	eval "python ${MODCELLHPC_PATH}/tools/mc_shiftindex.py $output_file3 -o $output_file4 " 2>&1 | tee -a "$log_file"
 
 	mv "$output_file4" "${output_path}/a${alpha}_b${beta}.csv"
 	mkdir -p "${output_path}/backup"
@@ -179,4 +181,4 @@ fi
 echo "" | tee -a "$log_file"
 echo "=== All processing completed - $(date) ===" | tee -a "$log_file"
 
-rm -f "$interm_pop"
+rm -f "$interm_pop" "$minimized_pop"

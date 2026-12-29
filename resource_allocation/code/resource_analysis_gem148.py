@@ -3830,7 +3830,6 @@ for spine in ax.spines.values():
         spine.set_color('black')
         spine.set_linewidth(1)
 sns.despine()
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Models\stats\syl_sg\Figures","pathway_length_vs_yield_unzero.png"), dpi=300, bbox_inches='tight')
 plt.show()
 
 # %%
@@ -3943,7 +3942,6 @@ for spine in ax.spines.values():
         spine.set_color('black')
         spine.set_linewidth(1)
 sns.despine()
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Models\stats\syl_sg\Figures","pathway_length_vs_yield_unzero.png"), dpi=300, bbox_inches='tight')
 plt.show()
 
 # %%
@@ -3996,7 +3994,6 @@ ax.set_ylim(-0.05, 0.8)
 ax.set_xlim(-0.05, 0.8)
 sns.despine()
 plt.legend(fontsize=10)
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Case_wise_analysis\ecoli_gem_sg_20\Figures\resource_allocation","prot_allocation_vs_cost_per_protein.png"), dpi=600, bbox_inches='tight')
 plt.show()
 
 # %%
@@ -4161,7 +4158,6 @@ for spine in ax.spines.values():
         spine.set_linewidth(1)
 sns.despine()
 plt.savefig("../figures/prot_fraction_vs_objective.png", dpi=300, bbox_inches='tight')
-# plt.savefig(os.path.join(r"D:\1. UTK PhD\1. Lab Works\Modcell\Models\stats\syl_sg\Figures","pathway_length_vs_yield_unzero.png"), dpi=300, bbox_inches='tight')
 plt.show()
 
 # %%
