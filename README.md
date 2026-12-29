@@ -1,4 +1,6 @@
-# Universal Modular Cell Design in *E. coli* (ecoli_gem_148)
+# Principles of Universal Modular Cell Design for Predictable and Scalable Biomanufacturing of Diverse Chemicals
+
+Universal ModCell of *E. coli*
 
 This repository holds the models, ModCell optimization runs and analyses for 148 production networks in *E. coli* iML1515. Repository: `https://github.com/TrinhLab/ecoli-modcell-large.git`.
 
@@ -99,12 +101,12 @@ Start MATLAB in `CASE_ROOT` with COBRA and ModCell2 initialized (`initModCell2`)
 
 1. **Parent model.** From `parent-model-generation/`:
    ```matlab
-    cd parent-model-generation
-    create_iML1515_parent('known', 'l')   % writes parent-known-l-micro-glc.mat
-    cd ..
+     cd parent-model-generation
+     create_iML1515_parent('known', 'l')   % writes parent-known-l-micro-glc.mat
+     cd ..
    ```
 
-    Settings: lower bounds `EX_o2_e = -2.25` and `EX_glc__D_e = -15` mmol/gDW/h, minimal medium, secretion limited to acetate, CO2, ethanol, formate, H2O, H+, D-lactate, methanol and succinate.
+     Settings: lower bounds `EX_o2_e = -2.25` and `EX_glc__D_e = -15` mmol/gDW/h, minimal medium, secretion limited to acetate, CO2, ethanol, formate, H2O, H+, D-lactate, methanol and succinate.
 2. **Production networks.** `create_prodnets.m` reads `input/` (`parameters.csv`, `pathway_table.csv`, `reaction_table.csv`, `metabolite_table.csv`, `secrection_constraints.csv`). It loads `parent-model-generation/parent-known-l-micro-glc.mat` and writes `prodnet-known-l-micro-glc.mat`. If that file already exists, ModCell2 saves a numbered copy.
 3. **Problem files.** `prodnet2problem_conv_micro_glc.m` writes `Problems/micro-glc/` with the converter in `ModCell_tool/modcell-hpc/io/create_input/`. This gives one `.mps`, `.ncand` and `.param` file per model, plus `cand`, `modelidmap.csv` and `rxnidmap.csv`. `prodnet2problem_conv.m` writes `Problems/micro-glc-ext/` with the converter in `ModCell_tool/modcell-hpc3_076fac3_may2026/io/create_input/` (see `ModCell_tool/README.md`). Each script adds its converter to the MATLAB path.
 
