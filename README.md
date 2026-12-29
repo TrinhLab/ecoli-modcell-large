@@ -59,7 +59,7 @@ export CASE_ROOT="$PWD"
 - GLPK 4.65 built from source, so that `src/glpk.h` and `src/.libs/libglpk.a` exist
 - Gurobi with a valid license (set `GRB_LICENSE_FILE`) for set cover and the analysis notebooks
 - MATLAB R2023a, COBRA Toolbox and [ModCell2](https://github.com/TrinhLab/ModCell2) for model construction only. Check out ModCell2 commit `f583ea3` and apply the local change to its network builder:
-  `git -C /path/to/ModCell2 apply "$CASE_ROOT/ModCell_tool/modcell2_create_production_networks.patch"`
+`git -C /path/to/ModCell2 apply "$CASE_ROOT/ModCell_tool/modcell2_create_production_networks.patch"`
 
 ### Python
 
@@ -99,14 +99,15 @@ Start MATLAB in `CASE_ROOT` with COBRA and ModCell2 initialized (`initModCell2`)
 
 1. **Parent model.** From `parent-model-generation/`:
    ```matlab
-   cd parent-model-generation
-   create_iML1515_parent('known', 'l')   % writes parent-known-l-micro-glc.mat
-   cd ..
+    cd parent-model-generation
+    create_iML1515_parent('known', 'l')   % writes parent-known-l-micro-glc.mat
+    cd ..
    ```
 
-   Settings: lower bounds `EX_o2_e = -2.25` and `EX_glc__D_e = -15` mmol/gDW/h, minimal medium, secretion limited to acetate, CO2, ethanol, formate, H2O, H+, D-lactate, methanol and succinate.
+    Settings: lower bounds `EX_o2_e = -2.25` and `EX_glc__D_e = -15` mmol/gDW/h, minimal medium, secretion limited to acetate, CO2, ethanol, formate, H2O, H+, D-lactate, methanol and succinate.
 2. **Production networks.** `create_prodnets.m` reads `input/` (`parameters.csv`, `pathway_table.csv`, `reaction_table.csv`, `metabolite_table.csv`, `secrection_constraints.csv`). It loads `parent-model-generation/parent-known-l-micro-glc.mat` and writes `prodnet-known-l-micro-glc.mat`. If that file already exists, ModCell2 saves a numbered copy.
 3. **Problem files.** `prodnet2problem_conv_micro_glc.m` writes `Problems/micro-glc/` with the converter in `ModCell_tool/modcell-hpc/io/create_input/`. This gives one `.mps`, `.ncand` and `.param` file per model, plus `cand`, `modelidmap.csv` and `rxnidmap.csv`. `prodnet2problem_conv.m` writes `Problems/micro-glc-ext/` with the converter in `ModCell_tool/modcell-hpc3_076fac3_may2026/io/create_input/` (see `ModCell_tool/README.md`). Each script adds its converter to the MATLAB path.
+
    The converters leave MATLAB in their output folder, so return to `CASE_ROOT` before calling the next script.
 4. **SBML export (optional).** `run('Codes/prodnet2sbml.m')` exports `prodnet-known-l-micro-glc.mat` to `input/prod_models/`.
 
@@ -255,14 +256,6 @@ Run from `resource_allocation/code/`. Data and models are in `resource_allocatio
 ## 8. Configuration and known gaps
 
 In Slurm headers, set the `ISAAC-UTK0336` account, partition and QoS to your cluster's values, and replace `module load openmpi` if your cluster provides MPI differently. `Codes/helper/calc_min_cover.py` defaults to the bundled `ModCell_tool/modcell-hpc/tools/mc_setcover.py`. The frozen Makefiles and `paths` file in `ModCell_tool/` keep their original paths for provenance; `reproduce.sh` overrides what it needs.
-
-| File | Known gap |
-|---|---|
-| `input/heterologous_production_modules/single_product_screening/` | Exploratory screening notebooks that read and write other studies, and run files that do not match the stored `Results_raw/`. Not runnable as is. |
-| `Analysis/partitions/compute_unknown.m` | Loads `prodnet-known-l.mat`, which lacks the -2.25 oxygen bound of the micro-glc partitions. |
-| `Codes/analysis_gem148.ipynb` | One cell reads `Analysis/ecoli_gem_148/results` (38 earlier result files), which is not present. The published `Analysis/max_compatibility_summary.csv` is produced by `Codes/result_analysis_148`. |
-| `Codes/interface_analysis.ipynb`, `resource_allocation/code/sequence_blast.ipynb` | Refer to data that is not included. |
-| `process`, `process_micro`, `process_partitions`, `Codes/scripts/hpc_scripts/gem150_module_min_micro.sh` | Legacy scripts for folders that are not in this repository. |
 
 ## 9. Reproducibility notes
 
