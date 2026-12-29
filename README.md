@@ -262,3 +262,9 @@ In Slurm headers, set the `ISAAC-UTK0336` account, partition and QoS to your clu
 - The evolution runs stop on wall-clock time and use MPI migration, so reruns will not reproduce the same designs exactly.
 - Plots with random jitter do not set a seed.
 - `ModCell_tool/reproduce.sh` reruns single steps in a new folder. Its `modmin` step only applies module minimization to the file you give it; follow section 5 for the full chain.
+
+## 10. Citation
+
+- **Title:** Principles of Universal Modular Cell Design for Predictable and Scalable Biomanufacturing of Diverse Chemicals
+- **Authors:** Galib Khan and Cong T. Trinh.
+- **Status:** Manuscript under peer review
